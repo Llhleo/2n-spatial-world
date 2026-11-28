@@ -1,4 +1,3 @@
-# Re-run for the release audit; ancestor-only deletion remains unchanged.
 name: Clean merged development branches
 on:
   push:
@@ -18,10 +17,13 @@ jobs:
             const {owner, repo} = context.repo;
             const preserved = new Set(['main', 'perf/free-mirrors-2026-10-07']);
             const prs = await github.paginate(github.rest.pulls.list, {owner, repo, state: 'open', per_page: 100});
-            for (const pr of prs) if (pr.head.repo?.full_name === `${owner}/${repo}`) preserved.add(pr.head.ref);
+            for (const pr of prs) {
+              preserved.add(pr.base.ref);
+              if (pr.head.repo?.full_name === `${owner}/${repo}`) preserved.add(pr.head.ref);
+            }
             const branches = await github.paginate(github.rest.repos.listBranches, {owner, repo, per_page: 100});
             for (const branch of branches) {
-              if (preserved.has(branch.name) || branch.protected) { core.info(`Kept ${branch.name}: deployment, PR or protection`); continue; }
+              if (preserved.has(branch.name) || branch.protected || branch.name.startsWith('checkpoint/')) { core.info(`Kept ${branch.name}: deployment, PR, protection or checkpoint`); continue; }
               const {data: comparison} = await github.rest.repos.compareCommitsWithBasehead({owner, repo, basehead: `main...${branch.commit.sha}`});
               if (!['behind', 'identical'].includes(comparison.status)) { core.info(`Kept ${branch.name}: unmerged work`); continue; }
               const {data: current} = await github.rest.git.getRef({owner, repo, ref: `heads/${branch.name}`});
