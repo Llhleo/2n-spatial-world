@@ -36,6 +36,31 @@ test('Echo starts at the last road camera and samples the same positions in reve
  }
 });
 
+test('fully lit petals keep flowing after the scroll timeline stops',()=>{
+ globalThis.matchMedia=()=>({matches:true});
+ const echo=createFiveRealmEcho(renderer);
+ const camera=new T.PerspectiveCamera(48,414/896,.2,2400);
+ const {flowPhase,time}=echo.group.children[0].material.uniforms;
+ const frame=1/60;
+ echo.update(camera,entry,17.9/18,false,frame);
+ for(let i=1;i<=6;i++)echo.update(camera,entry,Math.min(1,(17.9+i*frame)/18),false,frame);
+ assert.ok(flowPhase.value<1e-10,'moving scroll already animates the shader');
+
+ const settledTime=time.value,settledPose=camera.matrixWorld.clone();
+ for(let i=0;i<60*11;i++)echo.update(camera,entry,1,false,frame);
+ assert.ok(Math.abs(flowPhase.value-.21)<1e-10,'phase keeps moving and wraps after one petal traversal');
+ assert.equal(time.value,settledTime);
+ assert.ok(camera.matrixWorld.equals(settledPose),'idle drift does not move the camera');
+
+ const phase=flowPhase.value;
+ echo.update(camera,entry,1,true,frame);
+ assert.equal(flowPhase.value,phase,'reduced motion pauses the idle drift');
+ echo.update(camera,entry,.8,false,frame);
+ assert.equal(flowPhase.value,phase,'reversing the scroll does not inject idle movement');
+ echo.update(camera,entry,0,false,frame);
+ assert.equal(flowPhase.value,0,'the next visit starts from the original petal phase');
+});
+
 test('Echo keeps the road bead rig, supplies a continuous cue and hides the legacy chain',()=>{
  globalThis.matchMedia=()=>({matches:false});
  const scene=new T.Scene(),echo=createFiveRealmEcho(renderer);

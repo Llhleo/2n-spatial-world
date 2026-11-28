@@ -9,6 +9,15 @@ const UP=V(0,1,0);
 const beadFade=[4.17,5.58,3.72], beadFadeSeconds=.67;
 export const ECHO_LIGHTS_FINISH=6.65;
 
+export function echoWordmarkCue(nextT){
+ // Let the final pulse clear the petal tips before the signature lands.
+ const seconds=nextT*DURATION;
+ return {
+  opacity:smooth((seconds-15.22)/1.26),
+  sheen:smooth((seconds-15.64)/1.22),
+ };
+}
+
 function sample([knots,c],t,target=new T.Vector3()){
  let i=0;
  while(i<knots.length-2&&t>knots[i+1])i++;
@@ -41,11 +50,11 @@ function prng(seed){
  return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
 }
 const vertexShader=`
- uniform float time, fit, perspective; attribute vec4 seed; attribute vec3 flow;
+ uniform float time, flowPhase, fit, perspective; attribute vec4 seed; attribute vec3 flow;
  varying vec3 vColor; varying float vEnergy;
 
  void main(){
-  float group=seed.x, u=fract(seed.y+time*(.107+.028*flow.x)), across=seed.z, grain=seed.w;
+  float group=seed.x, u=fract(seed.y+time*(.107+.028*flow.x)+flowPhase), across=seed.z, grain=seed.w;
   float a=group==0.?1.54:group==1.?.24:group==2.?-.95:group==3.?-2.25:2.74;
   float l=3.26+.24*sin(group*1.53+1.4), breadth=pow(max(0.,sin(3.14159*pow(u,.90))),.78)*(1.+.10*cos(group*1.13));
   float r=.46+l*u, theta=a+.15*sin(3.14159*u+group*.7);
@@ -56,7 +65,7 @@ const vertexShader=`
   p.x+=.04*sin(5.1*u+time*.72+group);p.z+=.053*sin(u*13.-1.35*time+group*.87);
   float gate=group==0.?3.05:group==1.?3.9:group==2.?2.35:group==3.?.15:2.9;
   float lit=smoothstep(gate+.1+u*1.82,gate+2.4+u*2.42,time);
-  float band=pow(max(0.,cos(14.*u-2.9*time+floor((across+1.)*26.)*.10+group*.88)),9.);
+  float band=pow(max(0.,cos(14.*u-2.9*time-25.132741*flowPhase+floor((across+1.)*26.)*.10+group*.88)),9.);
   float pulseOffset=(u-(time-11.72)/1.57)/.13;
   float pulse=exp(-pulseOffset*pulseOffset)*smoothstep(11.64,12.05,time)*(1.-smoothstep(13.,13.56,time));
   float silhouette=smoothstep(.008,.13,u)*(1.-smoothstep(.94,.999,u));
@@ -123,7 +132,7 @@ export function createFiveRealmEcho(renderer){
  geometry.setAttribute('position',new T.BufferAttribute(new Float32Array(count*3),3));
  geometry.setAttribute('seed',new T.BufferAttribute(seeded,4));
  geometry.setAttribute('flow',new T.BufferAttribute(flow,3));
- const uniforms={time:{value:0},fit:{value:1},perspective:{value:1}};
+ const uniforms={time:{value:0},flowPhase:{value:0},fit:{value:1},perspective:{value:1}};
  const points=new T.Points(geometry,new T.ShaderMaterial({
   uniforms,vertexShader,fragmentShader,transparent:true,depthWrite:false,
   toneMapped:false,
@@ -175,7 +184,8 @@ export function createFiveRealmEcho(renderer){
   lightStart:lane=>paths.beads[lane][0][0],
   lightOpacity:(seconds,lane)=>1-smooth((seconds-beadFade[lane])/beadFadeSeconds)};
 
- let lastEntry,lastPose;
+ let lastEntry,lastPose,previousTime=null;
+ const flowPhase=uniforms.flowPhase;
  function cameraStart(entry){
   if(!lastEntry||entry.position.some((v,i)=>v!==lastEntry[i])){
    lastEntry=entry.position.slice();lastPose=sampleRoadCamera(36,entry);
@@ -183,8 +193,17 @@ export function createFiveRealmEcho(renderer){
   return lastPose;
  }
 
- function update(camera,entry,nextT,reduced){
+ function update(camera,entry,nextT,reduced,dt=0){
   const {seconds,storyBlend,time}=echoTiming(nextT);
+  if(time===0)flowPhase.value=0;
+  else if(!reduced&&previousTime!==null){
+   // The scroll timeline still owns the reveal and the camera. Fill the part
+   // of each frame in which that timeline is resting with a cyclic petal drift.
+   const idle=Math.max(0,dt-Math.abs(time-previousTime));
+   const fullyLit=smooth((time-8.72)/1.35);
+   flowPhase.value=(flowPhase.value+idle*.11*fullyLit)%1;
+  }
+  previousTime=time;
   group.visible=true;
   const start=cameraStart(entry);
   startEye.fromArray(start.position);

@@ -2,7 +2,7 @@ import * as T from 'three';
 import {normalizePeople} from './people-data.js';
 import {lookbackPose, readingPoint, readingQuaternion, FLOWER_SPECS, flowerPose} from './lookback.js';
 
-const TRANSITION = .9;
+const MIN_TRANSFER_SECONDS = .9;
 const clamp = t => Math.max(0, Math.min(1, t));
 const ease = t => { const u = clamp(t); return u * u * u * (10 + u * (-15 + 6 * u)); };
 const entry = lookbackPose(1, new T.PerspectiveCamera());
@@ -11,13 +11,18 @@ const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
 
 /** Shared durations: half of each transition belongs to each neighboring window. */
 function windowsFor(stations) {
-  const seconds = stations.reduce((sum, station) => sum + station.readSeconds, 0) + Math.max(0, stations.length - 1) * TRANSITION;
+  const transfers = stations.slice(1).map((station, index) => {
+    const distance = Math.hypot(...station.cameraPosition.map((p, axis) => p - stations[index].cameraPosition[axis]));
+    // Give the long moves between regions time to accelerate and brake.
+    return MIN_TRANSFER_SECONDS + Math.min(1.5, Math.max(0, (distance - 55) * .007));
+  });
+  const seconds = stations.reduce((sum, station) => sum + station.readSeconds, 0) + transfers.reduce((sum, duration) => sum + duration, 0);
   let cursor = 0;
   const windows = stations.map((station, stationIndex) => {
     const start = cursor;
-    const readStart = start + (stationIndex ? TRANSITION / 2 : 0);
+    const readStart = start + (transfers[stationIndex - 1] ?? 0) / 2;
     const readEnd = readStart + station.readSeconds;
-    cursor = readEnd + (stationIndex < stations.length - 1 ? TRANSITION / 2 : 0);
+    cursor = readEnd + (transfers[stationIndex] ?? 0) / 2;
     return {stationIndex, start: start / seconds, readStart: readStart / seconds, readEnd: readEnd / seconds, end: cursor / seconds};
   });
   windows.at(-1).readEnd = 1;
@@ -124,10 +129,20 @@ export function sampleCourtyardView(route, t, aspect = 414 / 896) {
     const previous=route.stations[Math.max(0,window.stationIndex-1)].cameraPosition;
     const next=route.stations[Math.min(route.stations.length-1,window.stationIndex+1)].cameraPosition;
     // The camera moves gently past the fixed chain and its reading target.
-    const drift=new T.Vector3(...next).sub(new T.Vector3(...previous)).normalize().multiplyScalar(first||last ? .9 : 1.8);
+    const center=new T.Vector3(...p);
+    const incoming=center.clone().sub(new T.Vector3(...previous));
+    const outgoing=new T.Vector3(...next).sub(center);
+    const entersEnding=!first&&window.stationIndex===route.stations.length-2;
+    const pullbackDistance=entersEnding?outgoing.length():last?incoming.length():0;
+    // Bisect the incoming and outgoing directions so a long leg cannot pull
+    // the camera backwards at the start of the shorter neighboring leg.
+    const drift=first ? outgoing : last ? incoming : incoming.normalize().add(outgoing.normalize());
+    // Leave room between the two drifts on the short final pullback.
+    const driftLength=entersEnding ? Math.min(1.8,pullbackDistance*.27) : last ? Math.min(.9,pullbackDistance*.20) : first ? .9 : 1.8;
+    drift.setLength(driftLength);
     for (const [progress, direction] of [[window.readStart, -1], [window.readEnd, 1]]) {
       const offset=(first&&direction<0||last&&direction>0)?0:direction;
-      knots.push({time: progress * route.seconds,position:new T.Vector3(...p).addScaledVector(drift,offset).toArray(),target:[...target],up:[...station.up]});
+      knots.push({time: progress * route.seconds,position:center.clone().addScaledVector(drift,offset).toArray(),target:[...target],up:[...station.up]});
     }
   });
   tracks.set(route,knots);}

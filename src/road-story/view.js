@@ -22,7 +22,7 @@ export function renderRoadStory({scene,renderer,camera,roads,memory,history,next
   roads.group.visible=true;
   if(chapter.chapter==='next'&&echo){
    for(const object of scene.children)if(object!==roads.group&&object!==echo.group)object.visible=false;
-   const lightCue=echo.update(camera,state.entryPose,chapter.nextT,reducedMotion);
+   const lightCue=echo.update(camera,state.entryPose,chapter.nextT,reducedMotion,dt);
    roads.update({historyT:1,entryPose:state.entryPose,camera,dt,reducedMotion,ending:true,nextT:chapter.nextT,echo:lightCue});
    roadEnvironment(camera);
    for(const light of ownedLights)if(light.userData.studioPower){

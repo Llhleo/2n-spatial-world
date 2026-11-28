@@ -108,6 +108,28 @@ test('camera keeps a positive reading speed and a continuous transfer tangent',(
  }
 });
 
+test('long people transfers ease over a longer window and the final pullback never doubles back',()=>{
+ const width=390,height=844;
+ const route=resizeCourtyard(createPeopleRoute(data),{width,height});
+ const point=t=>new T.Vector3(...sampleCourtyardView(route,t,width/height).position);
+ let longest=0,shortest=Infinity;
+ for(let i=1;i<route.windows.length;i++){
+  const start=route.windows[i-1].readEnd,end=route.windows[i].readStart;
+  const seconds=(end-start)*route.seconds;
+  longest=Math.max(longest,seconds);shortest=Math.min(shortest,seconds);
+  const at=u=>point(start+(end-start)*u);
+  const speed=u=>at(u+.001).distanceTo(at(u-.001))/(.002*seconds);
+  assert.ok(speed(.1)<speed(.25)&&speed(.25)<speed(.5),`accelerate into transfer ${i}`);
+  assert.ok(speed(.5)>speed(.75)&&speed(.75)>speed(.9),`brake into reading ${i}`);
+  const direction=at(1).sub(at(0)).normalize();
+  for(let step=1;step<=120;step++){
+   const advance=at(step/120).sub(at((step-1)/120));
+   assert.ok(advance.dot(direction)>0,`transfer ${i} reverses at sample ${step}`);
+  }
+ }
+ assert.ok(longest>2&&shortest<1);
+});
+
 test('decorative motion advances only with positive dt',()=>{
  const route=resizeCourtyard(createPeopleRoute(data),{width:414,height:896}),{rig}=fixture();const snapshot=()=>rig.group.children.filter(m=>m.name.startsWith('courtyard-')).map(m=>Array.from(m.instanceMatrix.array));
  rig.update(1,0,.4,route);const initial=snapshot();rig.update(1,.05,.4,route);assert.notDeepEqual(snapshot(),initial);const moved=snapshot();for(let i=0;i<10;i++)rig.update(1,0,.4,route);assert.deepEqual(snapshot(),moved);rig.dispose();
