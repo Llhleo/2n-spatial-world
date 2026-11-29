@@ -2,6 +2,8 @@
 
 Florr 2n 工会的全 3D 叙事网站。使用 Three.js 和 Vite，以滚动串联五境、工会人物、三场工会故事和五瓣粒子结尾。项目永久免费、永不商业化、永不盈利。
 
+[项目幕后 · Behind the Project](BEHIND_THE_PROJECT.md)
+
 ## 在线体验
 
 | 线路 | 入口 |
