@@ -11,5 +11,7 @@ __pycache__/
 /public/release.json
 
 /dist-ending/
+/dist-studies/
+/studies/companion-display/geometry-texture-comparison.jpg
 
 /scripts/road-story/cache/
