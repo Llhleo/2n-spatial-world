@@ -83,5 +83,29 @@ jobs:
           printf '使用 WSR 原有 data/3d/sync-from-copy.mjs 同步上游 main。\n\n来源：Llhleo/2n-spatial-world@%s\n范围：仅 data/3d/2n-spatial-world/，保留本地 Vite 配置，不提交根配置和工作流。\n验证：完整 Node 测试及 git diff --check 通过。\n' "$SOURCE_SHA" > "$RUNNER_TEMP/wsr-pr.md"
           PR_URL=$(gh pr create --base main --head "$BRANCH" --title "chore(3d): sync source main ${SOURCE_SHA:0:7}" --body-file "$RUNNER_TEMP/wsr-pr.md")
           echo "$PR_URL" >> "$GITHUB_STEP_SUMMARY"
-          # Respect required reviews/checks; never use --admin or bypass protection.
-          gh pr merge "$PR_URL" --auto --squash --delete-branch
+          # Try the normal squash merge first. GitHub rejects --auto for a ready PR.
+          # Never bypass required checks/reviews or merge an unexpected head.
+          EXPECTED_HEAD=$(git rev-parse HEAD)
+          for attempt in 1 2 3 4; do
+            if gh pr merge "$PR_URL" --squash --delete-branch --match-head-commit "$EXPECTED_HEAD"; then
+              exit 0
+            fi
+            if meta=$(gh pr view "$PR_URL" --json state,headRefOid,mergeStateStatus,autoMergeRequest \
+              --jq '[.state, .headRefOid, .mergeStateStatus, (.autoMergeRequest != null)] | @tsv'); then
+              read -r state head merge_state auto_enabled <<< "$meta"
+              if [[ "$head" != "$EXPECTED_HEAD" || "$state" == CLOSED ]]; then
+                echo "Refusing to merge an unexpected or closed PR: $PR_URL" >&2
+                exit 1
+              fi
+              if [[ "$state" == MERGED || "$auto_enabled" == true ]]; then
+                exit 0
+              fi
+              if [[ "$merge_state" == BLOCKED ]] &&
+                gh pr merge "$PR_URL" --auto --squash --delete-branch --match-head-commit "$EXPECTED_HEAD"; then
+                exit 0
+              fi
+            fi
+            if [[ "$attempt" -lt 4 ]]; then sleep "$((attempt * 2))"; fi
+          done
+          echo "Could not merge or schedule merge; review $PR_URL" >&2
+          exit 1
