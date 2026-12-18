@@ -1,0 +1,20 @@
+<script type=importmap>{"imports":{"three":"/private/three/build/three.module.js","three/addons/":"/private/three/examples/jsm/"}}</script>
+<script type=module>
+import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true}), S=new T.Scene(), C=new T.OrthographicCamera(-1.17,1.17,1.17,-1.17,.1,20);
+R.setClearColor(0,0);R.setSize(384,384);R.outputColorSpace=T.SRGBColorSpace;
+const amb=new T.HemisphereLight(0xf6f7fe,0x9f9493,1.48),key=new T.DirectionalLight(0xfff4e8,2.45),rim=new T.DirectionalLight(0xd9e2ff,1.0);
+key.position.set(-2.4,3.9,3.9);rim.position.set(2.5,.3,-2.8);S.add(amb,key,rim);
+window.one=async (f)=>{
+let id=parseInt(f),g=(await new GLTFLoader().loadAsync('/models/'+f)).scene, group=new T.Group();let fr=[0,0,1],up=[0,1,0];
+if([3,22].includes(id)){fr=[0,1,0];up=[0,0,-1]}if(id===5){fr=[0,-1,0];up=[0,0,1]}if([7,11].includes(id))fr=[0,0,-1];
+let F=new T.Vector3(...fr),U=new T.Vector3(...up);group.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(U.clone().cross(F),U,F)).invert();group.add(g);
+let B=new T.Box3().setFromObject(group,true),cent=B.getCenter(new T.Vector3()),sz=B.getSize(new T.Vector3());let mx=Math.max(sz.x,sz.y);group.scale.setScalar(2/mx);group.position.copy(cent).multiplyScalar(-2/mx);S.add(group);
+let all=[],info=[],tex=[];g.traverse(o=>{if(!o.isMesh)return;let m=o.material;all.push([o,m]);info.push([o.name,o.geometry.attributes.position.count,o.geometry.index.count/3]);if(m.map)tex.push([m.map.image.width,m.map.image.height,m.map.colorSpace]);});
+function draw(x,y,z){C.position.set(x,y,z).normalize().multiplyScalar(5);C.lookAt(0,0,0);R.render(S,C);return R.domElement.toDataURL().split(',')[1]}
+let frames={};for(let [o,m] of all){o.material=new T.MeshBasicMaterial({map:m.map,color:m.color,opacity:m.opacity,side:m.side,transparent:m.transparent,alphaTest:m.alphaTest,vertexColors:m.vertexColors})}
+frames.albedo=draw(0,0,1);for(let [o,m] of all){o.material.dispose();o.material=m;}R.toneMapping=T.ACESFilmicToneMapping;
+frames.front=draw(0,0,1);frames.angle=draw(.96,.31,.67);frames.edge=draw(1,0,0);frames.back=draw(-.26,.15,-1);R.toneMapping=T.NoToneMapping;S.remove(group);
+for(let [o,m] of all){m.map?.dispose();m.dispose();o.geometry.dispose();}return {frames,tex,info,revision:T.REVISION,extent:sz.toArray(),front:fr,up};
+};window.ready=true;
+</script>

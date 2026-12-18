@@ -53,6 +53,1134 @@
       }
     },
     {
+      "iconId": 3,
+      "file": "models/003-rock.glb",
+      "referenceUrl": "https://florr.io/petals/3.svg",
+      "referenceSha256": "b7aa1faf6110286e7f81a92c4bc01b383dde3b972ca215abd40ace09d0fcc7c3",
+      "sha256": "976d1998326299da6d5f07845019552da2d0a8dcc55e214fdb52d561c9e5a944",
+      "frontAxis": "+Y",
+      "upAxis": "-Z",
+      "shapeNote": "2n existing faceted five-sided rock, pitched crown and rough asymmetric lower faces.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.232%; visible-support IoU 99.187%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 800 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 4,
+      "file": "models/004-square.glb",
+      "referenceUrl": "https://florr.io/petals/4.svg",
+      "referenceSha256": "50f3ce987243b32fa73dadc2d1adb22aa401912be9646abdc56761c12f5f00e8",
+      "sha256": "a51a70c7a9e3f7a7a01a9eea62554146fa84f30ef4c731e9efba196357119bd1",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Cast square sigil: planar center, rolled corners and hefty bevel; shaped rear face with recessed rectangular well.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.201%; visible-support IoU 99.356%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 5,
+      "file": "models/005-rose.glb",
+      "referenceUrl": "https://florr.io/petals/5.svg",
+      "referenceSha256": "56bb84c446b0e7b5e35c6c4dfbfd6a70a1ff94f3506f32763671c2c74318ac8e",
+      "sha256": "637a466c81dabc60ff92f82421446e705b9279cc3ba8b8a88dee9cae22b4d9f6",
+      "frontAxis": "-Y",
+      "upAxis": "+Z",
+      "shapeNote": "2n existing satin Rose; rounded center and soft concentric lip, not a literal rose blossom.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.069%; visible-support IoU 99.463%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 34,372 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 6,
+      "file": "models/006-stinger.glb",
+      "referenceUrl": "https://florr.io/petals/6.svg",
+      "referenceSha256": "7f60a1a9bb309a836a9d73a6da0413f3382637e38c7b7e1978c7753c65e5fe9c",
+      "sha256": "4a3cbf0723caa93bc6508ea6568da7f7cc17f754a50641fedfe401b999beab5b",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Small three-sided chitin tooth: angled keel concentrates from wide basal end into a single folded tip; ventral channel.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 98.687%; visible-support IoU 99.508%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 7,
+      "file": "models/007-iris.glb",
+      "referenceUrl": "https://florr.io/petals/7.svg",
+      "referenceSha256": "e8bedf7a5ccaa11a5c2e5ebeef02ac4ef41d08d67130f9b75312a9e2e07f2a99",
+      "sha256": "248833f429bc4e98dfc148d8bc9d8d21ddb31839e2b2647cf8228c9a0fe8c7ba",
+      "frontAxis": "-Z",
+      "upAxis": "+Y",
+      "shapeNote": "2n existing round iris: layered lilac bead and polished rim, native petal silhouette.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.320%; visible-support IoU 99.154%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 11,000 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 8,
+      "file": "models/008-wing.glb",
+      "referenceUrl": "https://florr.io/petals/8.svg",
+      "referenceSha256": "65c24c3bcd09f196cda4894bf840b8302e2f5007afece8c49e12258bb582bbef",
+      "sha256": "4d157693cb85cdc67fdf51c17aaa514ae081aa2b63f60dc755e27ff12f87db82",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Curved crescent membrane: narrow arcing midline, thick proximal ridge, tips curl; alternating underside rib sweep.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.113%; visible-support IoU 99.187%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 9,
+      "file": "models/009-missile.glb",
+      "referenceUrl": "https://florr.io/petals/9.svg",
+      "referenceSha256": "a2a0876d75a71c1d5e83642191b16036f5d25716b12d9cd7a18e2573e01a6d75",
+      "sha256": "f1a63901174acdb095534cc881d5177a56bb78bc436977ba4d23d70e6d42856c",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Abstract tapered graphite game charm with three rounded ridges and fuller shoulder; decorative, no functional parts.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 98.770%; visible-support IoU 98.954%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 10,
+      "file": "models/010-grapes.glb",
+      "referenceUrl": "https://florr.io/petals/10.svg",
+      "referenceSha256": "16cf358daa5093ee7fccf03cf98bbd37b206cff31655f1697e7801f99b243a6f",
+      "sha256": "95a19723c732fef51ae95b55bb7961b4dfbf050e8065f8bc4c2f068321f1fd67",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Four individually closed and editable berries, wrapping their backs independently; stalk-end dimples and separate depth offsets.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.200%; visible-support IoU 99.325%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 40,896 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 11,
+      "file": "models/011-cactus.glb",
+      "referenceUrl": "https://florr.io/petals/11.svg",
+      "referenceSha256": "0a12f16e14e64e0a20cb118a7c3a85f3dbe9be7274ca59fa3ebbbbe15bf94746",
+      "sha256": "ac780a405a0bf892c372ed50bea29568bea6425dd09202fa7939ec4cbdbfd8d6",
+      "frontAxis": "-Z",
+      "upAxis": "+Y",
+      "shapeNote": "2n existing cactus with eight lobes, rolled shoulders, central green area and independent rear mass.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.025%; visible-support IoU 99.184%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 11,000 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 12,
+      "file": "models/012-faster.glb",
+      "referenceUrl": "https://florr.io/petals/12.svg",
+      "referenceSha256": "27ebc9aefee1738f65ff28cb11a7c00fa0806a6b28cdc3b0477287f56db02500",
+      "sha256": "ac605a147593c31c648a40df9d9b308e1d9fa39f31034e9d30a8a55cc8d3b88a",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Lemon-ivory lightweight spinner bead: raised interior, low winding fluting on reverse and satin edge.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 98.170%; visible-support IoU 98.783%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 13,
+      "file": "models/013-bubble.glb",
+      "referenceUrl": "https://florr.io/petals/13.svg",
+      "referenceSha256": "525d5f917bc1e8a3f3c2e6307fbb2935881476fae4ab4a44ec0b9056202c4faf",
+      "sha256": "8fe3f7499d20301bea99c092a4e4dcb081140f0073a5d9eab040613db98be12c",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Closed rounded soap film; pale rim, domain-dependent translucency, a separate optically raised highlight and slight posterior meniscus.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 96.313%; visible-support IoU 99.255%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 14,
+      "file": "models/014-pollen.glb",
+      "referenceUrl": "https://florr.io/petals/14.svg",
+      "referenceSha256": "8cb60dce21cf8cca9f41e441f7f64dab4bb0499d350524a85f863d60b03831dc",
+      "sha256": "bf9252384eadb6882ab496fd67219f3d098783d34a20f6eca91e23180e87eaf1",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Golden pollen grain: full round exine, sculpted small pits and subtle nonperiodic lobing on posterior.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 98.170%; visible-support IoU 98.783%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 15,
+      "file": "models/015-dandelion.glb",
+      "referenceUrl": "https://florr.io/petals/15.svg",
+      "referenceSha256": "38b584554fc5a84329578054049ea23bde0cb133ac692865a5622cea717acbec",
+      "sha256": "349b2374b37aafe752835ce759d75b5171dc9c2d8d7e373de5547facdc27e352",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "A dark stalk/nutlet mounted below a round white downy cap; each separately closed, modeled joint, elongated ridges on stalk.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.733%; visible-support IoU 99.616%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 34,944 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 16,
+      "file": "models/016-beetle-egg.glb",
+      "referenceUrl": "https://florr.io/petals/16.svg",
+      "referenceSha256": "33cda914cf8e14be3e37145aefbdcb7544a716796aca4b87810f4bd1e771ab42",
+      "sha256": "d1f880bce21f7659fae1dfb57cc41d319c5336c096836935b44cf44b99568f23",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Ovoid beetle egg with shifted mass along its axis; impressed pores and shallow rounded attachment mark on underside.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.641%; visible-support IoU 99.583%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 17,
+      "file": "models/017-antennae.glb",
+      "referenceUrl": "https://florr.io/petals/17.svg",
+      "referenceSha256": "828a84ea23f61e1d2bc811c2f44265baa927be1453dc632170853922e807339b",
+      "sha256": "cbae81cdb369e93b5c3778ded923a02757b635b1fbfc0e9e0d1cb1038b86de8e",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Two separate tapered antennae: arced centerlines, swept tips, axial camber and subtle segment articulations.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.081%; visible-support IoU 99.037%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 20,448 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 18,
+      "file": "models/018-heavy.glb",
+      "referenceUrl": "https://florr.io/petals/18.svg",
+      "referenceSha256": "c613590a7e5daf56e753e9213088832874b34c88f8c653b9c3c26489027a9a6d",
+      "sha256": "2ceeff38283fe1e4f4dde73ef7a0d027d2f89880c3db15108b604cfcb1e6ba1b",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Polished dark heavy ball with raised reflection patch following the outer curvature; shallow rear impact depression.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.425%; visible-support IoU 99.422%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 19,
+      "file": "models/019-yin-yang.glb",
+      "referenceUrl": "https://florr.io/petals/19.svg",
+      "referenceSha256": "1a8274529b9912572a181926cb25c80b3d968d07693d3d09e7ca2ba61d95e8b2",
+      "sha256": "1c63b9080b15055d3ce35a8e4842fc452126f526173c8ba137c0b9e28b0664ac",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Two opposing glazed lobes share one rounded mineral disc; sigmoid contact groove is incised, not merely colored. Rear follows reversed flutes.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.441%; visible-support IoU 99.578%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 20,
+      "file": "models/020-web.glb",
+      "referenceUrl": "https://florr.io/petals/20.svg",
+      "referenceSha256": "dabc1459d53a7a2cee554937a019d6feb8c94e0193a3889a2647010d5e2b87f0",
+      "sha256": "e5b0fdec7d99c61306d6becd385774bfd10ae4d757e2540baa796ab28aa98e8b",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Five anchor points tension a continuous silk canopy. Center dips and five converging ribs remain visible underneath.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 98.945%; visible-support IoU 99.256%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 20,520 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 21,
+      "file": "models/021-honey.glb",
+      "referenceUrl": "https://florr.io/petals/21.svg",
+      "referenceSha256": "ceee113213c87c19eb05f1ed727cdfa3f4434e6fb4f6dd6c6b61eb86ec30033d",
+      "sha256": "0af054cbe3fe75448de79b0e783a230516f11f0fac5c74a1d88df0e9ecbf087b",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Rounded six-sided honey drop; swelling upper meniscus, asymmetrical sag and faint concentric flow ridges under the base.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.728%; visible-support IoU 99.743%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 22,
+      "file": "models/022-leaf.glb",
+      "referenceUrl": "https://florr.io/petals/22.svg",
+      "referenceSha256": "b2f18380d888f96148a4e5717a39a96c2e20c0ce919dadf5610dc38a78cfc337",
+      "sha256": "f6f4dc908a775c2efbb523a6dad1dd3139dfe34810eab041703dbe6a7e86171d",
+      "frontAxis": "+Y",
+      "upAxis": "-Z",
+      "shapeNote": "2n existing asymmetric blade with compliant stem, S-camber and raised rib, from the same modeling family as Golden Leaf.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.250%; visible-support IoU 99.313%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 8,952 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 23,
+      "file": "models/023-salt.glb",
+      "referenceUrl": "https://florr.io/petals/23.svg",
+      "referenceSha256": "2bb5ec049649b0d15f2ba4af03e20a4600653d95a4b00bc8a9cdf06fe03360f6",
+      "sha256": "323d0cd51e64cc1545ac6b150c021bc3e3886c33af7957987a1d6dfbfe630cb8",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Angular opaque mineral grain, broad crystalline terraces and intersecting cleavage planes on front and back.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.369%; visible-support IoU 99.473%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 24,
+      "file": "models/024-rice.glb",
+      "referenceUrl": "https://florr.io/petals/24.svg",
+      "referenceSha256": "778aa24ae36192e933a774a3614f10f2bab98f6df926cd437581df52394d80b4",
+      "sha256": "b5dfe1eef33771592f916118c0d964169626e528223c4feafc8417ccceba78a6",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Curved rice grain with lenticular section, rounded tapered ends and a carved ventral crease following its bent long axis.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official projected outline IoU 99.294%; visible-support IoU 99.262%; RGB and alpha checked independently."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+        }
+      }
+    },
+    {
+      "iconId": 25,
+      "file": "models/025-corn.glb",
+      "referenceUrl": "https://florr.io/petals/25.svg",
+      "referenceSha256": "093e695220b78526c44226f07147c9a01755e80f93f642eb8117f7bf764240c2",
+      "sha256": "cfe1c847aed56be5adba7be14d7c31afeaed48cda92d54141fa7006c209e73d1",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Dented kernel with an asymmetric starchy crown, rounded flanks, and recessed germ with crease at the base.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.173%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,692 nondegenerate faces, 1 closed shell(s), depth ratio 0.499."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 26,
+      "file": "models/026-sand.glb",
+      "referenceUrl": "https://florr.io/petals/26.svg",
+      "referenceSha256": "ba9ef2a5f6ed2db5818f43fc00541f9741d67a4bf7fadb082bfbef5b940549d0",
+      "sha256": "e5e377abac6d64752ac33dc8153064e33064ccbf813d145cde35b89bf775f10f",
+      "frontAxis": "-Z",
+      "upAxis": "+Y",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.585%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "7,200 nondegenerate faces, 4 closed shell(s), depth ratio 0.2318."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 27,
+      "file": "models/027-pincer.glb",
+      "referenceUrl": "https://florr.io/petals/27.svg",
+      "referenceSha256": "e3a98784870c3d72db6934212e7f1c1fb48e993974421235e3b6efaec638b7b3",
+      "sha256": "f06c22d40ca5b3cecec264ac58dad9950badd75019068cd83ede15dcad7620a0",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.013%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "5,000 nondegenerate faces, 1 closed shell(s), depth ratio 0.2518."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 28,
+      "file": "models/028-yucca.glb",
+      "referenceUrl": "https://florr.io/petals/28.svg",
+      "referenceSha256": "07d92d4f703d3bdbf461bb83443dd5aaf34d3f188cd8a374aef7279175930267",
+      "sha256": "78df35068c5db2554812d45e3c7e135b8a870293505344ccb4bc2dc19925f01e",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Fleshy spear leaf. Longitudinal S-curl, transverse fold, rounded midrib and underside lateral channels, based on the project Golden Leaf fold.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.519%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "9,924 nondegenerate faces, 1 closed shell(s), depth ratio 0.3843."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 29,
+      "file": "models/029-magnet.glb",
+      "referenceUrl": "https://florr.io/petals/29.svg",
+      "referenceSha256": "a07879500b5792f1e7c718c45ec1471287ab224859ce1fa6c643d0f3154c7599",
+      "sha256": "0da38c5edcc5251f804e9b0cdc712717a20a0eb0b118a3ed7a7a6ee39c7ed75e",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Bent U-bar with rounded magnetic poles, chamfered cross section and two shallow pole-face rings on the reverse; lacquer follows each pole.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.396%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,596 nondegenerate faces, 1 closed shell(s), depth ratio 0.2987."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 30,
+      "file": "models/030-yggdrasil.glb",
+      "referenceUrl": "https://florr.io/petals/30.svg",
+      "referenceSha256": "eb5bf68fad5bf565bb7bb6c7f6d6f885d70d4cfb17f23803a8b279279544801c",
+      "sha256": "930b53ab5496dac5597cf172a62b7588c0ae99f2bb9fc729aa694a4f3c198801",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Dry Yggdrasil leaf. Rolled tips and serrations, alternating folded lamina, raised veins against recessed intervein tissue, thicker woody stem. Golden Leaf reference.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.325%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "14,812 nondegenerate faces, 1 closed shell(s), depth ratio 0.3871."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 31,
+      "file": "models/031-starfish.glb",
+      "referenceUrl": "https://florr.io/petals/31.svg",
+      "referenceSha256": "e71073f3209f0caae9ca7fcdbe77e54c42563c1cdbd1716cb8128a946243ba43",
+      "sha256": "a15f20940c80bf488ae0465d070d8ef8b71253efadb1afe02b8f96ee854882ce",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.131%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "5,000 nondegenerate faces, 1 closed shell(s), depth ratio 0.276."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 32,
+      "file": "models/032-pearl.glb",
+      "referenceUrl": "https://florr.io/petals/32.svg",
+      "referenceSha256": "b351464ba8022ec78dab755fc233575605fef310ccfbd800b0657e9cde655d9f",
+      "sha256": "40bb5fe84647ecfa95d920102097958e841f4a1405b1e1cedb5635c6beac8860",
+      "frontAxis": "-Z",
+      "upAxis": "+Y",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.493%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "2,100 nondegenerate faces, 1 closed shell(s), depth ratio 0.78."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 33,
+      "file": "models/033-lightning.glb",
+      "referenceUrl": "https://florr.io/petals/33.svg",
+      "referenceSha256": "13bb62849bfaad89c562c58d748a3a866b18f0e3dc40622044045df998baaf3a",
+      "sha256": "b67d82d470f8095b5e582d00a3b7c3b82307fe58997382cfc0c2c9d381f163cd",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Stellated cyan discharge crystal: alternating sharp ridges and separated tapering radial points converge on a high irregular core.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 96.798%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "39,200 nondegenerate faces, 1 closed shell(s), depth ratio 0.4399."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 35,
+      "file": "models/035-claw.glb",
+      "referenceUrl": "https://florr.io/petals/35.svg",
+      "referenceSha256": "beafb2a1e8d04b01c03deae99d2631e524a07778ef4cfe1c4f19ff1a41fc2369",
+      "sha256": "f12ae4e5cfc05715c33669bfb4a02fd7f8e38803f3c3ffc6f72a628b36748199",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Dark bifid hook, swept arched shell with a hollowed attachment socket and growth ridges on its reverse; tapered split end.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.440%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "8,224 nondegenerate faces, 1 closed shell(s), depth ratio 0.4229."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 36,
+      "file": "models/036-shell.glb",
+      "referenceUrl": "https://florr.io/petals/36.svg",
+      "referenceSha256": "8878d75514cd7765f8f1dbcb42676416c71eba9563bbee93cbbd41154bad9157",
+      "sha256": "33600b5d58aed279c147cbd3efac48a8543e2fe717b72f04af1789ac0b269169",
+      "frontAxis": "-Z",
+      "upAxis": "+Y",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.405%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "5,000 nondegenerate faces, 1 closed shell(s), depth ratio 0.2705."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 37,
+      "file": "models/037-cutter.glb",
+      "referenceUrl": "https://florr.io/petals/37.svg",
+      "referenceSha256": "c8e1db3d194753da271982146e490957ea69fe3b4be66e1c27c91bf6b8001d30",
+      "sha256": "104d360da2f6108fbf987b0d8e91b7f1a748c6eded71ce5331556bdbbffd90cb",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Eight-point steel cutter ring. Open central bore with concentric bevel, alternating pitched teeth, and honed edges.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 97.635%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "40,320 nondegenerate faces, 1 closed shell(s), depth ratio 0.1258."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 38,
+      "file": "models/038-dahlia.glb",
+      "referenceUrl": "https://florr.io/petals/38.svg",
+      "referenceSha256": "ddace275667d8781bcd10105f7668af05d2e4f3feabb3e9bb78c193adb4422bd",
+      "sha256": "0739fc44a8bddc53b378ddf6f550a2dab613c7c325c3fc9f66a051052bd7a38c",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Three independent rose-pink florets with individual domes, variable depth and scalloped green sepal collars tucked into the reverse.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 98.963%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "12,680 nondegenerate faces, 3 closed shell(s), depth ratio 0.3918."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 39,
+      "file": "models/039-uranium.glb",
+      "referenceUrl": "https://florr.io/petals/39.svg",
+      "referenceSha256": "46b83b230eb117eafd278aad2f668322b27ad9b3d453bfbb21a336ae69518133",
+      "sha256": "fcd7a1b94b0ae0b3f96cabec9dee5db1dbdc130ffcb3fbae0c110a1e0f909a2c",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Green ore crystal with a heptagonal crown and cleavage facets on the underside; broken mineral terraces step inward.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.315%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,956 nondegenerate faces, 1 closed shell(s), depth ratio 0.4884."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 40,
+      "file": "models/040-sponge.glb",
+      "referenceUrl": "https://florr.io/petals/40.svg",
+      "referenceSha256": "f9b2eefe803b6e997c1e6a61acded428a1d8101e17a7847b4173d3090b781be6",
+      "sha256": "5ec9500d6011e215ab190a2bed76119d2aa8c636e631263cfc0a6c6e1d42b537",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Lobed sea sponge with a convex crown, reverse side carved with irregular pore cups and nested shallow lips.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.592%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "15,256 nondegenerate faces, 1 closed shell(s), depth ratio 0.4373."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 41,
+      "file": "models/041-soil.glb",
+      "referenceUrl": "https://florr.io/petals/41.svg",
+      "referenceSha256": "349c303ed28634a62bcef01cc9e5c70070a383641b06e8dfdb73bbef42c34347",
+      "sha256": "cfe948b7176999f800381e87d943c8a7045ec6e5658206fbb72ab69ec03d6800",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Ochre clod. Sloping fractured cap, granular underside with gravel islands, branching channels and chipped planes.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.465%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "14,664 nondegenerate faces, 1 closed shell(s), depth ratio 0.4326."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 42,
+      "file": "models/042-fang.glb",
+      "referenceUrl": "https://florr.io/petals/42.svg",
+      "referenceSha256": "f62808d5ef372056ce64006fb2ab27869a7fb68944e2628d6cba6e12b03b61c9",
+      "sha256": "5692c0e027b8159ded314e29b5c42a171da6af092d7622e908001c0b4a7adb75",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Tapered red tooth with a curved spine, sharpened edges, and a hollow growth bowl plus transverse striations at the root.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.284%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "10,368 nondegenerate faces, 1 closed shell(s), depth ratio 0.5298."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 43,
+      "file": "models/043-third-eye.glb",
+      "referenceUrl": "https://florr.io/petals/43.svg",
+      "referenceSha256": "a84e71a2476af3365e03e46a4be1937af0435095fe76104c6ab51eba47898963",
+      "sha256": "d7722e3f9bae556af5904cae186278ca289c5d58b596f10cfcf82027f4f8a315",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Vertical almond eye with raised pale lens, pinched lids and ribbed posterior optic bulb. No invented iris on the official face.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 98.869%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "7,384 nondegenerate faces, 1 closed shell(s), depth ratio 0.5087."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 44,
+      "file": "models/044-peas.glb",
+      "referenceUrl": "https://florr.io/petals/44.svg",
+      "referenceSha256": "e542032fa5051ebd579ba898b8abcdad0fd427b53cc5c14c729b32bcecede601",
+      "sha256": "a9a0b85e5ab8672c1ede0718fee64945fe70be9c8c16ab3a784bb4fc4f6d8b64",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.458%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "2,000 nondegenerate faces, 1 closed shell(s), depth ratio 0.4443."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 45,
+      "file": "models/045-stick.glb",
+      "referenceUrl": "https://florr.io/petals/45.svg",
+      "referenceSha256": "fc1544211d3280c7f165293ba92bb35d7c74f81ff9a1eb630e96ea6b103cb494",
+      "sha256": "ef7df69fcac5f06c8fce7bfac7e16722f95b69c692b6478207ef86103b72f822",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.008%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "5,000 nondegenerate faces, 1 closed shell(s), depth ratio 0.2506."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 46,
+      "file": "models/046-clover.glb",
+      "referenceUrl": "https://florr.io/petals/46.svg",
+      "referenceSha256": "fa05bfdb7d34ff17d1b864b565a63f310bf16692e95bc79e978c07f82669876d",
+      "sha256": "fba91cc0213d4732e365af237a6472355455c6a44a82925e871383d49b8eac09",
+      "frontAxis": "+Y",
+      "upAxis": "-Z",
+      "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.075%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "10,300 nondegenerate faces, 1 closed shell(s), depth ratio 0.2599."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 47,
+      "file": "models/047-powder.glb",
+      "referenceUrl": "https://florr.io/petals/47.svg",
+      "referenceSha256": "145743f898e6716de3e105f86acf3290ad620b0a7b4fd14213f5e159ccff0b49",
+      "sha256": "1d061a246d78b690701d5cb4f654f422ad00fe2f4402c2448c350b65d9284c92",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Volumetric cluster of chalk grains. Each official circular grain contributes its own offset 3D spherical lobe and crystalline back, not one white slab.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.355%; RGB and alpha independently checked."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "14,440 nondegenerate faces, 1 closed shell(s), depth ratio 0.4719."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 48,
+      "file": "models/048-air.glb",
+      "referenceUrl": "https://florr.io/petals/48.svg",
+      "referenceSha256": "4fc54e58e45d19b5d557733c23f0de6cb272caf9e4d9cfdc38146d8ba75df53e",
+      "sha256": "6ebb448a8b79a5e3f03ce464e1fce143a6a883ca97d48d606a13056806d38d75",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Air: official art has zero object paths. Three wispy, horizontally separated stream surfaces viewed exactly edge-on in the canonical view. The side-only convention is illustrative, not an official shape.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Official label-only transparent face verified: zero frontal pixels, without inventing a silhouette."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Three deliberately open curved ribbons for a non-solid Air representation; no degenerate triangles."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+        }
+      }
+    },
+    {
+      "iconId": 49,
+      "file": "models/049-basil.glb",
+      "referenceUrl": "https://florr.io/petals/49.svg",
+      "referenceSha256": "d142168b3cf6cb9df4f850c07bf14e8199ddfcf1ffc8b1f30cd862f370dcc1c6",
+      "sha256": "c176a8ea6769a7e01f52924dec1487bbcfa68a6c63e6c4ff71ac82dd569c90fc",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Three keeled basil blades in three directions with cupped laminae, rolled edges and raised midribs; adapted from Golden Leaf profile language.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.416%; unsuffixed official artwork; no claim of all rarity renderings."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "6,198 triangles across 2 closed components; no open or nonmanifold edges."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 16730 side pixels."
+        }
+      }
+    },
+    {
+      "iconId": 50,
+      "file": "models/050-orange.glb",
+      "referenceUrl": "https://florr.io/petals/50.svg",
+      "referenceSha256": "be8f5f6a549964ac4095b8461c0aaf9dd13e6bad9ec719fb7e0ecbbb046eedd1",
+      "sha256": "4855020b5288bb08f7c09fa68b88017853045e9d220337c184cdb0e6da26861c",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Three round citrus bodies overlapping at different depths with three curled green leaves nestled against their peel.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.274%; unsuffixed official artwork; no claim of all rarity renderings."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "6,164 triangles across 1 closed components; no open or nonmanifold edges."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 40239 side pixels."
+        }
+      }
+    },
+    {
       "iconId": 53,
       "file": "models/053-relic.glb",
       "referenceUrl": "https://florr.io/petals/53.svg",
@@ -72,6 +1200,126 @@
         "render": {
           "passed": true,
           "evidence": "Actual glTFLoader WebGL2 rendered four different views without GL errors; side view had 19,019 coverage pixels."
+        }
+      }
+    },
+    {
+      "iconId": 58,
+      "file": "models/058-bone.glb",
+      "referenceUrl": "https://florr.io/petals/58.svg",
+      "referenceSha256": "8e7426a011b4981b5b6f1c14763bd4072f8c6f09f26301359e420ad90bd883bf",
+      "sha256": "447a01827b09c75e59de3bdfe66c395d9660fdf7818ab88d8eb9ebfe0e7f2712",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Curved bone shaft, deeply rounded twin condyles on both ends with a recessed rear marrow groove.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 98.641%; unsuffixed official artwork; no claim of all rarity renderings."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "6,200 triangles across 1 closed components; no open or nonmanifold edges."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 24063 side pixels."
+        }
+      }
+    },
+    {
+      "iconId": 63,
+      "file": "models/063-blood-stinger.glb",
+      "referenceUrl": "https://florr.io/petals/63.svg",
+      "referenceSha256": "9625c2b6d8a445067145d13255b720a73c95a87a23a473b74705d332da2f0bc3",
+      "sha256": "23e3219bb19be0f78e6ad81880c792a9dd1fcb5ec57fbab15d5b1280b0cdac66",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Asymmetric triangular sting with a lengthwise cutting arris, pointed tip and fluted thick heel.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 98.473%; unsuffixed official artwork; no claim of all rarity renderings."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "6,196 triangles across 3 closed components; no open or nonmanifold edges."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 24914 side pixels."
+        }
+      }
+    },
+    {
+      "iconId": 67,
+      "file": "models/067-dice.glb",
+      "referenceUrl": "https://florr.io/petals/67.svg",
+      "referenceSha256": "4d51aa19f818d0cc30a518567e0c31a212bdf5a56004e46474987393cd9941b5",
+      "sha256": "9667bf6af97e2cab97db056c9c849cceb22b0a1b44553696be99e0d012f101d3",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Rounded six-faced die: five inset front pips, two on the back and 1, 3, 4 and 6 inset on other faces.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.464%; unsuffixed official artwork; no claim of all rarity renderings."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "6,200 triangles across 1 closed components; no open or nonmanifold edges."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 62649 side pixels."
+        }
+      }
+    },
+    {
+      "iconId": 69,
+      "file": "models/069-battery.glb",
+      "referenceUrl": "https://florr.io/petals/69.svg",
+      "referenceSha256": "ccfb4a4993404f08c271bec4b7b77f082608a5af3ad52fb5cd677d1d752e96ed",
+      "sha256": "8c08a84add4d453a75197311ce900bd1edb99d21a249b33f4dcdb564404a0346",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Cylindrical battery casing, copper shoulder and protruding silver contact. Colored bands wrap around its circumference.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 98.809%; unsuffixed official artwork; no claim of all rarity renderings."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "6,200 triangles across 1 closed components; no open or nonmanifold edges."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 44017 side pixels."
+        }
+      }
+    },
+    {
+      "iconId": 70,
+      "file": "models/070-amulet.glb",
+      "referenceUrl": "https://florr.io/petals/70.svg",
+      "referenceSha256": "1a10e1018d65fadf5b61fdc2e4beaf1a30930d6943b9a178437d6d08ea8191ad",
+      "sha256": "6f2b33176467c65638ff16f75129b6cc4e4916472e131e01da91d1fffb5f6391",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Hexagonal gem in a stepped faceted setting with a raised polygonal table, bevels and pointed pavilion.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "SVG silhouette IoU 99.537%; unsuffixed official artwork; no claim of all rarity renderings."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "6,200 triangles across 1 closed components; no open or nonmanifold edges."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 19349 side pixels."
         }
       }
     },
@@ -99,6 +1347,54 @@
       }
     },
     {
+      "iconId": 77,
+      "file": "models/077-moon.glb",
+      "referenceUrl": "https://florr.io/petals/77.svg",
+      "referenceSha256": "0f4b99343b16c9a90f81f5834bca2e43b9f7fdd53ad9e7e4984ada80aefd00a2",
+      "sha256": "c89bedc45bb4fe8f35986b237388576ddbbe1ad426750e4d79fd4013929566c0",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Full lunar sphere, visible crater rings and floors physically displaced, independent crater bowls modeled on reverse.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.128%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,800 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 78,
+      "file": "models/078-privet.glb",
+      "referenceUrl": "https://florr.io/petals/78.svg",
+      "referenceSha256": "95097601de6820748a1147116ff59be11d33ae461acad9936e2ba5700832bf7f",
+      "sha256": "4e2325770aac0156f8b4a4c1009bf4bb0eb074ff98d2969455b4f115daa6bcb8",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Rounded deep-purple fruit, subtle tapered upper pole, small dimple on back.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.688%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,876 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
       "iconId": 79,
       "file": "models/079-glass.glb",
       "referenceUrl": "https://florr.io/petals/79.svg",
@@ -118,6 +1414,222 @@
         "render": {
           "passed": true,
           "evidence": "Three.js r180 GLTFLoader tested front, three-quarter, side and back, including embedded texture alpha in WebGL."
+        }
+      }
+    },
+    {
+      "iconId": 81,
+      "file": "models/081-orb.glb",
+      "referenceUrl": "https://florr.io/petals/81.svg",
+      "referenceSha256": "7ad2c2296320338c11b72f250e3909b51eaea7dec81171f46e3e01ef68b61939",
+      "sha256": "aa5adf12c613d8a02f81f690f343109a5b1ce0e6c0aa679634e2a990d7cc58a6",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Almost spherical orb with continuous equator and softer reverse shading; official teal rim and cyan center are preserved.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.654%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,940 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 82,
+      "file": "models/082-blueberries.glb",
+      "referenceUrl": "https://florr.io/petals/82.svg",
+      "referenceSha256": "a1948a147c51738cd771e1b0f2184c985e5e29ca12157f4bee74678cca9d310f",
+      "sha256": "7af99a961b8108d0c50f554d3fd482bd35ff031646f8830d01a33607f5478b88",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Four separately selectable elliptical berries in official overlap order. Slight axial offsets, each with an independent dimpled back; no added leaves.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.449%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "15,372 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 4 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 83,
+      "file": "models/083-magic-cotton.glb",
+      "referenceUrl": "https://florr.io/petals/83.svg",
+      "referenceSha256": "8eee8b694a45f00dd5348311b49e6d42d5acce549270f00e180e65151b1be574",
+      "sha256": "132d52c509e3326b4b1a2d3b52b2d5656c6fd84e24687f3ea6b5d2531f44fa32",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Lobed turquoise cotton with rounded coalescent tufts under the official scalloped contour and soft form variation on both faces.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.447%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,828 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 85,
+      "file": "models/085-magic-leaf.glb",
+      "referenceUrl": "https://florr.io/petals/85.svg",
+      "referenceSha256": "1b6017df576d0a02a6fcfd5c0a7dd216aa75080971c15abce688a9ba6953ce15",
+      "sha256": "c88bc72bf88768d7701c418c92bd50b09912ccc5cbc0292290df9fe06e66177f",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "The entire pinned Golden Leaf geometry and UV map are retained. The independent official Magic Leaf artwork uses identical paths with different color values; the two base tints are remapped across the full original UV atlas. Raised midrib, actual stem, folds, back and bevel all come from the same sculpt.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.503%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "8,952 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 87,
+      "file": "models/087-magic-eye.glb",
+      "referenceUrl": "https://florr.io/petals/87.svg",
+      "referenceSha256": "6f06d26c1f89b53cad454cfef8e68863aa44a3cc964eb519a3d5d5b5041f9d1d",
+      "sha256": "aa50dacd11f210bda93671d03d2ffdf84dc5f3bd6e8df31d3fd82fd5b958eebc",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Faceted, pointed cyan casing; projected black/white elliptical eye forms a continuous bulging lens. Back is simple ridged teal jewel.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 98.829%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "9,732 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 90,
+      "file": "models/090-coral.glb",
+      "referenceUrl": "https://florr.io/petals/90.svg",
+      "referenceSha256": "1edaae17ba9dd8beaf424a9fd15f68ac3166674bf5ea8bb5a91fe4249abf7e23",
+      "sha256": "5d7f0d7c93699b2668f58590637ef2b17f36e9f18eea73f55f40f53ff4cc528f",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Rounded purple coral fork. Each branch swells and arcs differently front to back; no flat cut ends.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.282%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "8,912 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 92,
+      "file": "models/092-nazar.glb",
+      "referenceUrl": "https://florr.io/petals/92.svg",
+      "referenceSha256": "5d4a3548232db07a05d941a5875fbf9594868a9c3c1161e9abcb9017b7c5f553",
+      "sha256": "1b36b21f18fda5cddd09baccd36fc7c98f88ca72eb824ef55964643bb8e0fd03",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Convex blue glass eye-bead, nested white, sky and charcoal enamel areas subtly stepped; plain cobalt back.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 99.447%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "13,612 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 95,
+      "file": "models/095-mecha-missile.glb",
+      "referenceUrl": "https://florr.io/petals/95.svg",
+      "referenceSha256": "15f235d55db35679e646fdc148e781284f2b7934c79bdd9353fe5e1b91d5ffb6",
+      "sha256": "b3df696babf86766adaff5ff752212c143f1604c0578144f0129e8f352fea0ca",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Two editable parts, sculptural orange/yellow flare and solid gray wedge with a red light. No functional components.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 98.468%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "7,072 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 2 mapped parts and actual multiview output."
+        }
+      }
+    },
+    {
+      "iconId": 96,
+      "file": "models/096-wax.glb",
+      "referenceUrl": "https://florr.io/petals/96.svg",
+      "referenceSha256": "b3ae2fd86ca029933f758a0ebe538d3e4869a8cfdab4470b4d29db927139fc13",
+      "sha256": "4eac189f15d5658abd5ad37a3df5a75e81938b5edef451f723cd68b1873a5a9a",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "shapeNote": "Rounded golden hexagonal wax puck, chamfered shoulders and low uneven mold crown; slightly dipped reverse.",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independently rendered against Inkscape SVG, IoU 98.424%; RGB and alpha disagreement measured."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "11,888 triangles with no welded boundary edges, flipped or degenerate faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
         }
       }
     },

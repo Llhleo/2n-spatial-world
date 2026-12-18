@@ -1,0 +1,2547 @@
+[
+  {
+    "id": 1,
+    "name": "basic",
+    "file": "models/001-basic.glb",
+    "glb_sha256": "f1ee6f9cd919d201befffd478d820bb6b7a3d9ab457e0a424bcb32e404104d78",
+    "source": "https://florr.io/petals/1.svg",
+    "source_sha256": "dd2ae82a587a01d75a9b6cf2c0bc1c375fe046318126deaaeaa3beb0c981992d",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99067,
+      "rgb_MAE255": 0.451,
+      "alpha_MAE255": 0.626,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.98966,
+        "rgb_MAE255": 0.491,
+        "alpha_MAE255": 0.633
+      },
+      "support_IoU10pct": 0.99451
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "basic",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.7049,
+      "visual_review": "Concentric face retains two clean zones; three-quarter and edge reveal a broad collar and gently recessed base."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Broad porcelain bead, convex crown held in a raised collar; rounded weight-bearing foot with shallow central recess.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          270,
+          271,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "basic_1",
+          8738,
+          8736
+        ],
+        [
+          "basic_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84757,
+          "rgb_std": 23.752
+        },
+        "front": {
+          "pixels": 84757,
+          "rgb_std": 41.717
+        },
+        "angle": {
+          "pixels": 69756,
+          "rgb_std": 37.066
+        },
+        "edge": {
+          "pixels": 61107,
+          "rgb_std": 32.969
+        },
+        "back": {
+          "pixels": 82956,
+          "rgb_std": 24.858
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 2,
+    "name": "light",
+    "file": "models/002-light.glb",
+    "glb_sha256": "aa61863ab346e7164154e0e54f3f54535c367f5a369e86245f7508f1d686a894",
+    "source": "https://florr.io/petals/2.svg",
+    "source_sha256": "7a4411ff4a7854f77dbc36b38351c6f9b82221fc953430e030df0e024e341821",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.9817,
+      "rgb_MAE255": 0.578,
+      "alpha_MAE255": 0.865,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.98107,
+        "rgb_MAE255": 0.623,
+        "alpha_MAE255": 0.861
+      },
+      "support_IoU10pct": 0.98783
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "light",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.418,
+      "visual_review": "Thinner than Basic, the white face stays rounded; shallow flutes resolve on the reverse."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Pared-down lens: shallow convex white membrane, softly rolled edge and a concave/fluted underside.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          202,
+          202,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "light_1",
+          8738,
+          8736
+        ],
+        [
+          "light_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84788,
+          "rgb_std": 23.496
+        },
+        "front": {
+          "pixels": 84788,
+          "rgb_std": 37.651
+        },
+        "angle": {
+          "pixels": 56320,
+          "rgb_std": 37.018
+        },
+        "edge": {
+          "pixels": 36326,
+          "rgb_std": 32.549
+        },
+        "back": {
+          "pixels": 81844,
+          "rgb_std": 19.207
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 3,
+    "name": "rock",
+    "file": "models/003-rock.glb",
+    "glb_sha256": "976d1998326299da6d5f07845019552da2d0a8dcc55e214fdb52d561c9e5a944",
+    "source": "https://florr.io/petals/3.svg",
+    "source_sha256": "b7aa1faf6110286e7f81a92c4bc01b383dde3b972ca215abd40ace09d0fcc7c3",
+    "camera": {
+      "front": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99232,
+      "rgb_MAE255": 0.877,
+      "alpha_MAE255": 0.514,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99356,
+        "rgb_MAE255": 0.829,
+        "alpha_MAE255": 0.478
+      },
+      "support_IoU10pct": 0.99187
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "rock",
+          "triangles": 800,
+          "vertices_welded": 402,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.36551,
+      "visual_review": "The five unequal mineral facets stay legible when rotated; reverse retains a beveled edge without adding decoration."
+    },
+    "provenance": {
+      "revision": "cef6b23dd5759e04311300d4bcad94cdc35ed5b7",
+      "repo": "Llhleo/2n-spatial-world",
+      "path": "public/assets/garden-petals/rock.glb",
+      "mode": "preserved byte-for-byte, newly verified"
+    },
+    "geometry_notes": "2n existing faceted five-sided rock, pitched crown and rough asymmetric lower faces.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          512,
+          512,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "rock",
+          402,
+          800
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 70333,
+          "rgb_std": 11.322
+        },
+        "front": {
+          "pixels": 70333,
+          "rgb_std": 26.174
+        },
+        "angle": {
+          "pixels": 49141,
+          "rgb_std": 27.566
+        },
+        "edge": {
+          "pixels": 33688,
+          "rgb_std": 18.727
+        },
+        "back": {
+          "pixels": 69155,
+          "rgb_std": 19.202
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 4,
+    "name": "square",
+    "file": "models/004-square.glb",
+    "glb_sha256": "a51a70c7a9e3f7a7a01a9eea62554146fa84f30ef4c731e9efba196357119bd1",
+    "source": "https://florr.io/petals/4.svg",
+    "source_sha256": "50f3ce987243b32fa73dadc2d1adb22aa401912be9646abdc56761c12f5f00e8",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99201,
+      "rgb_MAE255": 0.396,
+      "alpha_MAE255": 0.577,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99059,
+        "rgb_MAE255": 0.398,
+        "alpha_MAE255": 0.544
+      },
+      "support_IoU10pct": 0.99356
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "square",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.29679,
+      "visual_review": "The front has four rounded corners at the same tilt as the original; cast shoulders frame the rear recess."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Cast square sigil: planar center, rolled corners and hefty bevel; shaped rear face with recessed rectangular well.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          368,
+          368,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "square_1",
+          8738,
+          8736
+        ],
+        [
+          "square_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 59696,
+          "rgb_std": 64.396
+        },
+        "front": {
+          "pixels": 59696,
+          "rgb_std": 52.726
+        },
+        "angle": {
+          "pixels": 46766,
+          "rgb_std": 55.481
+        },
+        "edge": {
+          "pixels": 30501,
+          "rgb_std": 52.214
+        },
+        "back": {
+          "pixels": 60535,
+          "rgb_std": 44.93
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 5,
+    "name": "rose",
+    "file": "models/005-rose.glb",
+    "glb_sha256": "637a466c81dabc60ff92f82421446e705b9279cc3ba8b8a88dee9cae22b4d9f6",
+    "source": "https://florr.io/petals/5.svg",
+    "source_sha256": "56bb84c446b0e7b5e35c6c4dfbfd6a70a1ff94f3506f32763671c2c74318ac8e",
+    "camera": {
+      "front": [
+        0,
+        -1,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99069,
+      "rgb_MAE255": 0.366,
+      "alpha_MAE255": 0.625,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99414,
+        "rgb_MAE255": 0.314,
+        "alpha_MAE255": 0.456
+      },
+      "support_IoU10pct": 0.99463
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "rose",
+          "triangles": 34372,
+          "vertices_welded": 17188,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.3004,
+      "visual_review": "The original pink face and lipped rim survive rotation; the edge is rounded but intentionally much shallower than Basic."
+    },
+    "provenance": {
+      "revision": "cef6b23dd5759e04311300d4bcad94cdc35ed5b7",
+      "repo": "Llhleo/2n-spatial-world",
+      "path": "public/assets/companion-display/rose.glb",
+      "mode": "preserved byte-for-byte, newly verified"
+    },
+    "geometry_notes": "2n existing satin Rose; rounded center and soft concentric lip, not a literal rose blossom.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          1024,
+          1024,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "rose",
+          17188,
+          34372
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84743,
+          "rgb_std": 44.358
+        },
+        "front": {
+          "pixels": 84743,
+          "rgb_std": 46.18
+        },
+        "angle": {
+          "pixels": 52559,
+          "rgb_std": 46.54
+        },
+        "edge": {
+          "pixels": 26095,
+          "rgb_std": 45.279
+        },
+        "back": {
+          "pixels": 81341,
+          "rgb_std": 38.581
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 6,
+    "name": "stinger",
+    "file": "models/006-stinger.glb",
+    "glb_sha256": "4a3cbf0723caa93bc6508ea6568da7f7cc17f754a50641fedfe401b999beab5b",
+    "source": "https://florr.io/petals/6.svg",
+    "source_sha256": "7f60a1a9bb309a836a9d73a6da0413f3382637e38c7b7e1978c7753c65e5fe9c",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.98687,
+      "rgb_MAE255": 0.122,
+      "alpha_MAE255": 1.304,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.986,
+        "rgb_MAE255": 0.142,
+        "alpha_MAE255": 1.311
+      },
+      "support_IoU10pct": 0.99508
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "stinger",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.42832,
+      "visual_review": "The dark triangle reads without a busy engraving; the triangular dorsal ridge is structural from the side."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Small three-sided chitin tooth: angled keel concentrates from wide basal end into a single folded tip; ventral channel.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          162,
+          181,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "stinger_1",
+          8738,
+          8736
+        ],
+        [
+          "stinger_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 59295,
+          "rgb_std": 3.669
+        },
+        "front": {
+          "pixels": 59295,
+          "rgb_std": 15.572
+        },
+        "angle": {
+          "pixels": 36339,
+          "rgb_std": 38.745
+        },
+        "edge": {
+          "pixels": 31797,
+          "rgb_std": 37.111
+        },
+        "back": {
+          "pixels": 58304,
+          "rgb_std": 11.611
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 7,
+    "name": "iris",
+    "file": "models/007-iris.glb",
+    "glb_sha256": "248833f429bc4e98dfc148d8bc9d8d21ddb31839e2b2647cf8228c9a0fe8c7ba",
+    "source": "https://florr.io/petals/7.svg",
+    "source_sha256": "e8bedf7a5ccaa11a5c2e5ebeef02ac4ef41d08d67130f9b75312a9e2e07f2a99",
+    "camera": {
+      "front": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.9932,
+      "rgb_MAE255": 0.386,
+      "alpha_MAE255": 0.659,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99421,
+        "rgb_MAE255": 0.272,
+        "alpha_MAE255": 0.434
+      },
+      "support_IoU10pct": 0.99154
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "iris",
+          "triangles": 11000,
+          "vertices_welded": 5502,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.68306,
+      "visual_review": "The circular purple center stands above the rim. Its bead-like reverse is deeper than Rose."
+    },
+    "provenance": {
+      "revision": "cef6b23dd5759e04311300d4bcad94cdc35ed5b7",
+      "repo": "Llhleo/2n-spatial-world",
+      "path": "public/assets/companion-display/iris.glb",
+      "mode": "preserved byte-for-byte, newly verified"
+    },
+    "geometry_notes": "2n existing round iris: layered lilac bead and polished rim, native petal silhouette.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          1024,
+          2048,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "iris",
+          5958,
+          11000
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84150,
+          "rgb_std": 42.726
+        },
+        "front": {
+          "pixels": 84150,
+          "rgb_std": 54.02
+        },
+        "angle": {
+          "pixels": 67231,
+          "rgb_std": 51.425
+        },
+        "edge": {
+          "pixels": 58080,
+          "rgb_std": 45.733
+        },
+        "back": {
+          "pixels": 82976,
+          "rgb_std": 40.756
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 8,
+    "name": "wing",
+    "file": "models/008-wing.glb",
+    "glb_sha256": "4d157693cb85cdc67fdf51c17aaa514ae081aa2b63f60dc755e27ff12f87db82",
+    "source": "https://florr.io/petals/8.svg",
+    "source_sha256": "65c24c3bcd09f196cda4894bf840b8302e2f5007afece8c49e12258bb582bbef",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99113,
+      "rgb_MAE255": 0.621,
+      "alpha_MAE255": 0.671,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99067,
+        "rgb_MAE255": 0.565,
+        "alpha_MAE255": 0.676
+      },
+      "support_IoU10pct": 0.99187
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "wing",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.30363,
+      "visual_review": "The crescent stays open to the left/upward; tips turn in depth, with a molded stiffener and faint supporting ribs."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Curved crescent membrane: narrow arcing midline, thick proximal ridge, tips curl; alternating underside rib sweep.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          358,
+          306,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "wing_1",
+          8738,
+          8736
+        ],
+        [
+          "wing_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 43731,
+          "rgb_std": 23.115
+        },
+        "front": {
+          "pixels": 43731,
+          "rgb_std": 33.282
+        },
+        "angle": {
+          "pixels": 29637,
+          "rgb_std": 35.061
+        },
+        "edge": {
+          "pixels": 17703,
+          "rgb_std": 30.192
+        },
+        "back": {
+          "pixels": 41112,
+          "rgb_std": 20.418
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 9,
+    "name": "missile",
+    "file": "models/009-missile.glb",
+    "glb_sha256": "f1a63901174acdb095534cc881d5177a56bb78bc436977ba4d23d70e6d42856c",
+    "source": "https://florr.io/petals/9.svg",
+    "source_sha256": "a2a0876d75a71c1d5e83642191b16036f5d25716b12d9cd7a18e2573e01a6d75",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.9877,
+      "rgb_MAE255": 0.066,
+      "alpha_MAE255": 0.726,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.9878,
+        "rgb_MAE255": 0.063,
+        "alpha_MAE255": 0.711
+      },
+      "support_IoU10pct": 0.98954
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "missile",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.31751,
+      "visual_review": "The silhouette remains a stylized wedge, without adding unreferenced fins or machinery; thick shoulders lead into a narrow lower point."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Abstract tapered graphite game charm with three rounded ridges and fuller shoulder; decorative, no functional parts.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          258,
+          314,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "missile_1",
+          8738,
+          8736
+        ],
+        [
+          "missile_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 44691,
+          "rgb_std": 0.104
+        },
+        "front": {
+          "pixels": 44691,
+          "rgb_std": 31.042
+        },
+        "angle": {
+          "pixels": 27255,
+          "rgb_std": 12.917
+        },
+        "edge": {
+          "pixels": 21628,
+          "rgb_std": 11.163
+        },
+        "back": {
+          "pixels": 41817,
+          "rgb_std": 17.456
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 10,
+    "name": "grapes",
+    "file": "models/010-grapes.glb",
+    "glb_sha256": "95a19723c732fef51ae95b55bb7961b4dfbf050e8065f8bc4c2f068321f1fd67",
+    "source": "https://florr.io/petals/10.svg",
+    "source_sha256": "16cf358daa5093ee7fccf03cf98bbd37b206cff31655f1697e7801f99b243a6f",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.992,
+      "rgb_MAE255": 0.599,
+      "alpha_MAE255": 0.516,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99049,
+        "rgb_MAE255": 0.606,
+        "alpha_MAE255": 0.477
+      },
+      "support_IoU10pct": 0.99325
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "east berry",
+          "triangles": 10224,
+          "vertices_welded": 5114,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        },
+        {
+          "name": "south berry",
+          "triangles": 10224,
+          "vertices_welded": 5114,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        },
+        {
+          "name": "west berry",
+          "triangles": 10224,
+          "vertices_welded": 5114,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        },
+        {
+          "name": "crown berry",
+          "triangles": 10224,
+          "vertices_welded": 5114,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.77491,
+      "visual_review": "Four independent berry crowns overlap in the source order. Rotating reveals actual spherical backs and four calyx dimples."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Four individually closed and editable berries, wrapping their backs independently; stalk-end dimples and separate depth offsets.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          202,
+          202,
+          "srgb"
+        ],
+        [
+          202,
+          202,
+          "srgb"
+        ],
+        [
+          202,
+          202,
+          "srgb"
+        ],
+        [
+          202,
+          202,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "east_berry_1",
+          5114,
+          5112
+        ],
+        [
+          "east_berry_2",
+          5114,
+          5112
+        ],
+        [
+          "south_berry_1",
+          5114,
+          5112
+        ],
+        [
+          "south_berry_2",
+          5114,
+          5112
+        ],
+        [
+          "west_berry_1",
+          5114,
+          5112
+        ],
+        [
+          "west_berry_2",
+          5114,
+          5112
+        ],
+        [
+          "crown_berry_1",
+          5114,
+          5112
+        ],
+        [
+          "crown_berry_2",
+          5114,
+          5112
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 69420,
+          "rgb_std": 43.822
+        },
+        "front": {
+          "pixels": 69420,
+          "rgb_std": 56.48
+        },
+        "angle": {
+          "pixels": 57247,
+          "rgb_std": 53.226
+        },
+        "edge": {
+          "pixels": 50046,
+          "rgb_std": 45.672
+        },
+        "back": {
+          "pixels": 72466,
+          "rgb_std": 38.674
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 11,
+    "name": "cactus",
+    "file": "models/011-cactus.glb",
+    "glb_sha256": "ac780a405a0bf892c372ed50bea29568bea6425dd09202fa7939ec4cbdbfd8d6",
+    "source": "https://florr.io/petals/11.svg",
+    "source_sha256": "0a12f16e14e64e0a20cb118a7c3a85f3dbe9be7274ca59fa3ebbbbe15bf94746",
+    "camera": {
+      "front": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99025,
+      "rgb_MAE255": 0.404,
+      "alpha_MAE255": 0.355,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99337,
+        "rgb_MAE255": 0.338,
+        "alpha_MAE255": 0.438
+      },
+      "support_IoU10pct": 0.99184
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "cactus",
+          "triangles": 11000,
+          "vertices_welded": 5502,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.30786,
+      "visual_review": "The eight green points, central boss, sculpted flanks and simple reverse read at quarter-turn."
+    },
+    "provenance": {
+      "revision": "cef6b23dd5759e04311300d4bcad94cdc35ed5b7",
+      "repo": "Llhleo/2n-spatial-world",
+      "path": "public/assets/companion-display/cactus.glb",
+      "mode": "preserved byte-for-byte, newly verified"
+    },
+    "geometry_notes": "2n existing cactus with eight lobes, rolled shoulders, central green area and independent rear mass.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          1024,
+          2048,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "cactus",
+          5945,
+          11000
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 69597,
+          "rgb_std": 57.024
+        },
+        "front": {
+          "pixels": 69597,
+          "rgb_std": 57.589
+        },
+        "angle": {
+          "pixels": 45234,
+          "rgb_std": 59.165
+        },
+        "edge": {
+          "pixels": 25279,
+          "rgb_std": 55.74
+        },
+        "back": {
+          "pixels": 68007,
+          "rgb_std": 51.537
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 12,
+    "name": "faster",
+    "file": "models/012-faster.glb",
+    "glb_sha256": "ac605a147593c31c648a40df9d9b308e1d9fa39f31034e9d30a8a55cc8d3b88a",
+    "source": "https://florr.io/petals/12.svg",
+    "source_sha256": "27ebc9aefee1738f65ff28cb11a7c00fa0806a6b28cdc3b0477287f56db02500",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.9817,
+      "rgb_MAE255": 0.544,
+      "alpha_MAE255": 0.865,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.98107,
+        "rgb_MAE255": 0.586,
+        "alpha_MAE255": 0.861
+      },
+      "support_IoU10pct": 0.98783
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "faster",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.45349,
+      "visual_review": "Pale yellow face sits inside its dark collar; the pinwheel-like flutes are confined to the reverse."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Lemon-ivory lightweight spinner bead: raised interior, low winding fluting on reverse and satin edge.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          202,
+          202,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "faster_1",
+          8738,
+          8736
+        ],
+        [
+          "faster_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84788,
+          "rgb_std": 31.445
+        },
+        "front": {
+          "pixels": 84788,
+          "rgb_std": 40.21
+        },
+        "angle": {
+          "pixels": 55236,
+          "rgb_std": 39.883
+        },
+        "edge": {
+          "pixels": 38449,
+          "rgb_std": 33.696
+        },
+        "back": {
+          "pixels": 81782,
+          "rgb_std": 22.391
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 13,
+    "name": "bubble",
+    "file": "models/013-bubble.glb",
+    "glb_sha256": "8fe3f7499d20301bea99c092a4e4dcb081140f0073a5d9eab040613db98be12c",
+    "source": "https://florr.io/petals/13.svg",
+    "source_sha256": "525d5f917bc1e8a3f3c2e6307fbb2935881476fae4ab4a44ec0b9056202c4faf",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.96313,
+      "rgb_MAE255": 0.0,
+      "alpha_MAE255": 1.897,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.96103,
+        "rgb_MAE255": 0.0,
+        "alpha_MAE255": 2.145
+      },
+      "support_IoU10pct": 0.99255,
+      "transparent_metric_note": "For Bubble the center alpha is 89/255, exactly half of the rim 178/255. The 50%-of-peak test is primarily rim/highlight overlap. 10%-of-peak measures the complete visible silhouette."
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "bubble",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.88266,
+      "visual_review": "The front retains the white rim and single light spot; a full, translucent, rounded bubble is visible on rotation."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Closed rounded soap film; pale rim, domain-dependent translucency, a separate optically raised highlight and slight posterior meniscus.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          316,
+          317,
+          "srgb"
+        ],
+        [
+          316,
+          317,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "bubble_1",
+          8738,
+          8736
+        ],
+        [
+          "bubble_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84795,
+          "rgb_std": 0.0
+        },
+        "front": {
+          "pixels": 84795,
+          "rgb_std": 32.475
+        },
+        "angle": {
+          "pixels": 78842,
+          "rgb_std": 25.872
+        },
+        "edge": {
+          "pixels": 75459,
+          "rgb_std": 23.871
+        },
+        "back": {
+          "pixels": 84106,
+          "rgb_std": 21.62
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 14,
+    "name": "pollen",
+    "file": "models/014-pollen.glb",
+    "glb_sha256": "bf9252384eadb6882ab496fd67219f3d098783d34a20f6eca91e23180e87eaf1",
+    "source": "https://florr.io/petals/14.svg",
+    "source_sha256": "8cb60dce21cf8cca9f41e441f7f64dab4bb0499d350524a85f863d60b03831dc",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.9817,
+      "rgb_MAE255": 0.452,
+      "alpha_MAE255": 0.865,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.98107,
+        "rgb_MAE255": 0.487,
+        "alpha_MAE255": 0.861
+      },
+      "support_IoU10pct": 0.98783
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "pollen",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.75453,
+      "visual_review": "Saturated yellow center and ochre lip stay distinct; the reverse has individually recessed pollen pores."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Golden pollen grain: full round exine, sculpted small pits and subtle nonperiodic lobing on posterior.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          202,
+          202,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "pollen_1",
+          8738,
+          8736
+        ],
+        [
+          "pollen_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84788,
+          "rgb_std": 64.057
+        },
+        "front": {
+          "pixels": 84788,
+          "rgb_std": 60.245
+        },
+        "angle": {
+          "pixels": 70582,
+          "rgb_std": 57.239
+        },
+        "edge": {
+          "pixels": 63749,
+          "rgb_std": 52.181
+        },
+        "back": {
+          "pixels": 83168,
+          "rgb_std": 48.964
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 15,
+    "name": "dandelion",
+    "file": "models/015-dandelion.glb",
+    "glb_sha256": "349b2374b37aafe752835ce759d75b5171dc9c2d8d7e373de5547facdc27e352",
+    "source": "https://florr.io/petals/15.svg",
+    "source_sha256": "38b584554fc5a84329578054049ea23bde0cb133ac692865a5622cea717acbec",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99733,
+      "rgb_MAE255": 0.346,
+      "alpha_MAE255": 0.411,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99681,
+        "rgb_MAE255": 0.309,
+        "alpha_MAE255": 0.423
+      },
+      "support_IoU10pct": 0.99616
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "dark seed awn",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        },
+        {
+          "name": "white seed head",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.54796,
+      "visual_review": "Small dark protrusion is separate from the large white seed head; its offset is evident in profile."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "A dark stalk/nutlet mounted below a round white downy cap; each separately closed, modeled joint, elongated ridges on stalk.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          187,
+          242,
+          "srgb"
+        ],
+        [
+          248,
+          248,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "dark_seed_awn_1",
+          8738,
+          8736
+        ],
+        [
+          "dark_seed_awn_2",
+          8738,
+          8736
+        ],
+        [
+          "white_seed_head_1",
+          8738,
+          8736
+        ],
+        [
+          "white_seed_head_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 58038,
+          "rgb_std": 67.444
+        },
+        "front": {
+          "pixels": 58038,
+          "rgb_std": 64.857
+        },
+        "angle": {
+          "pixels": 44946,
+          "rgb_std": 65.469
+        },
+        "edge": {
+          "pixels": 39658,
+          "rgb_std": 65.296
+        },
+        "back": {
+          "pixels": 55535,
+          "rgb_std": 65.5
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 16,
+    "name": "beetle-egg",
+    "file": "models/016-beetle-egg.glb",
+    "glb_sha256": "d1f880bce21f7659fae1dfb57cc41d319c5336c096836935b44cf44b99568f23",
+    "source": "https://florr.io/petals/16.svg",
+    "source_sha256": "33cda914cf8e14be3e37145aefbdcb7544a716796aca4b87810f4bd1e771ab42",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99641,
+      "rgb_MAE255": 0.287,
+      "alpha_MAE255": 0.35,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99346,
+        "rgb_MAE255": 0.378,
+        "alpha_MAE255": 0.415
+      },
+      "support_IoU10pct": 0.99583
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "beetle-egg",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.64401,
+      "visual_review": "Cream egg remains asymmetrical about its long axis; inspection shows a rounded shoulder with a narrower underside and faint shell impressions."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Ovoid beetle egg with shifted mass along its axis; impressed pores and shallow rounded attachment mark on underside.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          294,
+          384,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "beetle-egg_1",
+          8738,
+          8736
+        ],
+        [
+          "beetle-egg_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 64694,
+          "rgb_std": 35.256
+        },
+        "front": {
+          "pixels": 64694,
+          "rgb_std": 41.79
+        },
+        "angle": {
+          "pixels": 56088,
+          "rgb_std": 38.72
+        },
+        "edge": {
+          "pixels": 53656,
+          "rgb_std": 33.095
+        },
+        "back": {
+          "pixels": 64306,
+          "rgb_std": 29.57
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 17,
+    "name": "antennae",
+    "file": "models/017-antennae.glb",
+    "glb_sha256": "cbae81cdb369e93b5c3778ded923a02757b635b1fbfc0e9e0d1cb1038b86de8e",
+    "source": "https://florr.io/petals/17.svg",
+    "source_sha256": "828a84ea23f61e1d2bc811c2f44265baa927be1453dc632170853922e807339b",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99081,
+      "rgb_MAE255": 0.061,
+      "alpha_MAE255": 1.096,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99099,
+        "rgb_MAE255": 0.056,
+        "alpha_MAE255": 1.101
+      },
+      "support_IoU10pct": 0.99037
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "left feeler",
+          "triangles": 10224,
+          "vertices_welded": 5114,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        },
+        {
+          "name": "right feeler",
+          "triangles": 10224,
+          "vertices_welded": 5114,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.16363,
+      "visual_review": "Two separate black arcs remain open between their tips and roots; each has a tapered oval cross-section."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Two separate tapered antennae: arced centerlines, swept tips, axial camber and subtle segment articulations.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          157,
+          328,
+          "srgb"
+        ],
+        [
+          157,
+          328,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "left_feeler_1",
+          5114,
+          5112
+        ],
+        [
+          "left_feeler_2",
+          5114,
+          5112
+        ],
+        [
+          "right_feeler_1",
+          5114,
+          5112
+        ],
+        [
+          "right_feeler_2",
+          5114,
+          5112
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 26026,
+          "rgb_std": 0.13
+        },
+        "front": {
+          "pixels": 26026,
+          "rgb_std": 23.644
+        },
+        "angle": {
+          "pixels": 19984,
+          "rgb_std": 14.378
+        },
+        "edge": {
+          "pixels": 11307,
+          "rgb_std": 19.551
+        },
+        "back": {
+          "pixels": 25483,
+          "rgb_std": 13.132
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 18,
+    "name": "heavy",
+    "file": "models/018-heavy.glb",
+    "glb_sha256": "2ceeff38283fe1e4f4dde73ef7a0d027d2f89880c3db15108b604cfcb1e6ba1b",
+    "source": "https://florr.io/petals/18.svg",
+    "source_sha256": "c613590a7e5daf56e753e9213088832874b34c88f8c653b9c3c26489027a9a6d",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99425,
+      "rgb_MAE255": 0.35,
+      "alpha_MAE255": 0.298,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99072,
+        "rgb_MAE255": 0.546,
+        "alpha_MAE255": 0.398
+      },
+      "support_IoU10pct": 0.99422
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "heavy",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.87806,
+      "visual_review": "The light circular patch follows the dark face and has slight raised relief; graphite mass remains visibly rounded on the reverse."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Polished dark heavy ball with raised reflection patch following the outer curvature; shallow rear impact depression.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          408,
+          408,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "heavy_1",
+          8738,
+          8736
+        ],
+        [
+          "heavy_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84710,
+          "rgb_std": 39.688
+        },
+        "front": {
+          "pixels": 84710,
+          "rgb_std": 49.741
+        },
+        "angle": {
+          "pixels": 78292,
+          "rgb_std": 48.391
+        },
+        "edge": {
+          "pixels": 74462,
+          "rgb_std": 39.622
+        },
+        "back": {
+          "pixels": 83980,
+          "rgb_std": 24.449
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 19,
+    "name": "yin-yang",
+    "file": "models/019-yin-yang.glb",
+    "glb_sha256": "1c63b9080b15055d3ce35a8e4842fc452126f526173c8ba137c0b9e28b0664ac",
+    "source": "https://florr.io/petals/19.svg",
+    "source_sha256": "1a8274529b9912572a181926cb25c80b3d968d07693d3d09e7ca2ba61d95e8b2",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99441,
+      "rgb_MAE255": 0.689,
+      "alpha_MAE255": 0.506,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.993,
+        "rgb_MAE255": 0.78,
+        "alpha_MAE255": 0.47
+      },
+      "support_IoU10pct": 0.99578
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "yin-yang",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.41135,
+      "visual_review": "The two light/dark lobes follow the sigmoid boundary around a solid medallion; reverse retains the paired tones instead of a generic gray backing."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Two opposing glazed lobes share one rounded mineral disc; sigmoid contact groove is incised, not merely colored. Rear follows reversed flutes.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          316,
+          317,
+          "srgb"
+        ],
+        [
+          316,
+          317,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "yin-yang_1",
+          8738,
+          8736
+        ],
+        [
+          "yin-yang_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 84412,
+          "rgb_std": 92.961
+        },
+        "front": {
+          "pixels": 84412,
+          "rgb_std": 92.798
+        },
+        "angle": {
+          "pixels": 54999,
+          "rgb_std": 90.885
+        },
+        "edge": {
+          "pixels": 35094,
+          "rgb_std": 65.01
+        },
+        "back": {
+          "pixels": 81496,
+          "rgb_std": 75.165
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 20,
+    "name": "web",
+    "file": "models/020-web.glb",
+    "glb_sha256": "e5b0fdec7d99c61306d6becd385774bfd10ae4d757e2540baa796ab28aa98e8b",
+    "source": "https://florr.io/petals/20.svg",
+    "source_sha256": "dabc1459d53a7a2cee554937a019d6feb8c94e0193a3889a2647010d5e2b87f0",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.98945,
+      "rgb_MAE255": 0.516,
+      "alpha_MAE255": 0.873,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.98914,
+        "rgb_MAE255": 0.517,
+        "alpha_MAE255": 0.836
+      },
+      "support_IoU10pct": 0.99256
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "web",
+          "triangles": 20520,
+          "vertices_welded": 10262,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.20464,
+      "visual_review": "Five tips and concave bridges remain distinct; edge and reverse show tension across the continuous silky membrane."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Five anchor points tension a continuous silk canopy. Center dips and five converging ribs remain visible underneath.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          281,
+          274,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "web_1",
+          10262,
+          10260
+        ],
+        [
+          "web_2",
+          10262,
+          10260
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 60742,
+          "rgb_std": 23.223
+        },
+        "front": {
+          "pixels": 60742,
+          "rgb_std": 22.488
+        },
+        "angle": {
+          "pixels": 37543,
+          "rgb_std": 23.683
+        },
+        "edge": {
+          "pixels": 17375,
+          "rgb_std": 18.948
+        },
+        "back": {
+          "pixels": 58523,
+          "rgb_std": 18.361
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 21,
+    "name": "honey",
+    "file": "models/021-honey.glb",
+    "glb_sha256": "0af054cbe3fe75448de79b0e783a230516f11f0fac5c74a1d88df0e9ecbf087b",
+    "source": "https://florr.io/petals/21.svg",
+    "source_sha256": "ceee113213c87c19eb05f1ed727cdfa3f4434e6fb4f6dd6c6b61eb86ec30033d",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99728,
+      "rgb_MAE255": 0.229,
+      "alpha_MAE255": 0.429,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99479,
+        "rgb_MAE255": 0.245,
+        "alpha_MAE255": 0.428
+      },
+      "support_IoU10pct": 0.99743
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "honey",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.63523,
+      "visual_review": "Amber rim and rounded corners stay recognizable; underside swells toward an off-center pool rather than a flat hexagonal back."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Rounded six-sided honey drop; swelling upper meniscus, asymmetrical sag and faint concentric flow ridges under the base.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          294,
+          283,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "honey_1",
+          8738,
+          8736
+        ],
+        [
+          "honey_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 80599,
+          "rgb_std": 81.223
+        },
+        "front": {
+          "pixels": 80599,
+          "rgb_std": 71.74
+        },
+        "angle": {
+          "pixels": 68991,
+          "rgb_std": 69.216
+        },
+        "edge": {
+          "pixels": 52589,
+          "rgb_std": 63.023
+        },
+        "back": {
+          "pixels": 81473,
+          "rgb_std": 59.081
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 22,
+    "name": "leaf",
+    "file": "models/022-leaf.glb",
+    "glb_sha256": "f6f4dc908a775c2efbb523a6dad1dd3139dfe34810eab041703dbe6a7e86171d",
+    "source": "https://florr.io/petals/22.svg",
+    "source_sha256": "b2f18380d888f96148a4e5717a39a96c2e20c0ce919dadf5610dc38a78cfc337",
+    "camera": {
+      "front": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.9925,
+      "rgb_MAE255": 0.28,
+      "alpha_MAE255": 0.559,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99357,
+        "rgb_MAE255": 0.244,
+        "alpha_MAE255": 0.477
+      },
+      "support_IoU10pct": 0.99313
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "leaf",
+          "triangles": 8952,
+          "vertices_welded": 4478,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.31832,
+      "visual_review": "The diagonal leaf stays asymmetrical and has a real folded lamina, raised midrib and uninterrupted curved stem."
+    },
+    "provenance": {
+      "revision": "cef6b23dd5759e04311300d4bcad94cdc35ed5b7",
+      "repo": "Llhleo/2n-spatial-world",
+      "path": "public/assets/garden-petals/leaf.glb",
+      "mode": "preserved byte-for-byte, newly verified"
+    },
+    "geometry_notes": "2n existing asymmetric blade with compliant stem, S-camber and raised rib, from the same modeling family as Golden Leaf.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          512,
+          512,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "leaf",
+          4478,
+          8952
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 52900,
+          "rgb_std": 50.275
+        },
+        "front": {
+          "pixels": 52900,
+          "rgb_std": 53.412
+        },
+        "angle": {
+          "pixels": 28747,
+          "rgb_std": 53.056
+        },
+        "edge": {
+          "pixels": 19215,
+          "rgb_std": 46.636
+        },
+        "back": {
+          "pixels": 50609,
+          "rgb_std": 49.076
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 23,
+    "name": "salt",
+    "file": "models/023-salt.glb",
+    "glb_sha256": "323d0cd51e64cc1545ac6b150c021bc3e3886c33af7957987a1d6dfbfe630cb8",
+    "source": "https://florr.io/petals/23.svg",
+    "source_sha256": "2bb5ec049649b0d15f2ba4af03e20a4600653d95a4b00bc8a9cdf06fe03360f6",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99369,
+      "rgb_MAE255": 0.434,
+      "alpha_MAE255": 0.492,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.99474,
+        "rgb_MAE255": 0.349,
+        "alpha_MAE255": 0.424
+      },
+      "support_IoU10pct": 0.99473
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "salt",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.48543,
+      "visual_review": "Several unequal mineral planes meet at the broad white crown, with a stepped irregular underside and angular silhouette."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Angular opaque mineral grain, broad crystalline terraces and intersecting cleavage planes on front and back.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          313,
+          298,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "salt_1",
+          8738,
+          8736
+        ],
+        [
+          "salt_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 73531,
+          "rgb_std": 23.671
+        },
+        "front": {
+          "pixels": 73531,
+          "rgb_std": 35.971
+        },
+        "angle": {
+          "pixels": 58106,
+          "rgb_std": 33.766
+        },
+        "edge": {
+          "pixels": 41877,
+          "rgb_std": 29.701
+        },
+        "back": {
+          "pixels": 72591,
+          "rgb_std": 19.48
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  },
+  {
+    "id": 24,
+    "name": "rice",
+    "file": "models/024-rice.glb",
+    "glb_sha256": "b5dfe1eef33771592f916118c0d964169626e528223c4feafc8417ccceba78a6",
+    "source": "https://florr.io/petals/24.svg",
+    "source_sha256": "778aa24ae36192e933a774a3614f10f2bab98f6df926cd437581df52394d80b4",
+    "camera": {
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gate1": {
+      "silhouette_IoU": 0.99294,
+      "rgb_MAE255": 0.598,
+      "alpha_MAE255": 0.589,
+      "WebGL_orthographic_crosscheck": {
+        "silhouette_IoU": 0.98908,
+        "rgb_MAE255": 0.702,
+        "alpha_MAE255": 0.715
+      },
+      "support_IoU10pct": 0.99262
+    },
+    "gate2": {
+      "meshes": [
+        {
+          "name": "rice",
+          "triangles": 17472,
+          "vertices_welded": 8738,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "degenerate_triangles": 0,
+          "signed_volume_positive": true,
+          "euler_characteristic": 2
+        }
+      ],
+      "depth_to_longest_front_dimension": 0.38922,
+      "visual_review": "The bent oblong body has two smoothly rounded ends; reverse reveals its longitudinal grain groove."
+    },
+    "provenance": {
+      "mode": "new authored mesh",
+      "generator": "sources/sculpt.py"
+    },
+    "geometry_notes": "Curved rice grain with lenticular section, rounded tapered ends and a carved ventral crease following its bent long axis.",
+    "gate3": {
+      "renderer": "Three.js r180 / GLTFLoader / Chromium SwiftShader",
+      "decodedTextures": [
+        [
+          262,
+          240,
+          "srgb"
+        ]
+      ],
+      "primitives": [
+        [
+          "rice_1",
+          8738,
+          8736
+        ],
+        [
+          "rice_2",
+          8738,
+          8736
+        ]
+      ],
+      "view_pixels": {
+        "albedo": {
+          "pixels": 52970,
+          "rgb_std": 22.893
+        },
+        "front": {
+          "pixels": 52970,
+          "rgb_std": 34.767
+        },
+        "angle": {
+          "pixels": 37793,
+          "rgb_std": 26.707
+        },
+        "edge": {
+          "pixels": 28647,
+          "rgb_std": 23.509
+        },
+        "back": {
+          "pixels": 50142,
+          "rgb_std": 23.909
+        }
+      }
+    },
+    "pass_flags": {
+      "front": true,
+      "topology": true,
+      "runtime": true
+    }
+  }
+]

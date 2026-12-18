@@ -1,0 +1,1750 @@
+{
+  "scope": [
+    25,
+    48
+  ],
+  "count": 23,
+  "passed": 23,
+  "records": [
+    {
+      "id": 25,
+      "slug": "corn",
+      "sha256": "cfe1c847aed56be5adba7be14d7c31afeaed48cda92d54141fa7006c209e73d1",
+      "officialSVG": "https://florr.io/petals/25.svg",
+      "sourceSHA256": "093e695220b78526c44226f07147c9a01755e80f93f642eb8117f7bf764240c2",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99173,
+        "foregroundRGB_MAE255": 0.347,
+        "foregroundAlpha_MAE255": 0.507,
+        "sourcePixels": 46799,
+        "outputPixels": 47159,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 13692,
+        "weldedVertices": 6848,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 3489,
+        "depthToSpan": 0.499,
+        "relativeSignedVolume": 0.206962
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 34503,
+          "oblique": 26268,
+          "edge": 19651,
+          "back": 31672
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "cfe1c847aed56be5adba7be14d7c31afeaed48cda92d54141fa7006c209e73d1",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 70735
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "cfe1c847aed56be5adba7be14d7c31afeaed48cda92d54141fa7006c209e73d1",
+        "pass": true
+      },
+      "model": "models/025-corn.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Dented kernel with an asymmetric starchy crown, rounded flanks, and recessed germ with crease at the base.",
+      "pass": true
+    },
+    {
+      "id": 26,
+      "slug": "sand",
+      "sha256": "e5e377abac6d64752ac33dc8153064e33064ccbf813d145cde35b89bf775f10f",
+      "officialSVG": "https://florr.io/petals/26.svg",
+      "sourceSHA256": "ba9ef2a5f6ed2db5818f43fc00541f9741d67a4bf7fadb082bfbef5b940549d0",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99585,
+        "foregroundRGB_MAE255": 0.469,
+        "foregroundAlpha_MAE255": 0.564,
+        "sourcePixels": 39591,
+        "outputPixels": 39720,
+        "front": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 7200,
+        "weldedVertices": 3608,
+        "shells": 4,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1574,
+        "depthToSpan": 0.2318,
+        "relativeSignedVolume": 0.061542
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 1024,
+            "height": 2048,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 29146,
+          "oblique": 17473,
+          "edge": 8204,
+          "back": 25972
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "e5e377abac6d64752ac33dc8153064e33064ccbf813d145cde35b89bf775f10f",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 1024,
+            "height": 2048,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 58605
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "e5e377abac6d64752ac33dc8153064e33064ccbf813d145cde35b89bf775f10f",
+        "pass": true
+      },
+      "model": "models/026-sand.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/desert-petals/sand.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "pass": true
+    },
+    {
+      "id": 27,
+      "slug": "pincer",
+      "sha256": "f06c22d40ca5b3cecec264ac58dad9950badd75019068cd83ede15dcad7620a0",
+      "officialSVG": "https://florr.io/petals/27.svg",
+      "sourceSHA256": "e3a98784870c3d72db6934212e7f1c1fb48e993974421235e3b6efaec638b7b3",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99013,
+        "foregroundRGB_MAE255": 0.154,
+        "foregroundAlpha_MAE255": 0.704,
+        "sourcePixels": 30699,
+        "outputPixels": 30770,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 5000,
+        "weldedVertices": 2502,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1434,
+        "depthToSpan": 0.2518,
+        "relativeSignedVolume": 0.070729
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 22586,
+          "oblique": 16086,
+          "edge": 9956,
+          "back": 20307
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "f06c22d40ca5b3cecec264ac58dad9950badd75019068cd83ede15dcad7620a0",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 44146
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "f06c22d40ca5b3cecec264ac58dad9950badd75019068cd83ede15dcad7620a0",
+        "pass": true
+      },
+      "model": "models/027-pincer.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/desert-petals/pincer.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "pass": true
+    },
+    {
+      "id": 28,
+      "slug": "yucca",
+      "sha256": "78df35068c5db2554812d45e3c7e135b8a870293505344ccb4bc2dc19925f01e",
+      "officialSVG": "https://florr.io/petals/28.svg",
+      "sourceSHA256": "07d92d4f703d3bdbf461bb83443dd5aaf34d3f188cd8a374aef7279175930267",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99519,
+        "foregroundRGB_MAE255": 0.248,
+        "foregroundAlpha_MAE255": 0.599,
+        "sourcePixels": 32896,
+        "outputPixels": 33013,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 9924,
+        "weldedVertices": 4964,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 2634,
+        "depthToSpan": 0.3843,
+        "relativeSignedVolume": 0.067139
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 24258,
+          "oblique": 13150,
+          "edge": 10444,
+          "back": 22707
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "78df35068c5db2554812d45e3c7e135b8a870293505344ccb4bc2dc19925f01e",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 58800
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "78df35068c5db2554812d45e3c7e135b8a870293505344ccb4bc2dc19925f01e",
+        "pass": true
+      },
+      "model": "models/028-yucca.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Fleshy spear leaf. Longitudinal S-curl, transverse fold, rounded midrib and underside lateral channels, based on the project Golden Leaf fold.",
+      "pass": true
+    },
+    {
+      "id": 29,
+      "slug": "magnet",
+      "sha256": "0da38c5edcc5251f804e9b0cdc712717a20a0eb0b118a3ed7a7a6ee39c7ed75e",
+      "officialSVG": "https://florr.io/petals/29.svg",
+      "sourceSHA256": "a07879500b5792f1e7c718c45ec1471287ab224859ce1fa6c643d0f3154c7599",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99396,
+        "foregroundRGB_MAE255": 0.295,
+        "foregroundAlpha_MAE255": 0.624,
+        "sourcePixels": 45196,
+        "outputPixels": 45240,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 13596,
+        "weldedVertices": 6800,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1917,
+        "depthToSpan": 0.2987,
+        "relativeSignedVolume": 0.148551
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 33213,
+          "oblique": 25428,
+          "edge": 14602,
+          "back": 30761
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "0da38c5edcc5251f804e9b0cdc712717a20a0eb0b118a3ed7a7a6ee39c7ed75e",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 69793
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "0da38c5edcc5251f804e9b0cdc712717a20a0eb0b118a3ed7a7a6ee39c7ed75e",
+        "pass": true
+      },
+      "model": "models/029-magnet.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Bent U-bar with rounded magnetic poles, chamfered cross section and two shallow pole-face rings on the reverse; lacquer follows each pole.",
+      "pass": true
+    },
+    {
+      "id": 30,
+      "slug": "yggdrasil",
+      "sha256": "930b53ab5496dac5597cf172a62b7588c0ae99f2bb9fc729aa694a4f3c198801",
+      "officialSVG": "https://florr.io/petals/30.svg",
+      "sourceSHA256": "eb5bf68fad5bf565bb7bb6c7f6d6f885d70d4cfb17f23803a8b279279544801c",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99325,
+        "foregroundRGB_MAE255": 0.529,
+        "foregroundAlpha_MAE255": 0.575,
+        "sourcePixels": 50754,
+        "outputPixels": 51095,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 14812,
+        "weldedVertices": 7408,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 3004,
+        "depthToSpan": 0.3871,
+        "relativeSignedVolume": 0.080709
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 37481,
+          "oblique": 23744,
+          "edge": 13600,
+          "back": 32187
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "930b53ab5496dac5597cf172a62b7588c0ae99f2bb9fc729aa694a4f3c198801",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 65207
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "930b53ab5496dac5597cf172a62b7588c0ae99f2bb9fc729aa694a4f3c198801",
+        "pass": true
+      },
+      "model": "models/030-yggdrasil.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Dry Yggdrasil leaf. Rolled tips and serrations, alternating folded lamina, raised veins against recessed intervein tissue, thicker woody stem. Golden Leaf reference.",
+      "pass": true
+    },
+    {
+      "id": 31,
+      "slug": "starfish",
+      "sha256": "a15f20940c80bf488ae0465d070d8ef8b71253efadb1afe02b8f96ee854882ce",
+      "officialSVG": "https://florr.io/petals/31.svg",
+      "sourceSHA256": "e71073f3209f0caae9ca7fcdbe77e54c42563c1cdbd1716cb8128a946243ba43",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99131,
+        "foregroundRGB_MAE255": 0.467,
+        "foregroundAlpha_MAE255": 0.682,
+        "sourcePixels": 31453,
+        "outputPixels": 31560,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 5000,
+        "weldedVertices": 2502,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1481,
+        "depthToSpan": 0.276,
+        "relativeSignedVolume": 0.075158
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 23191,
+          "oblique": 15484,
+          "edge": 10817,
+          "back": 20543
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "a15f20940c80bf488ae0465d070d8ef8b71253efadb1afe02b8f96ee854882ce",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 49038
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "a15f20940c80bf488ae0465d070d8ef8b71253efadb1afe02b8f96ee854882ce",
+        "pass": true
+      },
+      "model": "models/031-starfish.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/ocean-petals/starfish.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "pass": true
+    },
+    {
+      "id": 32,
+      "slug": "pearl",
+      "sha256": "40bb5fe84647ecfa95d920102097958e841f4a1405b1e1cedb5635c6beac8860",
+      "officialSVG": "https://florr.io/petals/32.svg",
+      "sourceSHA256": "b351464ba8022ec78dab755fc233575605fef310ccfbd800b0657e9cde655d9f",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99493,
+        "foregroundRGB_MAE255": 2.379,
+        "foregroundAlpha_MAE255": 0.375,
+        "sourcePixels": 56328,
+        "outputPixels": 56180,
+        "front": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 2100,
+        "weldedVertices": 1052,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 283,
+        "depthToSpan": 0.78,
+        "relativeSignedVolume": 0.405402
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 512,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 41080,
+          "oblique": 35364,
+          "edge": 32114,
+          "back": 39039
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "40bb5fe84647ecfa95d920102097958e841f4a1405b1e1cedb5635c6beac8860",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 512,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 81829
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "40bb5fe84647ecfa95d920102097958e841f4a1405b1e1cedb5635c6beac8860",
+        "pass": true
+      },
+      "model": "models/032-pearl.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/ocean-petals/pearl.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "pass": true
+    },
+    {
+      "id": 33,
+      "slug": "lightning",
+      "sha256": "b67d82d470f8095b5e582d00a3b7c3b82307fe58997382cfc0c2c9d381f163cd",
+      "officialSVG": "https://florr.io/petals/33.svg",
+      "sourceSHA256": "13bb62849bfaad89c562c58d748a3a866b18f0e3dc40622044045df998baaf3a",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.96798,
+        "foregroundRGB_MAE255": 1.158,
+        "foregroundAlpha_MAE255": 1.69,
+        "sourcePixels": 27773,
+        "outputPixels": 28643,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 39200,
+        "weldedVertices": 19602,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 4115,
+        "depthToSpan": 0.4399,
+        "relativeSignedVolume": 0.064566
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 21045,
+          "oblique": 16096,
+          "edge": 12159,
+          "back": 19831
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "b67d82d470f8095b5e582d00a3b7c3b82307fe58997382cfc0c2c9d381f163cd",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 54345
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "b67d82d470f8095b5e582d00a3b7c3b82307fe58997382cfc0c2c9d381f163cd",
+        "pass": true
+      },
+      "model": "models/033-lightning.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Stellated cyan discharge crystal: alternating sharp ridges and separated tapering radial points converge on a high irregular core.",
+      "pass": true
+    },
+    {
+      "id": 35,
+      "slug": "claw",
+      "sha256": "f12ae4e5cfc05715c33669bfb4a02fd7f8e38803f3c3ffc6f72a628b36748199",
+      "officialSVG": "https://florr.io/petals/35.svg",
+      "sourceSHA256": "beafb2a1e8d04b01c03deae99d2631e524a07778ef4cfe1c4f19ff1a41fc2369",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.9944,
+        "foregroundRGB_MAE255": 0.1,
+        "foregroundAlpha_MAE255": 0.564,
+        "sourcePixels": 27234,
+        "outputPixels": 27241,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 8224,
+        "weldedVertices": 4114,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 2562,
+        "depthToSpan": 0.4229,
+        "relativeSignedVolume": 0.067266
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 20083,
+          "oblique": 13821,
+          "edge": 9709,
+          "back": 18118
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "f12ae4e5cfc05715c33669bfb4a02fd7f8e38803f3c3ffc6f72a628b36748199",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 49937
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "f12ae4e5cfc05715c33669bfb4a02fd7f8e38803f3c3ffc6f72a628b36748199",
+        "pass": true
+      },
+      "model": "models/035-claw.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Dark bifid hook, swept arched shell with a hollowed attachment socket and growth ridges on its reverse; tapered split end.",
+      "pass": true
+    },
+    {
+      "id": 36,
+      "slug": "shell",
+      "sha256": "33600b5d58aed279c147cbd3efac48a8543e2fe717b72f04af1789ac0b269169",
+      "officialSVG": "https://florr.io/petals/36.svg",
+      "sourceSHA256": "8878d75514cd7765f8f1dbcb42676416c71eba9563bbee93cbbd41154bad9157",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99405,
+        "foregroundRGB_MAE255": 0.583,
+        "foregroundAlpha_MAE255": 0.533,
+        "sourcePixels": 41011,
+        "outputPixels": 41058,
+        "front": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 5000,
+        "weldedVertices": 2502,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1476,
+        "depthToSpan": 0.2705,
+        "relativeSignedVolume": 0.101995
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 30081,
+          "oblique": 19548,
+          "edge": 11278,
+          "back": 27023
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "33600b5d58aed279c147cbd3efac48a8543e2fe717b72f04af1789ac0b269169",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 63766
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "33600b5d58aed279c147cbd3efac48a8543e2fe717b72f04af1789ac0b269169",
+        "pass": true
+      },
+      "model": "models/036-shell.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/ocean-petals/shell.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "pass": true
+    },
+    {
+      "id": 37,
+      "slug": "cutter",
+      "sha256": "104d360da2f6108fbf987b0d8e91b7f1a748c6eded71ce5331556bdbbffd90cb",
+      "officialSVG": "https://florr.io/petals/37.svg",
+      "sourceSHA256": "c8e1db3d194753da271982146e490957ea69fe3b4be66e1c27c91bf6b8001d30",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.97635,
+        "foregroundRGB_MAE255": 0.105,
+        "foregroundAlpha_MAE255": 2.332,
+        "sourcePixels": 15247,
+        "outputPixels": 15341,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 40320,
+        "weldedVertices": 20160,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1246,
+        "depthToSpan": 0.1258,
+        "relativeSignedVolume": 0.015268
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 11587,
+          "oblique": 10183,
+          "edge": 5721,
+          "back": 10379
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "104d360da2f6108fbf987b0d8e91b7f1a748c6eded71ce5331556bdbbffd90cb",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 25368
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "104d360da2f6108fbf987b0d8e91b7f1a748c6eded71ce5331556bdbbffd90cb",
+        "pass": true
+      },
+      "model": "models/037-cutter.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Eight-point steel cutter ring. Open central bore with concentric bevel, alternating pitched teeth, and honed edges.",
+      "pass": true
+    },
+    {
+      "id": 38,
+      "slug": "dahlia",
+      "sha256": "0739fc44a8bddc53b378ddf6f550a2dab613c7c325c3fc9f66a051052bd7a38c",
+      "officialSVG": "https://florr.io/petals/38.svg",
+      "sourceSHA256": "ddace275667d8781bcd10105f7668af05d2e4f3feabb3e9bb78c193adb4422bd",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.98963,
+        "foregroundRGB_MAE255": 0.618,
+        "foregroundAlpha_MAE255": 0.874,
+        "sourcePixels": 41385,
+        "outputPixels": 41471,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 12680,
+        "weldedVertices": 6346,
+        "shells": 3,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 2976,
+        "depthToSpan": 0.3918,
+        "relativeSignedVolume": 0.113928
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 30510,
+          "oblique": 23019,
+          "edge": 13698,
+          "back": 27701
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "0739fc44a8bddc53b378ddf6f550a2dab613c7c325c3fc9f66a051052bd7a38c",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 64327
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "0739fc44a8bddc53b378ddf6f550a2dab613c7c325c3fc9f66a051052bd7a38c",
+        "pass": true
+      },
+      "model": "models/038-dahlia.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Three independent rose-pink florets with individual domes, variable depth and scalloped green sepal collars tucked into the reverse.",
+      "pass": true
+    },
+    {
+      "id": 39,
+      "slug": "uranium",
+      "sha256": "fcd7a1b94b0ae0b3f96cabec9dee5db1dbdc130ffcb3fbae0c110a1e0f909a2c",
+      "officialSVG": "https://florr.io/petals/39.svg",
+      "sourceSHA256": "46b83b230eb117eafd278aad2f668322b27ad9b3d453bfbb21a336ae69518133",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99315,
+        "foregroundRGB_MAE255": 0.217,
+        "foregroundAlpha_MAE255": 0.513,
+        "sourcePixels": 47877,
+        "outputPixels": 48131,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 13956,
+        "weldedVertices": 6980,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 3113,
+        "depthToSpan": 0.4884,
+        "relativeSignedVolume": 0.192708
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 35174,
+          "oblique": 24469,
+          "edge": 19071,
+          "back": 33890
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "fcd7a1b94b0ae0b3f96cabec9dee5db1dbdc130ffcb3fbae0c110a1e0f909a2c",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 77251
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "fcd7a1b94b0ae0b3f96cabec9dee5db1dbdc130ffcb3fbae0c110a1e0f909a2c",
+        "pass": true
+      },
+      "model": "models/039-uranium.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Green ore crystal with a heptagonal crown and cleavage facets on the underside; broken mineral terraces step inward.",
+      "pass": true
+    },
+    {
+      "id": 40,
+      "slug": "sponge",
+      "sha256": "5ec9500d6011e215ab190a2bed76119d2aa8c636e631263cfc0a6c6e1d42b537",
+      "officialSVG": "https://florr.io/petals/40.svg",
+      "sourceSHA256": "f9b2eefe803b6e997c1e6a61acded428a1d8101e17a7847b4173d3090b781be6",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99592,
+        "foregroundRGB_MAE255": 0.325,
+        "foregroundAlpha_MAE255": 0.411,
+        "sourcePixels": 52284,
+        "outputPixels": 52324,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 15256,
+        "weldedVertices": 7630,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 3565,
+        "depthToSpan": 0.4373,
+        "relativeSignedVolume": 0.170641
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 38326,
+          "oblique": 24112,
+          "edge": 17815,
+          "back": 34374
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "5ec9500d6011e215ab190a2bed76119d2aa8c636e631263cfc0a6c6e1d42b537",
+        "pass": true
+      },
+      "model": "models/040-sponge.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Lobed sea sponge with a convex crown, reverse side carved with irregular pore cups and nested shallow lips.",
+      "pass": true
+    },
+    {
+      "id": 41,
+      "slug": "soil",
+      "sha256": "cfe948b7176999f800381e87d943c8a7045ec6e5658206fbb72ab69ec03d6800",
+      "officialSVG": "https://florr.io/petals/41.svg",
+      "sourceSHA256": "349c303ed28634a62bcef01cc9e5c70070a383641b06e8dfdb73bbef42c34347",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99465,
+        "foregroundRGB_MAE255": 0.121,
+        "foregroundAlpha_MAE255": 0.407,
+        "sourcePixels": 50259,
+        "outputPixels": 50393,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 14664,
+        "weldedVertices": 7334,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 3313,
+        "depthToSpan": 0.4326,
+        "relativeSignedVolume": 0.188375
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 36873,
+          "oblique": 24399,
+          "edge": 16876,
+          "back": 32870
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "cfe948b7176999f800381e87d943c8a7045ec6e5658206fbb72ab69ec03d6800",
+        "pass": true
+      },
+      "model": "models/041-soil.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Ochre clod. Sloping fractured cap, granular underside with gravel islands, branching channels and chipped planes.",
+      "pass": true
+    },
+    {
+      "id": 42,
+      "slug": "fang",
+      "sha256": "5692c0e027b8159ded314e29b5c42a171da6af092d7622e908001c0b4a7adb75",
+      "officialSVG": "https://florr.io/petals/42.svg",
+      "sourceSHA256": "f62808d5ef372056ce64006fb2ab27869a7fb68944e2628d6cba6e12b03b61c9",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99284,
+        "foregroundRGB_MAE255": 0.154,
+        "foregroundAlpha_MAE255": 0.558,
+        "sourcePixels": 35133,
+        "outputPixels": 35250,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 10368,
+        "weldedVertices": 5186,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 3269,
+        "depthToSpan": 0.5298,
+        "relativeSignedVolume": 0.09955
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 25798,
+          "oblique": 19841,
+          "edge": 15082,
+          "back": 23127
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "5692c0e027b8159ded314e29b5c42a171da6af092d7622e908001c0b4a7adb75",
+        "pass": true
+      },
+      "model": "models/042-fang.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Tapered red tooth with a curved spine, sharpened edges, and a hollow growth bowl plus transverse striations at the root.",
+      "pass": true
+    },
+    {
+      "id": 43,
+      "slug": "third-eye",
+      "sha256": "d7722e3f9bae556af5904cae186278ca289c5d58b596f10cfcf82027f4f8a315",
+      "officialSVG": "https://florr.io/petals/43.svg",
+      "sourceSHA256": "a84e71a2476af3365e03e46a4be1937af0435095fe76104c6ab51eba47898963",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.98869,
+        "foregroundRGB_MAE255": 1.468,
+        "foregroundAlpha_MAE255": 0.736,
+        "sourcePixels": 24446,
+        "outputPixels": 24593,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 7384,
+        "weldedVertices": 3694,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1958,
+        "depthToSpan": 0.5087,
+        "relativeSignedVolume": 0.103248
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 18040,
+          "oblique": 17267,
+          "edge": 17938,
+          "back": 17835
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "d7722e3f9bae556af5904cae186278ca289c5d58b596f10cfcf82027f4f8a315",
+        "pass": true
+      },
+      "model": "models/043-third-eye.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Vertical almond eye with raised pale lens, pinched lids and ribbed posterior optic bulb. No invented iris on the official face.",
+      "pass": true
+    },
+    {
+      "id": 44,
+      "slug": "peas",
+      "sha256": "a9a0b85e5ab8672c1ede0718fee64945fe70be9c8c16ab3a784bb4fc4f6d8b64",
+      "officialSVG": "https://florr.io/petals/44.svg",
+      "sourceSHA256": "e542032fa5051ebd579ba898b8abcdad0fd427b53cc5c14c729b32bcecede601",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99458,
+        "foregroundRGB_MAE255": 0.327,
+        "foregroundAlpha_MAE255": 0.476,
+        "sourcePixels": 45986,
+        "outputPixels": 46096,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 2000,
+        "weldedVertices": 1002,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 881,
+        "depthToSpan": 0.4443,
+        "relativeSignedVolume": 0.197389
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 512,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 33798,
+          "oblique": 26262,
+          "edge": 19672,
+          "back": 31274
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "a9a0b85e5ab8672c1ede0718fee64945fe70be9c8c16ab3a784bb4fc4f6d8b64",
+        "pass": true
+      },
+      "model": "models/044-peas.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/jungle-petals/peas.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "pass": true
+    },
+    {
+      "id": 45,
+      "slug": "stick",
+      "sha256": "ef7df69fcac5f06c8fce7bfac7e16722f95b69c692b6478207ef86103b72f822",
+      "officialSVG": "https://florr.io/petals/45.svg",
+      "sourceSHA256": "fc1544211d3280c7f165293ba92bb35d7c74f81ff9a1eb630e96ea6b103cb494",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99008,
+        "foregroundRGB_MAE255": 0.251,
+        "foregroundAlpha_MAE255": 0.727,
+        "sourcePixels": 30971,
+        "outputPixels": 31211,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 5000,
+        "weldedVertices": 2502,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 1459,
+        "depthToSpan": 0.2506,
+        "relativeSignedVolume": 0.073359
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 22948,
+          "oblique": 15307,
+          "edge": 9523,
+          "back": 20710
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "ef7df69fcac5f06c8fce7bfac7e16722f95b69c692b6478207ef86103b72f822",
+        "pass": true
+      },
+      "model": "models/045-stick.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/desert-petals/stick.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "pass": true
+    },
+    {
+      "id": 46,
+      "slug": "clover",
+      "sha256": "fba91cc0213d4732e365af237a6472355455c6a44a82925e871383d49b8eac09",
+      "officialSVG": "https://florr.io/petals/46.svg",
+      "sourceSHA256": "fa05bfdb7d34ff17d1b864b565a63f310bf16692e95bc79e978c07f82669876d",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99075,
+        "foregroundRGB_MAE255": 0.323,
+        "foregroundAlpha_MAE255": 0.75,
+        "sourcePixels": 39566,
+        "outputPixels": 39885,
+        "front": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 10300,
+        "weldedVertices": 5152,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 2161,
+        "depthToSpan": 0.2599,
+        "relativeSignedVolume": 0.072403
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 512,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 29293,
+          "oblique": 18639,
+          "edge": 10156,
+          "back": 25447
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "fba91cc0213d4732e365af237a6472355455c6a44a82925e871383d49b8eac09",
+        "pass": true
+      },
+      "model": "models/046-clover.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/garden-petals/clover.glb",
+      "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
+      "variantNote": "Base/three-lobed. Additional official art _4, _5, _6–_9 not represented by this base model.",
+      "pass": true
+    },
+    {
+      "id": 47,
+      "slug": "powder",
+      "sha256": "1d061a246d78b690701d5cb4f654f422ad00fe2f4402c2448c350b65d9284c92",
+      "officialSVG": "https://florr.io/petals/47.svg",
+      "sourceSHA256": "145743f898e6716de3e105f86acf3290ad620b0a7b4fd14213f5e159ccff0b49",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.99355,
+        "foregroundRGB_MAE255": 0.215,
+        "foregroundAlpha_MAE255": 0.448,
+        "sourcePixels": 49581,
+        "outputPixels": 49558,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 14440,
+        "weldedVertices": 7222,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 3123,
+        "depthToSpan": 0.4719,
+        "relativeSignedVolume": 0.200839
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 36383,
+          "oblique": 29302,
+          "edge": 20670,
+          "back": 33140
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "1d061a246d78b690701d5cb4f654f422ad00fe2f4402c2448c350b65d9284c92",
+        "pass": true
+      },
+      "model": "models/047-powder.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Volumetric cluster of chalk grains. Each official circular grain contributes its own offset 3D spherical lobe and crystalline back, not one white slab.",
+      "pass": true
+    },
+    {
+      "id": 48,
+      "slug": "air",
+      "sha256": "6ebb448a8b79a5e3f03ce464e1fce143a6a883ca97d48d606a13056806d38d75",
+      "officialSVG": "https://florr.io/petals/48.svg",
+      "sourceSHA256": "4fc54e58e45d19b5d557733c23f0de6cb272caf9e4d9cfdc38146d8ba75df53e",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 1.0,
+        "foregroundRGB_MAE255": 0,
+        "foregroundAlpha_MAE255": 0,
+        "sourcePixels": 0,
+        "outputPixels": 0,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 330,
+        "weldedVertices": 336,
+        "shells": 3,
+        "nonTwoIncidenceEdges": 336,
+        "degenerateFaces": 0,
+        "uniqueDepths": 274,
+        "depthToSpan": 0.7522,
+        "relativeSignedVolume": 0.000367
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 160,
+            "height": 12,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 0,
+          "oblique": 4032,
+          "edge": 1811,
+          "back": 3041
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "6ebb448a8b79a5e3f03ce464e1fce143a6a883ca97d48d606a13056806d38d75",
+        "pass": true
+      },
+      "model": "models/048-air.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Air: official art has zero object paths. Three wispy, horizontally separated stream surfaces viewed exactly edge-on in the canonical view. The side-only convention is illustrative, not an official shape.",
+      "variantNote": "True zero foreground for the reference and +Z projection. Open wind ribbons (no solid boundary), visible only at elevation, are a display convention, not official geometry.",
+      "pass": true
+    }
+  ]
+}
