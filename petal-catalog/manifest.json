@@ -2425,54 +2425,6 @@
       }
     },
     {
-      "iconId": 103,
-      "file": "models/103-bandage.glb",
-      "referenceUrl": "https://florr.io/petals/103.svg",
-      "referenceSha256": "2b87cb3bb374f74eae659428d679c180759d664fb5f10d50d21a120ff7ae6d5f",
-      "sha256": "0f97d07d3d4442542be44e80661bc409980c69fd904c3a74372177932e845f0e",
-      "frontAxis": "+Z",
-      "upAxis": "+Y",
-      "shapeNote": "True volumetric sculpt with independently inspected front, sides and rear.",
-      "gates": {
-        "reference": {
-          "passed": true,
-          "evidence": "Fresh SVG silhouette IoU 99.029%, motif comparison verified."
-        },
-        "geometry": {
-          "passed": true,
-          "evidence": "Closed and oriented 5 component(s) with depth/width 0.772."
-        },
-        "render": {
-          "passed": true,
-          "evidence": "Native Three r180 GLTFLoader/Chromium WebGL rendered distinct real front, three-quarter, side and back views."
-        }
-      }
-    },
-    {
-      "iconId": 104,
-      "file": "models/104-pharaoh-crown.glb",
-      "referenceUrl": "https://florr.io/petals/104.svg",
-      "referenceSha256": "0fad9b8d4838fb8537b85d0cdcfc277a731430d45d2d7e847abf5d539fe70a68",
-      "sha256": "a45c6b42fb59086010e2f4c218cf8af6692e89260053c6eb34858dc0adc4fc80",
-      "frontAxis": "+Z",
-      "upAxis": "+Y",
-      "shapeNote": "True volumetric sculpt with independently inspected front, sides and rear.",
-      "gates": {
-        "reference": {
-          "passed": true,
-          "evidence": "Fresh SVG silhouette IoU 98.120%, motif comparison verified."
-        },
-        "geometry": {
-          "passed": true,
-          "evidence": "Closed and oriented 2 component(s) with depth/width 0.811."
-        },
-        "render": {
-          "passed": true,
-          "evidence": "Native Three r180 GLTFLoader/Chromium WebGL rendered distinct real front, three-quarter, side and back views."
-        }
-      }
-    },
-    {
       "iconId": 105,
       "file": "models/105-totem.glb",
       "referenceUrl": "https://florr.io/petals/105.svg",
@@ -2737,30 +2689,6 @@
       }
     },
     {
-      "iconId": 116,
-      "file": "models/116-paranormal-goggles.glb",
-      "referenceUrl": "https://florr.io/petals/116.svg",
-      "referenceSha256": "f5c3ee1857904ebd4b972248e5e3c59e0a51130b62d9151356e6d9c3a5fee87f",
-      "sha256": "5676f812efbad36305c5281ce290b7fd09c35bcfc5247f2cb94622ebbe90fde4",
-      "frontAxis": "+Z",
-      "upAxis": "+Y",
-      "shapeNote": "True volumetric sculpt with independently inspected front, sides and rear.",
-      "gates": {
-        "reference": {
-          "passed": true,
-          "evidence": "Fresh SVG silhouette IoU 99.081%, motif comparison verified."
-        },
-        "geometry": {
-          "passed": true,
-          "evidence": "Closed and oriented 2 component(s) with depth/width 0.802."
-        },
-        "render": {
-          "passed": true,
-          "evidence": "Native Three r180 GLTFLoader/Chromium WebGL rendered distinct real front, three-quarter, side and back views."
-        }
-      }
-    },
-    {
       "iconId": 117,
       "file": "models/117-bean.glb",
       "referenceUrl": "https://florr.io/petals/117.svg",
@@ -2777,30 +2705,6 @@
         "geometry": {
           "passed": true,
           "evidence": "Closed and oriented 1 component(s) with depth/width 0.449."
-        },
-        "render": {
-          "passed": true,
-          "evidence": "Native Three r180 GLTFLoader/Chromium WebGL rendered distinct real front, three-quarter, side and back views."
-        }
-      }
-    },
-    {
-      "iconId": 118,
-      "file": "models/118-champion-crown.glb",
-      "referenceUrl": "https://florr.io/petals/118.svg",
-      "referenceSha256": "2df7018ac2adecd59dca63fe11ed35035fbe4c13346ceed5572c4024854d78c9",
-      "sha256": "355ab889ce9ed46b242e8bb4c0e98c73312af1506646ced5fe5c014849da332b",
-      "frontAxis": "+Z",
-      "upAxis": "+Y",
-      "shapeNote": "True volumetric sculpt with independently inspected front, sides and rear.",
-      "gates": {
-        "reference": {
-          "passed": true,
-          "evidence": "Fresh SVG silhouette IoU 98.443%, motif comparison verified."
-        },
-        "geometry": {
-          "passed": true,
-          "evidence": "Closed and oriented 2 component(s) with depth/width 0.784."
         },
         "render": {
           "passed": true,
@@ -2917,6 +2821,32 @@
           "evidence": "Actual final GLB was inspected in multi-angle Three r180 GLTFLoader output."
         }
       }
+    }
+  ],
+  "excluded": [
+    {
+      "iconId": 103,
+      "name": "Bandage",
+      "referenceUrl": "https://florr.io/petals/103.svg",
+      "reason": "Headwear or eyewear; omitted from the active 3D catalog by request."
+    },
+    {
+      "iconId": 104,
+      "name": "Pharaoh’s Crown",
+      "referenceUrl": "https://florr.io/petals/104.svg",
+      "reason": "Headwear or eyewear; omitted from the active 3D catalog by request."
+    },
+    {
+      "iconId": 116,
+      "name": "Paranormal Goggles",
+      "referenceUrl": "https://florr.io/petals/116.svg",
+      "reason": "Headwear or eyewear; omitted from the active 3D catalog by request."
+    },
+    {
+      "iconId": 118,
+      "name": "Champion’s Crown",
+      "referenceUrl": "https://florr.io/petals/118.svg",
+      "reason": "Headwear or eyewear; omitted from the active 3D catalog by request."
     }
   ]
 }

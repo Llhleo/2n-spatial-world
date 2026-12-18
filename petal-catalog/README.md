@@ -1,6 +1,6 @@
 # Florr 3D petal catalog
 
-A model-only collection. The goal is an editable mesh for each verified
+A model-only collection. The goal is an editable mesh for each in-scope
 petal species appearing in the official catalog, not one model per identical
 rarity colorway. A rarity-specific shape is identified explicitly when used.
 The collection does not replace the 2n site's scene models, change the
@@ -36,20 +36,26 @@ official SVG files are not bundled; record their public URL and SHA-256.
 
 ## Inventory and contact sheets
 
-- **120 base species covered:** 119 passed all three new-model checks. The
+- **116 in-scope base species:** 115 passed all three new-model checks. The
   user's original repaired Tomato is the one retained exception; its original
   geometry cannot be certified watertight. It is available separately under
-  [retained/](retained/) and not included in the 119.
+  [retained/](retained/) and not included in the 115.
+- **Removed from active 3D inventory:** Bandage (#103), Pharaoh’s Crown (#104),
+  Paranormal Goggles (#116), and Champion’s Crown (#118). Their official IDs
+  are still documented in the manifest; this does not change any in-game item.
 - **Two additional distinct rarity sculpts:** [Unique Mjölnir](variants/094-unique-mjolnir.glb)
   and [three-fragment Eternal/Unique Soul Splitter](variants/115_8-soul-splitter-eternal.glb).
   These do not constitute an exhaustive rarity variant sweep across all IDs.
 - [Verified models](models/) · [Complete manifest and evidence summaries](manifest.json)
-  · [Editable generators](authoring/) · [Batch visual checks and reports](review/)
+  · [Editable generators](authoring/) · [Historical batch visual checks and reports](review/)
 - Spotlight: [Fossil](models/119-fossil.glb), [Crystal Shard](models/120-crystal-shard.glb),
   [Golden Leaf](models/097-golden-leaf.glb).
 - [Air](models/048-air.glb) intentionally has no visible front, as the official
   SVG has no object beneath its label; oblique airflow ribbons are an
   interpretation, not an official outline.
+
+Existing batch sheets are snapshots from the original review, and can include
+superseded models or excluded IDs. Active models are listed only by the manifest.
 
 To verify the catalog's claims are attached to the exact delivered binaries,
 run `python3 petal-catalog/tools/validate_assets.py` from the repository root.

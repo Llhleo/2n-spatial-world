@@ -71,7 +71,18 @@ def main():
         variants.add(name)
     assert {str(f.relative_to(ROOT)) for f in (ROOT / 'variants').glob('*.glb')} == variants
     lo, hi = m['expectedIconIdRange']
-    assert seen_ids | retained_ids == set(range(lo, hi + 1)), 'Expected complete base species coverage'
+    expected = set(range(lo, hi + 1))
+    excluded_ids = set()
+    for row in m.get('excluded', []):
+        i = row['iconId']
+        assert type(i) is int and i in expected - seen_ids - retained_ids - excluded_ids, row
+        assert isinstance(row.get('name'), str) and row['name'].strip(), row
+        assert isinstance(row.get('reason'), str) and row['reason'].strip(), row
+        assert re.fullmatch(fr'https://florr\.io/petals/{i}(?:_[0-9]+)?\.svg', row['referenceUrl']), row
+        excluded_ids.add(i)
+    assert seen_ids | retained_ids | excluded_ids == expected, 'Expected every base species to be delivered or explicitly excluded'
+    if excluded_ids:
+        print(f'{len(excluded_ids)} documented exclusions: {", ".join(map(str, sorted(excluded_ids)))}.')
     print(f'{len(seen_ids)} verified base models, {len(retained_ids)} documented original exception, {len(variants)} verified rarity variants.')
 
 
