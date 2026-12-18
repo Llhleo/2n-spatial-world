@@ -1,0 +1,62 @@
+{
+  "clover": {
+    "vertices": 5152,
+    "triangles": 10300,
+    "width_height_depth": [
+      0.150114,
+      0.147651,
+      0.039008
+    ],
+    "depthRatio": 0.25985550047227857,
+    "sha256": "fba91cc0213d4732e365af237a6472355455c6a44a82925e871383d49b8eac09",
+    "source": "https://florr.io/petals/46.svg",
+    "sourceSHA256": "fa05bfdb7d34ff17d1b864b565a63f310bf16692e95bc79e978c07f82669876d",
+    "gltfBytes": 267604,
+    "closedOrientedMesh": true
+  },
+  "leaf": {
+    "vertices": 4478,
+    "triangles": 8952,
+    "width_height_depth": [
+      0.058312,
+      0.080154,
+      0.025515
+    ],
+    "depthRatio": 0.31832148754695455,
+    "sha256": "f6f4dc908a775c2efbb523a6dad1dd3139dfe34810eab041703dbe6a7e86171d",
+    "source": "https://florr.io/petals/22.svg",
+    "sourceSHA256": "b2f18380d888f96148a4e5717a39a96c2e20c0ce919dadf5610dc38a78cfc337",
+    "gltfBytes": 233080,
+    "closedOrientedMesh": true
+  },
+  "goldenleaf": {
+    "vertices": 4478,
+    "triangles": 8952,
+    "width_height_depth": [
+      0.082863,
+      0.113901,
+      0.036257
+    ],
+    "depthRatio": 0.3183214875469546,
+    "sha256": "e309ba3466e816b916039ec85a4b18a976f03fdb622bf2bc1d96ac6d55a62f84",
+    "source": "https://florr.io/petals/97.svg",
+    "sourceSHA256": "965d307207b931ca2554c3c35caa1eceb5e18b4e3d53091f60bc1165b83e9949",
+    "gltfBytes": 233640,
+    "closedOrientedMesh": true
+  },
+  "rose": {
+    "vertices": 7032,
+    "triangles": 14060,
+    "width_height_depth": [
+      0.270145,
+      0.270145,
+      0.081149
+    ],
+    "depthRatio": 0.3003917806758096,
+    "sha256": "4a4911b6e9ecb951f655440401741c844317d03d7d42be96116dddca9da9a4c2",
+    "source": "https://florr.io/petals/5.svg",
+    "sourceSHA256": "56bb84c446b0e7b5e35c6c4dfbfd6a70a1ff94f3506f32763671c2c74318ac8e",
+    "gltfBytes": 345232,
+    "closedOrientedMesh": true
+  }
+}

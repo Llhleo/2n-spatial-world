@@ -1,0 +1,26 @@
+{
+  "bur": {
+    "url": "https://florr.io/petals/64.svg",
+    "sha256": "cb11b508401a5ae63d99d3220dd8ca6cae6f8432e0d76c12e4c0e6c16c2f424f"
+  },
+  "peas": {
+    "url": "https://florr.io/petals/44.svg",
+    "sha256": "e542032fa5051ebd579ba898b8abcdad0fd427b53cc5c14c729b32bcecede601"
+  },
+  "compass": {
+    "url": "https://florr.io/petals/71_6.svg",
+    "sha256": "8838ec4bf4b996f1b252a24bc4802665ffaf2d019bbd571765ad3e6863e07f4d"
+  },
+  "corruption": {
+    "url": "https://florr.io/petals/80.svg",
+    "sha256": "d864d24fdf3b73820fd43a777c8d8fcfcf59cda992850a21a7df2df267ab0268"
+  },
+  "darkmark": {
+    "url": "https://florr.io/petals/61.svg",
+    "sha256": "33bbe8a2855737886abbc44f7a90a0cb2c81fcd6d1d027a420c1e988660a5995"
+  },
+  "tomato": {
+    "url": "https://florr.io/petals/60.svg",
+    "sha256": "911ac37fa8738b6098fa9f2d36f6cde2ec06f6c33247d31919b30292a1e4b964"
+  }
+}

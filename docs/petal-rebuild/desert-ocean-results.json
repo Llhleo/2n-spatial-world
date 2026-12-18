@@ -1,0 +1,119 @@
+[
+  {
+    "petal": "cactus",
+    "official": "https://florr.io/petals/11.svg",
+    "sha256": "0a12f16e14e64e0a20cb118a7c3a85f3dbe9be7274ca59fa3ebbbbe15bf94746",
+    "oldFrontIou": 0.9749,
+    "newFrontIou": 0.9922,
+    "newUnlitRgbError": 0.0014,
+    "depthOverSpan": 0.3515,
+    "triangles": 5000,
+    "nonPairedEdges": 0,
+    "positiveVolume": true,
+    "variants": [
+      "companion-display/cactus.glb",
+      "desert-petals/cactus.glb"
+    ],
+    "bytes": 194416
+  },
+  {
+    "petal": "sand",
+    "official": "https://florr.io/petals/26.svg",
+    "sha256": "ba9ef2a5f6ed2db5818f43fc00541f9741d67a4bf7fadb082bfbef5b940549d0",
+    "oldFrontIou": 0.962,
+    "newFrontIou": 0.9915,
+    "newUnlitRgbError": 0.0019,
+    "depthOverSpan": 0.2318,
+    "triangles": 7200,
+    "nonPairedEdges": 0,
+    "positiveVolume": true,
+    "variants": [
+      "companion-display/sand.glb",
+      "desert-petals/sand.glb"
+    ],
+    "bytes": 427008
+  },
+  {
+    "petal": "stick",
+    "official": "https://florr.io/petals/45.svg",
+    "sha256": "fc1544211d3280c7f165293ba92bb35d7c74f81ff9a1eb630e96ea6b103cb494",
+    "oldFrontIou": 0.8682,
+    "newFrontIou": 0.9901,
+    "newUnlitRgbError": 0.0013,
+    "depthOverSpan": 0.2506,
+    "triangles": 5000,
+    "nonPairedEdges": 0,
+    "positiveVolume": true,
+    "variants": [
+      "desert-petals/stick.glb"
+    ],
+    "bytes": 195816
+  },
+  {
+    "petal": "pincer",
+    "official": "https://florr.io/petals/27.svg",
+    "sha256": "e3a98784870c3d72db6934212e7f1c1fb48e993974421235e3b6efaec638b7b3",
+    "oldFrontIou": 0.4672,
+    "newFrontIou": 0.9927,
+    "newUnlitRgbError": 0.0005,
+    "depthOverSpan": 0.2518,
+    "triangles": 5000,
+    "nonPairedEdges": 0,
+    "positiveVolume": true,
+    "variants": [
+      "desert-petals/pincer.glb"
+    ],
+    "bytes": 157736
+  },
+  {
+    "petal": "iris",
+    "official": "https://florr.io/petals/7.svg",
+    "sha256": "e8bedf7a5ccaa11a5c2e5ebeef02ac4ef41d08d67130f9b75312a9e2e07f2a99",
+    "oldFrontIou": 0.9893,
+    "newFrontIou": 0.996,
+    "newUnlitRgbError": 0.0018,
+    "depthOverSpan": 0.6831,
+    "triangles": 5000,
+    "nonPairedEdges": 0,
+    "positiveVolume": true,
+    "variants": [
+      "companion-display/iris.glb",
+      "desert-petals/iris.glb"
+    ],
+    "bytes": 186896
+  },
+  {
+    "petal": "starfish",
+    "official": "https://florr.io/petals/31.svg",
+    "sha256": "e71073f3209f0caae9ca7fcdbe77e54c42563c1cdbd1716cb8128a946243ba43",
+    "oldFrontIou": 0.7135,
+    "newFrontIou": 0.9944,
+    "newUnlitRgbError": 0.0017,
+    "depthOverSpan": 0.276,
+    "triangles": 5000,
+    "nonPairedEdges": 0,
+    "positiveVolume": true,
+    "variants": [
+      "companion-display/starfish.glb",
+      "ocean-petals/starfish.glb"
+    ],
+    "bytes": 196796
+  },
+  {
+    "petal": "shell",
+    "official": "https://florr.io/petals/36.svg",
+    "sha256": "8878d75514cd7765f8f1dbcb42676416c71eba9563bbee93cbbd41154bad9157",
+    "oldFrontIou": 0.7986,
+    "newFrontIou": 0.9909,
+    "newUnlitRgbError": 0.0043,
+    "depthOverSpan": 0.2705,
+    "triangles": 5000,
+    "nonPairedEdges": 0,
+    "positiveVolume": true,
+    "variants": [
+      "companion-display/shell.glb",
+      "ocean-petals/shell.glb"
+    ],
+    "bytes": 213000
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "name": "compass",
+    "tier": "display",
+    "reference": 71,
+    "src_sha256": "8838ec4bf4b996f1b252a24bc4802665ffaf2d019bbd571765ad3e6863e07f4d",
+    "path": "public/assets/companion-display/compass.glb",
+    "size_bytes": 259148,
+    "old_bytes": 2443780,
+    "old_triangles": 31999,
+    "triangles": 6638,
+    "vertices": 6670,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.050000663846731186,
+      0.050004879012703896,
+      0.020428740419447422
+    ],
+    "new_extents": [
+      0.050004879012703896,
+      0.050004879012703896,
+      0.020428740419447422
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "e6ba7df483c79f80d1ac5ef31cb8d814b913837368b4331f4fec6c426a1f878b"
+  },
+  {
+    "name": "corruption",
+    "tier": "display",
+    "reference": 80,
+    "src_sha256": "d864d24fdf3b73820fd43a777c8d8fcfcf59cda992850a21a7df2df267ab0268",
+    "path": "public/assets/companion-display/corruption.glb",
+    "size_bytes": 241144,
+    "old_bytes": 2035640,
+    "old_triangles": 31998,
+    "triangles": 8100,
+    "vertices": 4475,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.047584403306245804,
+      0.050014011561870575,
+      0.012607600074261427
+    ],
+    "new_extents": [
+      0.04650326967551427,
+      0.050014011561870575,
+      0.012607600074261427
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "4f9ce7df2cf106fa56de15e8210bad860defb9add06496c714f52b457f714050"
+  },
+  {
+    "name": "darkmark",
+    "tier": "display",
+    "reference": 61,
+    "src_sha256": "33bbe8a2855737886abbc44f7a90a0cb2c81fcd6d1d027a420c1e988660a5995",
+    "path": "public/assets/companion-display/darkmark.glb",
+    "size_bytes": 223928,
+    "old_bytes": 2169592,
+    "old_triangles": 31999,
+    "triangles": 6598,
+    "vertices": 3730,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.050120195373892784,
+      0.05043694004416466,
+      0.009774656966328621
+    ],
+    "new_extents": [
+      0.04811892529101604,
+      0.05043694004416466,
+      0.009774656966328621
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "81c1d380adea16351573904e22f73ca3131c81cfe1beb8603650259ecaf725ce"
+  },
+  {
+    "name": "peas",
+    "tier": "display",
+    "reference": 44,
+    "src_sha256": "e542032fa5051ebd579ba898b8abcdad0fd427b53cc5c14c729b32bcecede601",
+    "path": "public/assets/companion-display/peas.glb",
+    "size_bytes": 234632,
+    "old_bytes": 2021544,
+    "old_triangles": 31999,
+    "triangles": 5996,
+    "vertices": 3442,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.1200210303068161,
+      0.11975091323256493,
+      0.05328099615871906
+    ],
+    "new_extents": [
+      0.12000651682725705,
+      0.12002103030681609,
+      0.05328099615871906
+    ],
+    "original_max_scale_ratio": 0.9999999999999999,
+    "glb_sha256": "b9a62cd81266a75424f6213a5c9491bfe1d0f5fdd734804ea8157294f51a02d1"
+  },
+  {
+    "name": "tomato",
+    "tier": "display",
+    "reference": 60,
+    "src_sha256": "911ac37fa8738b6098fa9f2d36f6cde2ec06f6c33247d31919b30292a1e4b964",
+    "path": "public/assets/companion-display/tomato.glb",
+    "size_bytes": 330400,
+    "old_bytes": 2401868,
+    "old_triangles": 32000,
+    "triangles": 10200,
+    "vertices": 5900,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.08001182228326797,
+      0.07902231439948082,
+      0.06347578391432762
+    ],
+    "new_extents": [
+      0.08001182228326797,
+      0.07892325285553296,
+      0.06347578391432762
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "0c635be51e8c4b6ac422e52dd3ae6c9010e5846f2f5f32452c82bd644f6b4613"
+  },
+  {
+    "name": "corruption",
+    "tier": "ground",
+    "reference": 80,
+    "src_sha256": "d864d24fdf3b73820fd43a777c8d8fcfcf59cda992850a21a7df2df267ab0268",
+    "path": "public/assets/hell-petals/corruption.glb",
+    "size_bytes": 88240,
+    "old_bytes": 376568,
+    "old_triangles": 7611,
+    "triangles": 2700,
+    "vertices": 1556,
+    "texture_size": [
+      512,
+      512
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.04759838432073593,
+      0.05003105662763119,
+      0.012655460741370916
+    ],
+    "new_extents": [
+      0.04654638856608218,
+      0.05003105662763119,
+      0.012655460741370916
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "4ad0285f20d7da0f37e1e904cc76f7f79148dfc0bce9c27fa1ebf85f68aa0531"
+  },
+  {
+    "name": "darkmark",
+    "tier": "ground",
+    "reference": 61,
+    "src_sha256": "33bbe8a2855737886abbc44f7a90a0cb2c81fcd6d1d027a420c1e988660a5995",
+    "path": "public/assets/hell-petals/darkmark.glb",
+    "size_bytes": 82148,
+    "old_bytes": 428372,
+    "old_triangles": 7184,
+    "triangles": 2198,
+    "vertices": 1289,
+    "texture_size": [
+      512,
+      512
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.05007745698094368,
+      0.050444139167666435,
+      0.009805438108742237
+    ],
+    "new_extents": [
+      0.048137874418222724,
+      0.050444139167666435,
+      0.009805438108742237
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "f989153305b46e1d5db65e47c22467318cd6f46e2805940df3af5a1b44bdca77"
+  },
+  {
+    "name": "bur",
+    "tier": "ground",
+    "reference": 64,
+    "src_sha256": "cb11b508401a5ae63d99d3220dd8ca6cae6f8432e0d76c12e4c0e6c16c2f424f",
+    "path": "public/assets/jungle-petals/bur.glb",
+    "size_bytes": 69472,
+    "old_bytes": 398324,
+    "old_triangles": 7099,
+    "triangles": 2100,
+    "vertices": 1170,
+    "texture_size": [
+      512,
+      512
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.045196427032351494,
+      0.04506891407072544,
+      0.016712596639990807
+    ],
+    "new_extents": [
+      0.045196427032351494,
+      0.04511066280965852,
+      0.016712596639990807
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "f9a4922f538f83d2758c17825107ef0c860230f45b0747994f52bb44b3781e32"
+  },
+  {
+    "name": "compass",
+    "tier": "ground",
+    "reference": 71,
+    "src_sha256": "8838ec4bf4b996f1b252a24bc4802665ffaf2d019bbd571765ad3e6863e07f4d",
+    "path": "public/assets/jungle-petals/compass.glb",
+    "size_bytes": 88284,
+    "old_bytes": 441296,
+    "old_triangles": 7227,
+    "triangles": 2222,
+    "vertices": 2254,
+    "texture_size": [
+      512,
+      512
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.050000663846731186,
+      0.049951983615756035,
+      0.020427152514457703
+    ],
+    "new_extents": [
+      0.050000663846731186,
+      0.050000663846731186,
+      0.020427152514457703
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "54c15ae993a8a6cef006fdf8384ab0b60415609a171c5c8295fed5a31cc87459"
+  },
+  {
+    "name": "peas",
+    "tier": "ground",
+    "reference": 44,
+    "src_sha256": "e542032fa5051ebd579ba898b8abcdad0fd427b53cc5c14c729b32bcecede601",
+    "path": "public/assets/jungle-petals/peas.glb",
+    "size_bytes": 88204,
+    "old_bytes": 372812,
+    "old_triangles": 7652,
+    "triangles": 2000,
+    "vertices": 1144,
+    "texture_size": [
+      512,
+      512
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.12013367936015129,
+      0.11982018128037453,
+      0.05337107367813587
+    ],
+    "new_extents": [
+      0.1201336793601513,
+      0.11996599809440493,
+      0.05337107367813587
+    ],
+    "original_max_scale_ratio": 1.0000000000000002,
+    "glb_sha256": "a9a0b85e5ab8672c1ede0718fee64945fe70be9c8c16ab3a784bb4fc4f6d8b64"
+  },
+  {
+    "name": "tomato",
+    "tier": "ground",
+    "reference": 60,
+    "src_sha256": "911ac37fa8738b6098fa9f2d36f6cde2ec06f6c33247d31919b30292a1e4b964",
+    "path": "public/assets/jungle-petals/tomato.glb",
+    "size_bytes": 117668,
+    "old_bytes": 418752,
+    "old_triangles": 7880,
+    "triangles": 3400,
+    "vertices": 1948,
+    "texture_size": [
+      512,
+      512
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "old_extents": [
+      0.08004708588123322,
+      0.07924333587288857,
+      0.06349460035562515
+    ],
+    "new_extents": [
+      0.08004708588123322,
+      0.07930156202122886,
+      0.06349460035562515
+    ],
+    "original_max_scale_ratio": 1.0,
+    "glb_sha256": "70f7943933392cc51f4927dd75411b9f70958cf6f36dd4fc4d87bc87e7485b35"
+  }
+]

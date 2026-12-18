@@ -1,0 +1,65 @@
+{
+  "clover": {
+    "kind": "garden",
+    "name": "clover",
+    "source_sha256": "fa05bfdb7d34ff17d1b864b565a63f310bf16692e95bc79e978c07f82669876d",
+    "source": "https://florr.io/petals/46.svg",
+    "ground_triangles": 10300,
+    "display_triangles": 24898,
+    "display_bytes": 651704,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "silhouette_iou": {
+      "front": 0.9974,
+      "three-quarter": 0.9955,
+      "side": 0.9967,
+      "top": 0.9979,
+      "back": 0.9974,
+      "back-three-quarter": 0.9962
+    }
+  },
+  "goldenleaf": {
+    "kind": "garden",
+    "name": "goldenleaf",
+    "source_sha256": "965d307207b931ca2554c3c35caa1eceb5e18b4e3d53091f60bc1165b83e9949",
+    "source": "https://florr.io/petals/97.svg",
+    "ground_triangles": 8952,
+    "display_triangles": 21744,
+    "display_bytes": 573368,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "silhouette_iou": {
+      "front": 0.9977,
+      "three-quarter": 0.9963,
+      "side": 0.9963,
+      "top": 0.9976,
+      "back": 0.9977,
+      "back-three-quarter": 0.9962
+    }
+  },
+  "rose": {
+    "kind": "garden",
+    "name": "rose",
+    "source_sha256": "56bb84c446b0e7b5e35c6c4dfbfd6a70a1ff94f3506f32763671c2c74318ac8e",
+    "source": "https://florr.io/petals/5.svg",
+    "ground_triangles": 14060,
+    "display_triangles": 34372,
+    "display_bytes": 843676,
+    "texture_size": [
+      1024,
+      1024
+    ],
+    "silhouette_iou": {
+      "front": 0.9999,
+      "three-quarter": 0.9987,
+      "side": 0.9992,
+      "top": 0.999,
+      "back": 0.9999,
+      "back-three-quarter": 0.9986
+    }
+  }
+}

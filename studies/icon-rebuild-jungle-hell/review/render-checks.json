@@ -1,0 +1,90 @@
+[
+  {
+    "name": "bur",
+    "tier": "ground",
+    "front_contour_iou": 0.9933,
+    "rendered_through_holes": 0,
+    "old_triangles": 7099,
+    "new_triangles": 2100
+  },
+  {
+    "name": "peas",
+    "tier": "ground",
+    "front_contour_iou": 0.9929,
+    "rendered_through_holes": 0,
+    "old_triangles": 7652,
+    "new_triangles": 2000
+  },
+  {
+    "name": "tomato",
+    "tier": "ground",
+    "front_contour_iou": 0.9943,
+    "rendered_through_holes": 0,
+    "old_triangles": 7880,
+    "new_triangles": 3400
+  },
+  {
+    "name": "compass",
+    "tier": "ground",
+    "front_contour_iou": 0.9959,
+    "rendered_through_holes": 0,
+    "old_triangles": 7227,
+    "new_triangles": 2222
+  },
+  {
+    "name": "darkmark",
+    "tier": "ground",
+    "front_contour_iou": 0.9903,
+    "rendered_through_holes": 0,
+    "old_triangles": 7184,
+    "new_triangles": 2198
+  },
+  {
+    "name": "corruption",
+    "tier": "ground",
+    "front_contour_iou": 0.9786,
+    "rendered_through_holes": 3,
+    "old_triangles": 7611,
+    "new_triangles": 2700
+  },
+  {
+    "name": "peas",
+    "tier": "display",
+    "front_contour_iou": 0.9953,
+    "rendered_through_holes": 0,
+    "old_triangles": 31999,
+    "new_triangles": 5996
+  },
+  {
+    "name": "tomato",
+    "tier": "display",
+    "front_contour_iou": 0.9975,
+    "rendered_through_holes": 0,
+    "old_triangles": 32000,
+    "new_triangles": 10200
+  },
+  {
+    "name": "compass",
+    "tier": "display",
+    "front_contour_iou": 0.9976,
+    "rendered_through_holes": 0,
+    "old_triangles": 31999,
+    "new_triangles": 6638
+  },
+  {
+    "name": "darkmark",
+    "tier": "display",
+    "front_contour_iou": 0.9921,
+    "rendered_through_holes": 0,
+    "old_triangles": 31999,
+    "new_triangles": 6598
+  },
+  {
+    "name": "corruption",
+    "tier": "display",
+    "front_contour_iou": 0.9741,
+    "rendered_through_holes": 3,
+    "old_triangles": 31998,
+    "new_triangles": 8100
+  }
+]

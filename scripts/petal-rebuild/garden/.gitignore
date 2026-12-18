@@ -1,0 +1,9 @@
+/refs/
+/old/
+/deliver/
+/companion/
+/previews/
+/*.so
+/*measurements.json
+/*_qa.json
+/silhouettes.json
