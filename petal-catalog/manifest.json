@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "expectedIconIdRange": [
+    1,
+    120
+  ],
+  "scope": "One verified representative model per official petal species; distinct rarity variants are separately documented.",
+  "models": [
+    {
+      "iconId": 1,
+      "file": "models/001-basic.glb",
+      "referenceUrl": "https://florr.io/petals/1.svg",
+      "referenceSha256": "dd2ae82a587a01d75a9b6cf2c0bc1c375fe046318126deaaeaa3beb0c981992d",
+      "sha256": "f1ee6f9cd919d201befffd478d820bb6b7a3d9ab457e0a424bcb32e404104d78",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independent CPU frontal silhouette IoU 99.067%; matched SVG pigment MAE 0.45/255."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Seam-welded solids pass closedness; depth/front span 0.705."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 GLTFLoader with five views. See review/basic-light-front-side-back.jpg."
+        }
+      }
+    },
+    {
+      "iconId": 2,
+      "file": "models/002-light.glb",
+      "referenceUrl": "https://florr.io/petals/2.svg",
+      "referenceSha256": "7a4411ff4a7854f77dbc36b38351c6f9b82221fc953430e030df0e024e341821",
+      "sha256": "aa61863ab346e7164154e0e54f3f54535c367f5a369e86245f7508f1d686a894",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Independent CPU frontal silhouette IoU 98.170%; matched SVG pigment MAE 0.58/255."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Seam-welded solids pass closedness; depth/front span 0.418."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three r180 GLTFLoader with five views. See review/basic-light-front-side-back.jpg."
+        }
+      }
+    },
+    {
+      "iconId": 53,
+      "file": "models/053-relic.glb",
+      "referenceUrl": "https://florr.io/petals/53.svg",
+      "referenceSha256": "c2708f31da57e1d5e5066d01c84f6d53805db0a8005c9855639514508071cddf",
+      "sha256": "3eed6cde93ccb62f0e2ff21201ca9e95084e784bb8da86360df1852c92ed6d1b",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Fresh official projected match IoU 99.268% and RGB MAE 0.409/255."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Faceted closed group with 6200 triangles and no welded manifold errors."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Actual glTFLoader WebGL2 rendered four different views without GL errors; side view had 19,019 coverage pixels."
+        }
+      }
+    },
+    {
+      "iconId": 71,
+      "file": "models/071-compass.glb",
+      "referenceUrl": "https://florr.io/petals/71_6.svg",
+      "referenceSha256": "8838ec4bf4b996f1b252a24bc4802665ffaf2d019bbd571765ad3e6863e07f4d",
+      "sha256": "c92d10d74804f2202bd7343a0bfa93ba8cf728cdb12880bb2768a8d8e0a6d219",
+      "frontAxis": "-Z",
+      "upAxis": "+Y",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Chosen official variant: functional Ultra, red/white needle on blue dial; base art has a grey inactive pointer. Projected silhouette IoU 98.643%, RGB MAE 1.61/255."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "10,640 triangles; 0 open and 0 nonmanifold welded edges. Approved two-sided compass: continuous turned case, raised dial, faceted needles and pivot on both faces."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Actual Three.js WebGL2 sees 21121 side pixels; front, oblique, side and back no GL error."
+        }
+      }
+    },
+    {
+      "iconId": 79,
+      "file": "models/079-glass.glb",
+      "referenceUrl": "https://florr.io/petals/79.svg",
+      "referenceSha256": "a8f612100e6c457f38d8383f85066816f77bc30d061d70c8a63005e14ef293bd",
+      "sha256": "9e8a5cfa79300b98a7f135b4050cb0adb2fd4bacc6b296e39bb89d0f4a3c6bfb",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Actual translucent SVG silhouette IoU 99.782%, RGB difference 1.28/255, alpha difference 1.53/255."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Closed beveled shard, 800 triangles, no winding or degenerate face defects."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Three.js r180 GLTFLoader tested front, three-quarter, side and back, including embedded texture alpha in WebGL."
+        }
+      }
+    },
+    {
+      "iconId": 97,
+      "file": "models/097-golden-leaf.glb",
+      "referenceUrl": "https://florr.io/petals/97.svg",
+      "referenceSha256": "965d307207b931ca2554c3c35caa1eceb5e18b4e3d53091f60bc1165b83e9949",
+      "sha256": "cb81649b3e6c922d0660f11f5549d03e9ff8e96a9d634055c1bed3986c30290b",
+      "frontAxis": "+Z",
+      "upAxis": "+Y",
+      "gates": {
+        "reference": {
+          "passed": true,
+          "evidence": "Projected silhouette IoU 99.551%, motif palette agreement 98.750%."
+        },
+        "geometry": {
+          "passed": true,
+          "evidence": "Retained reviewed curled leaf geometry; weld clean, 21,744 tris; depth/front span 0.318."
+        },
+        "render": {
+          "passed": true,
+          "evidence": "Actual Three r180 GLTFLoader produced usable 360px front, angled, side and rear renders."
+        }
+      }
+    }
+  ]
+}
