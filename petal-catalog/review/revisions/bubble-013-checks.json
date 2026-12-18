@@ -1,0 +1,65 @@
+{
+  "id": 13,
+  "sha256": "adf706b5d8c1465d757be0d01d6ab936ce92a694a2b005b50f9c7919f49192b0",
+  "sourceUrl": "https://florr.io/petals/13.svg",
+  "sourceSha256": "525d5f917bc1e8a3f3c2e6307fbb2935881476fae4ab4a44ec0b9056202c4faf",
+  "reference": {
+    "frontAxis": "+Z",
+    "upAxis": "+Y",
+    "outlineOnlyNormalizedIoU": 0.987351,
+    "notes": "Silhouette-only; intentionally replaced the flat drawn white/cyan ring and glint with continuous translucent film. Not an RGB/alpha artwork copy."
+  },
+  "mesh": {
+    "triangles": 20224,
+    "verticesAfterWeld": 10114,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "degenerates": 0,
+    "normalVsSurfaceMin": 0.9994996190071106,
+    "extent": [
+      2.0,
+      2.007999897003174,
+      1.9900000095367432
+    ],
+    "euler": 2,
+    "volume": 4.181314945220947
+  },
+  "film": {
+    "textureSize": [
+      1024,
+      512
+    ],
+    "minAlpha": 34,
+    "maxAlpha": 238,
+    "wrapSeamMaxDeltaRGBA": [
+      3,
+      3,
+      2,
+      3
+    ],
+    "singleSurfaceSingleMaterial": true,
+    "extensions": [
+      "KHR_materials_ior",
+      "KHR_materials_iridescence",
+      "KHR_materials_specular"
+    ]
+  },
+  "runtime": {
+    "engine": "Three.js r180 GLTFLoader / Chromium 131 headless SwiftShader",
+    "views": [
+      "front",
+      "oblique",
+      "right",
+      "back",
+      "rear oblique"
+    ],
+    "background": [
+      "dark",
+      "light",
+      "transparent"
+    ],
+    "medianCentreBackgroundContrastRetained": 0.865,
+    "beforeAfterSheet": "bubble-013-before-after.jpg",
+    "beforeAfterSha256": "7504ea27673ccb4303a7bcd07d404f29124c6a8a117ec310f9bfa105a00ecc07"
+  }
+}

@@ -225,22 +225,22 @@
       "file": "models/010-grapes.glb",
       "referenceUrl": "https://florr.io/petals/10.svg",
       "referenceSha256": "16cf358daa5093ee7fccf03cf98bbd37b206cff31655f1697e7801f99b243a6f",
-      "sha256": "95a19723c732fef51ae95b55bb7961b4dfbf050e8065f8bc4c2f068321f1fd67",
+      "sha256": "1e3c95883bbd3e014b821f73b7f73db2cf809727b1e86bb6c0e929dbc90522f4",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Four individually closed and editable berries, wrapping their backs independently; stalk-end dimples and separate depth offsets.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "Official projected outline IoU 99.200%; visible-support IoU 99.325%; RGB and alpha checked independently."
+          "evidence": "Official front projected silhouette IoU 96.69% after uniform view fitting; retains all four icon components."
         },
         "geometry": {
           "passed": true,
-          "evidence": "Reviewed mesh has 40,896 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+          "evidence": "Four separated, closed volumes; bounding-box centers lie on the XY plane, with zero depth spread."
         },
         "render": {
           "passed": true,
-          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+          "evidence": "Actual GLTFLoader front, oblique, side and rear checked against the previous binary; see review/revisions/coplanar-five.jpg."
         }
       }
     },
@@ -297,22 +297,22 @@
       "file": "models/013-bubble.glb",
       "referenceUrl": "https://florr.io/petals/13.svg",
       "referenceSha256": "525d5f917bc1e8a3f3c2e6307fbb2935881476fae4ab4a44ec0b9056202c4faf",
-      "sha256": "8fe3f7499d20301bea99c092a4e4dcb081140f0073a5d9eab040613db98be12c",
+      "sha256": "adf706b5d8c1465d757be0d01d6ab936ce92a694a2b005b50f9c7919f49192b0",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Closed rounded soap film; pale rim, domain-dependent translucency, a separate optically raised highlight and slight posterior meniscus.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "Official projected outline IoU 96.313%; visible-support IoU 99.255%; RGB and alpha checked independently."
+          "evidence": "Official front normalized silhouette IoU 98.74%; the soap-film texture was intentionally reauthored."
         },
         "geometry": {
           "passed": true,
-          "evidence": "Reviewed mesh has 17,472 faces with zero exposed, nonmanifold, or degenerate edges and coherent sides/back."
+          "evidence": "Closed near-spherical soap film without a flat split; one continuous alpha-blended texture, real spherical depth."
         },
         "render": {
           "passed": true,
-          "evidence": "Three.js r180 / GLTFLoader / Chromium SwiftShader; verified final file's embedded texture and true multiview renders."
+          "evidence": "Five real GLTFLoader angles on dark/light/transparent backgrounds; center retains 86.5% of background contrast."
         }
       }
     },
@@ -609,22 +609,22 @@
       "file": "models/026-sand.glb",
       "referenceUrl": "https://florr.io/petals/26.svg",
       "referenceSha256": "ba9ef2a5f6ed2db5818f43fc00541f9741d67a4bf7fadb082bfbef5b940549d0",
-      "sha256": "e5e377abac6d64752ac33dc8153064e33064ccbf813d145cde35b89bf775f10f",
+      "sha256": "4040ca616060d8637b35623824a6710ffc1168385b3d470e26a422013f1cf1d9",
       "frontAxis": "-Z",
       "upAxis": "+Y",
       "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "SVG silhouette IoU 99.585%; RGB and alpha independently checked."
+          "evidence": "Official front projected silhouette IoU 86.90% after uniform view fitting; retains all four icon components."
         },
         "geometry": {
           "passed": true,
-          "evidence": "7,200 nondegenerate faces, 4 closed shell(s), depth ratio 0.2318."
+          "evidence": "Four separated, closed volumes; bounding-box centers lie on the XY plane, with zero depth spread."
         },
         "render": {
           "passed": true,
-          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+          "evidence": "Actual GLTFLoader front, oblique, side and rear checked against the previous binary; see review/revisions/coplanar-five.jpg."
         }
       }
     },
@@ -1041,22 +1041,22 @@
       "file": "models/044-peas.glb",
       "referenceUrl": "https://florr.io/petals/44.svg",
       "referenceSha256": "e542032fa5051ebd579ba898b8abcdad0fd427b53cc5c14c729b32bcecede601",
-      "sha256": "a9a0b85e5ab8672c1ede0718fee64945fe70be9c8c16ab3a784bb4fc4f6d8b64",
+      "sha256": "50a5788b1916edc436e70fae22361ae24e71f6ffebca8bb9e3e2b5a60e178d98",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "SVG silhouette IoU 99.458%; RGB and alpha independently checked."
+          "evidence": "Official front projected silhouette IoU 96.49% after uniform view fitting; retains all four icon components."
         },
         "geometry": {
           "passed": true,
-          "evidence": "2,000 nondegenerate faces, 1 closed shell(s), depth ratio 0.4443."
+          "evidence": "Four separated, closed volumes; bounding-box centers lie on the XY plane, with zero depth spread."
         },
         "render": {
           "passed": true,
-          "evidence": "Three r180 WebGL rendered front, oblique, edge and back with no GL error; texture uploads verified."
+          "evidence": "Actual GLTFLoader front, oblique, side and rear checked against the previous binary; see review/revisions/coplanar-five.jpg."
         }
       }
     },
@@ -1209,22 +1209,22 @@
       "file": "models/051-ant-egg.glb",
       "referenceUrl": "https://florr.io/petals/51.svg",
       "referenceSha256": "34df479fbe37b366c57cf12cc1ac119e704cf8b4450206c5089a73cada797a07",
-      "sha256": "0f7edbf320dcbfb43a3750fc79cee1a41db05347803cf13356968e0873ad219b",
+      "sha256": "66f1e723a77fc86cd37ff6729916c6850960d2beb54d6cb808cca8e2381737b5",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Four complete rounded egg bodies assembled as a staggered clutch, not a four-lobed stamped plate.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "SVG silhouette IoU 99.635%; unsuffixed official artwork; no claim of all rarity renderings."
+          "evidence": "Official front projected silhouette IoU 96.52% after uniform view fitting; retains all four icon components."
         },
         "geometry": {
           "passed": true,
-          "evidence": "6,198 triangles across 1 closed components; no open or nonmanifold edges."
+          "evidence": "Four separated, closed volumes; bounding-box centers lie on the XY plane, with zero depth spread."
         },
         "render": {
           "passed": true,
-          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 45933 side pixels."
+          "evidence": "Actual GLTFLoader front, oblique, side and rear checked against the previous binary; see review/revisions/coplanar-five.jpg."
         }
       }
     },
@@ -1568,24 +1568,29 @@
       "file": "models/067-dice.glb",
       "referenceUrl": "https://florr.io/petals/67.svg",
       "referenceSha256": "4d51aa19f818d0cc30a518567e0c31a212bdf5a56004e46474987393cd9941b5",
-      "sha256": "9667bf6af97e2cab97db056c9c849cceb22b0a1b44553696be99e0d012f101d3",
+      "sha256": "45cbaa6f35c729eb4bfa5f52bdea673608a861288c80a369f330b266376a2da9",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Rounded six-faced die: five inset front pips, two on the back and 1, 3, 4 and 6 inset on other faces.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "SVG silhouette IoU 99.464%; unsuffixed official artwork; no claim of all rarity renderings."
+          "evidence": "Official front IoU 99.82% with the specified reference camera roll."
         },
         "geometry": {
           "passed": true,
-          "evidence": "6,200 triangles across 1 closed components; no open or nonmanifold edges."
+          "evidence": "One closed, equal-axis cube with six planar faces and 21 circular recessed pips; opposite faces sum to seven."
         },
         "render": {
           "passed": true,
-          "evidence": "Native GLTFLoader and WebGL2 front, oblique, side and back each verified, including 62649 side pixels."
+          "evidence": "Saved GLB viewed in eight Blender renders and a second WebGL check; see review/revisions/067-dice/."
         }
-      }
+      },
+      "referenceUpVector": [
+        0.6216169548336679,
+        0.7833213653816151,
+        0
+      ]
     },
     {
       "iconId": 68,
@@ -1926,22 +1931,22 @@
       "file": "models/082-blueberries.glb",
       "referenceUrl": "https://florr.io/petals/82.svg",
       "referenceSha256": "a1948a147c51738cd771e1b0f2184c985e5e29ca12157f4bee74678cca9d310f",
-      "sha256": "7af99a961b8108d0c50f554d3fd482bd35ff031646f8830d01a33607f5478b88",
+      "sha256": "6bed15fe81126f500ac62aad2f5d6d5668259010f422b580d82f9f0bc65ea8a2",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Four separately selectable elliptical berries in official overlap order. Slight axial offsets, each with an independent dimpled back; no added leaves.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "Independently rendered against Inkscape SVG, IoU 99.449%; RGB and alpha disagreement measured."
+          "evidence": "Official front projected silhouette IoU 96.85% after uniform view fitting; retains all four icon components."
         },
         "geometry": {
           "passed": true,
-          "evidence": "15,372 triangles with no welded boundary edges, flipped or degenerate faces."
+          "evidence": "Four separated, closed volumes; bounding-box centers lie on the XY plane, with zero depth spread."
         },
         "render": {
           "passed": true,
-          "evidence": "Native Three r180 GLTFLoader/WebGL verified 4 mapped parts and actual multiview output."
+          "evidence": "Actual GLTFLoader front, oblique, side and rear checked against the previous binary; see review/revisions/coplanar-five.jpg."
         }
       }
     },
@@ -2118,22 +2123,22 @@
       "file": "models/090-coral.glb",
       "referenceUrl": "https://florr.io/petals/90.svg",
       "referenceSha256": "1edaae17ba9dd8beaf424a9fd15f68ac3166674bf5ea8bb5a91fe4249abf7e23",
-      "sha256": "5d7f0d7c93699b2668f58590637ef2b17f36e9f18eea73f55f40f53ff4cc528f",
+      "sha256": "baaf16196458e9ee5e382cdfa5b9fdab020d83b2c356ecd5b0a2e6b58bc8d5a7",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Rounded purple coral fork. Each branch swells and arcs differently front to back; no flat cut ends.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "Independently rendered against Inkscape SVG, IoU 99.282%; RGB and alpha disagreement measured."
+          "evidence": "Official front IoU 99.54%; pale lavender three-branch profile preserved."
         },
         "geometry": {
           "passed": true,
-          "evidence": "8,912 triangles with no welded boundary edges, flipped or degenerate faces."
+          "evidence": "One welded solid and a continuous smooth surface; no boundary/nonmanifold edges or small holes; branch gaps remain open."
         },
         "render": {
           "passed": true,
-          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+          "evidence": "Eight GLTFLoader checks found zero interior background pixels; see review/revision-090/."
         }
       }
     },
@@ -2142,22 +2147,22 @@
       "file": "models/091-magic-bubble.glb",
       "referenceUrl": "https://florr.io/petals/91.svg",
       "referenceSha256": "44847c721651c383cfb6057a2e65d93a84369d8689b837661a4338840e0d7d5a",
-      "sha256": "b4a32a2dfa1b53c88418c445eaf105499efa0d453bbecccdfe09ee3d3972f6b0",
+      "sha256": "971b9aa00b06c63c834049322610763fd23ee562e1acdf5f79f9af2f62560d4f",
       "frontAxis": "+Z",
       "upAxis": "+Y",
       "shapeNote": "Closed spherical membrane with source straight alpha varying by rim, field and glint. Reverse translucent cyan with no duplicate painted glint.",
       "gates": {
         "reference": {
           "passed": true,
-          "evidence": "Independently rendered against Inkscape SVG, IoU 99.658%; RGB and alpha disagreement measured."
+          "evidence": "Official front normalized silhouette IoU 98.74%; the soap-film texture was intentionally reauthored."
         },
         "geometry": {
           "passed": true,
-          "evidence": "13,852 triangles with no welded boundary edges, flipped or degenerate faces."
+          "evidence": "Closed near-spherical soap film without a flat split; one continuous alpha-blended texture, real spherical depth."
         },
         "render": {
           "passed": true,
-          "evidence": "Native Three r180 GLTFLoader/WebGL verified 1 mapped parts and actual multiview output."
+          "evidence": "Five real GLTFLoader angles on dark/light/transparent backgrounds; center retains 79.5% of background contrast."
         }
       }
     },

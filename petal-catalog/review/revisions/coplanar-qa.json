@@ -1,0 +1,237 @@
+{
+  "10": {
+    "file": "models/010-grapes.glb",
+    "sha256": "1e3c95883bbd3e014b821f73b7f73db2cf809727b1e86bb6c0e929dbc90522f4",
+    "triangles": 40896,
+    "particles": [
+      {
+        "center": [
+          0.5447254776954651,
+          0.0006713271141052246,
+          0.0
+        ],
+        "depthOverWidth": 0.775,
+        "triangles": 10224
+      },
+      {
+        "center": [
+          2.995133399963379e-06,
+          -0.5447283387184143,
+          0.0
+        ],
+        "depthOverWidth": 0.7757,
+        "triangles": 10224
+      },
+      {
+        "center": [
+          -0.54414963722229,
+          0.0006714165210723877,
+          0.0
+        ],
+        "depthOverWidth": 0.7749,
+        "triangles": 10224
+      },
+      {
+        "center": [
+          0.0,
+          0.5453165173530579,
+          0.0
+        ],
+        "depthOverWidth": 0.7758,
+        "triangles": 10224
+      }
+    ],
+    "maxCenterDepthSpread": 0.0,
+    "minSeparation": 0.0026779686075336343,
+    "beforeCenterSpread": 0.7800153493881226,
+    "frontProjectedIou": 0.96694
+  },
+  "26": {
+    "file": "models/026-sand.glb",
+    "sha256": "4040ca616060d8637b35623824a6710ffc1168385b3d470e26a422013f1cf1d9",
+    "triangles": 7200,
+    "particles": [
+      {
+        "center": [
+          -0.03808659315109253,
+          0.0001848442479968071,
+          0.0
+        ],
+        "depthOverWidth": 0.3651,
+        "triangles": 1800
+      },
+      {
+        "center": [
+          4.060659557580948e-05,
+          -0.03806683048605919,
+          0.0
+        ],
+        "depthOverWidth": 0.3654,
+        "triangles": 1800
+      },
+      {
+        "center": [
+          4.212465137243271e-05,
+          0.03831955045461655,
+          0.0
+        ],
+        "depthOverWidth": 0.3648,
+        "triangles": 1800
+      },
+      {
+        "center": [
+          0.03817811608314514,
+          0.0001809997484087944,
+          0.0
+        ],
+        "depthOverWidth": 0.3643,
+        "triangles": 1800
+      }
+    ],
+    "maxCenterDepthSpread": 0.0,
+    "minSeparation": 0.0002176968565205514,
+    "beforeCenterSpread": 0.0076883877627551556,
+    "frontProjectedIou": 0.86902
+  },
+  "44": {
+    "file": "models/044-peas.glb",
+    "sha256": "50a5788b1916edc436e70fae22361ae24e71f6ffebca8bb9e3e2b5a60e178d98",
+    "triangles": 36096,
+    "particles": [
+      {
+        "center": [
+          0.0326041616499424,
+          0.0,
+          0.0
+        ],
+        "depthOverWidth": 0.9821,
+        "triangles": 9024
+      },
+      {
+        "center": [
+          0.0,
+          -0.03263801336288452,
+          0.0
+        ],
+        "depthOverWidth": 0.9789,
+        "triangles": 9024
+      },
+      {
+        "center": [
+          -0.03256906196475029,
+          0.0,
+          0.0
+        ],
+        "depthOverWidth": 0.9776,
+        "triangles": 9024
+      },
+      {
+        "center": [
+          0.0,
+          0.0326041579246521,
+          0.0
+        ],
+        "depthOverWidth": 0.982,
+        "triangles": 9024
+      }
+    ],
+    "maxCenterDepthSpread": 0.0,
+    "minSeparation": 0.00016207834012667006,
+    "beforeComponents": 1,
+    "frontProjectedIou": 0.96492
+  },
+  "51": {
+    "file": "models/051-ant-egg.glb",
+    "sha256": "66f1e723a77fc86cd37ff6729916c6850960d2beb54d6cb808cca8e2381737b5",
+    "triangles": 36096,
+    "particles": [
+      {
+        "center": [
+          0.48354342579841614,
+          0.0,
+          0.0
+        ],
+        "depthOverWidth": 0.9951,
+        "triangles": 9024
+      },
+      {
+        "center": [
+          0.0,
+          -0.48433569073677063,
+          0.0
+        ],
+        "depthOverWidth": 0.9951,
+        "triangles": 9024
+      },
+      {
+        "center": [
+          -0.48213106393814087,
+          0.0,
+          0.0
+        ],
+        "depthOverWidth": 0.9951,
+        "triangles": 9024
+      },
+      {
+        "center": [
+          0.0,
+          0.4834154546260834,
+          0.0
+        ],
+        "depthOverWidth": 0.9951,
+        "triangles": 9024
+      }
+    ],
+    "maxCenterDepthSpread": 0.0,
+    "minSeparation": 0.0021534089309670676,
+    "beforeComponents": 1,
+    "frontProjectedIou": 0.9652
+  },
+  "82": {
+    "file": "models/082-blueberries.glb",
+    "sha256": "6bed15fe81126f500ac62aad2f5d6d5668259010f422b580d82f9f0bc65ea8a2",
+    "triangles": 15372,
+    "particles": [
+      {
+        "center": [
+          0.2714984714984894,
+          0.0005859509110450745,
+          0.0
+        ],
+        "depthOverWidth": 0.9746,
+        "triangles": 3820
+      },
+      {
+        "center": [
+          0.0,
+          -0.27038320899009705,
+          0.0
+        ],
+        "depthOverWidth": 0.9639,
+        "triangles": 3876
+      },
+      {
+        "center": [
+          -0.2712146043777466,
+          1.1451542377471924e-05,
+          0.0
+        ],
+        "depthOverWidth": 0.9847,
+        "triangles": 3812
+      },
+      {
+        "center": [
+          0.00015450268983840942,
+          0.2711140513420105,
+          0.0
+        ],
+        "depthOverWidth": 0.9906,
+        "triangles": 3864
+      }
+    ],
+    "maxCenterDepthSpread": 0.0,
+    "minSeparation": 0.0007562935863916567,
+    "beforeCenterSpread": 0.1944916844367981,
+    "frontProjectedIou": 0.96851
+  }
+}

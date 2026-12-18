@@ -1,0 +1,95 @@
+{
+  "oldSha256": "5d7f0d7c93699b2668f58590637ef2b17f36e9f18eea73f55f40f53ff4cc528f",
+  "newSha256": "baaf16196458e9ee5e382cdfa5b9fdab020d83b2c356ecd5b0a2e6b58bc8d5a7",
+  "referenceSha256": "1edaae17ba9dd8beaf424a9fd15f68ac3166674bf5ea8bb5a91fe4249abf7e23",
+  "referenceFrontIoU": 0.9954324727150343,
+  "referenceFrontRGBMeanAbsoluteError255": 0.30110928416252136,
+  "geometry": [
+    {
+      "name": "Continuous three-armed coral",
+      "vertices": 6370,
+      "triangles": 12000,
+      "weldedBoundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "orientationDefects": 0,
+      "degenerateFaces": 0,
+      "extents": [
+        1.00464,
+        0.917807,
+        0.297119
+      ],
+      "components": 1,
+      "eulerCharacteristic": 2
+    }
+  ],
+  "renderer": "Three r180 GLTFLoader, Chromium/ANGLE + SwiftShader, 400 x 400",
+  "before": {
+    "lit": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "quarter": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "side": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "back": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "top": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "bottom": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "rear": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "albedo": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    }
+  },
+  "after": {
+    "lit": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "quarter": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "side": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "back": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "top": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "bottom": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "rear": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    },
+    "albedo": {
+      "interiorBackgroundComponents": 0,
+      "interiorBackgroundPixels": 0
+    }
+  },
+  "note": "The earlier model was closed too; this is an authored, smooth single-volume revision, not evidence that the old model contained geometric through-holes."
+}

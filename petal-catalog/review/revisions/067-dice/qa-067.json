@@ -1,0 +1,71 @@
+{
+  "id": 67,
+  "name": "Dice",
+  "sha256": "45cbaa6f35c729eb4bfa5f52bdea673608a861288c80a369f330b266376a2da9",
+  "fileBytes": 167688,
+  "referenceSha256": "4d51aa19f818d0cc30a518567e0c31a212bdf5a56004e46474987393cd9941b5",
+  "referenceRollDegrees": 38.43430946623364,
+  "referenceUpVector": [
+    0.6216169548336679,
+    0.7833213653816151,
+    0
+  ],
+  "referenceFront": [
+    0,
+    0,
+    1
+  ],
+  "upAxis": "+Y",
+  "frontSilhouetteIoU": 0.998246,
+  "albedoFrontMAE255": 0.519,
+  "extents": [
+    1.440000057220459,
+    1.440000057220459,
+    1.440000057220459
+  ],
+  "triangles": 9206,
+  "vertices": 4605,
+  "components": 1,
+  "openEdges": 0,
+  "nonmanifoldEdges": 0,
+  "degenerateTriangles": 0,
+  "signedVolume": 2.9443645793908217,
+  "allFlatBodyFaces": true,
+  "closedSolid": true,
+  "insetPipsByFace": {
+    "+Z": 5,
+    "-Z": 2,
+    "+X": 1,
+    "-X": 6,
+    "+Y": 4,
+    "-Y": 3
+  },
+  "roundPipMouthRings": 21,
+  "renderer": "Blender 4.3.2 / Cycles CPU actual imported GLB",
+  "views": {
+    "front": {
+      "opaquePixels": 28976
+    },
+    "back": {
+      "opaquePixels": 28812
+    },
+    "right": {
+      "opaquePixels": 28812
+    },
+    "left": {
+      "opaquePixels": 28812
+    },
+    "top": {
+      "opaquePixels": 28812
+    },
+    "bottom": {
+      "opaquePixels": 28812
+    },
+    "oblique": {
+      "opaquePixels": 45629
+    },
+    "reverse": {
+      "opaquePixels": 44660
+    }
+  }
+}

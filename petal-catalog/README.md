@@ -56,6 +56,7 @@ official SVG files are not bundled; record their public URL and SHA-256.
 
 Existing batch sheets are snapshots from the original review, and can include
 superseded models or excluded IDs. Active models are listed only by the manifest.
+See [the December 19 revisions and current contact sheet](authoring/revisions/README.md).
 
 To verify the catalog's claims are attached to the exact delivered binaries,
 run `python3 petal-catalog/tools/validate_assets.py` from the repository root.
