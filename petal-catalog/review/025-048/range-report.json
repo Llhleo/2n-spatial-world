@@ -3,8 +3,8 @@
     25,
     48
   ],
-  "count": 23,
-  "passed": 23,
+  "count": 24,
+  "passed": 24,
   "records": [
     {
       "id": 25,
@@ -754,6 +754,90 @@
       "pass": true
     },
     {
+      "id": 34,
+      "slug": "jelly",
+      "sha256": "c3d5d6f145266da1313912cbcafc0903f5446b76f7b190ab184f3db1d428b146",
+      "officialSVG": "https://florr.io/petals/34.svg",
+      "sourceSHA256": "aa0edb1a758b859f4b36af405a809bd259aa536f895bc0b51e9f65500303254f",
+      "icon": {
+        "pass_": true,
+        "silhouetteIoU": 0.98286,
+        "foregroundRGB_MAE255": 0.086,
+        "foregroundAlpha_MAE255": 1.457,
+        "sourcePixels": 32953,
+        "outputPixels": 32991,
+        "front": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "geometry": {
+        "pass_": true,
+        "finite": true,
+        "faces": 21440,
+        "weldedVertices": 10722,
+        "shells": 1,
+        "nonTwoIncidenceEdges": 0,
+        "degenerateFaces": 0,
+        "uniqueDepths": 807,
+        "depthToSpan": 0.5681,
+        "relativeSignedVolume": 0.292288
+      },
+      "webgl": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "front": 41280,
+          "oblique": 30391,
+          "edge": 23276,
+          "back": 37477
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "c3d5d6f145266da1313912cbcafc0903f5446b76f7b190ab184f3db1d428b146",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 80281
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "c3d5d6f145266da1313912cbcafc0903f5446b76f7b190ab184f3db1d428b146",
+        "pass": true
+      },
+      "model": "models/034-jelly.glb",
+      "sourceRevision": "unsuffixed official SVG; sha256 above",
+      "modelProvenance": "sources/sculpt.py",
+      "description": "Viscous translucent bead, domed skin with uneven lower envelope and bubble pockets aligned to the icon. Partial alpha on the face is intentional.",
+      "variantNote": "Partial opacity of official Jelly is deliberate; shaded runtime view depends on background.",
+      "pass": true
+    },
+    {
       "id": 35,
       "slug": "claw",
       "sha256": "f12ae4e5cfc05715c33669bfb4a02fd7f8e38803f3c3ffc6f72a628b36748199",
@@ -1226,6 +1310,25 @@
         "sha256": "5ec9500d6011e215ab190a2bed76119d2aa8c636e631263cfc0a6c6e1d42b537",
         "pass": true
       },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 76320
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "5ec9500d6011e215ab190a2bed76119d2aa8c636e631263cfc0a6c6e1d42b537",
+        "pass": true
+      },
       "model": "models/040-sponge.glb",
       "sourceRevision": "unsuffixed official SVG; sha256 above",
       "modelProvenance": "sources/sculpt.py",
@@ -1283,6 +1386,25 @@
           "oblique": 24399,
           "edge": 16876,
           "back": 32870
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "cfe948b7176999f800381e87d943c8a7045ec6e5658206fbb72ab69ec03d6800",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 81523
         },
         "glError": 0,
         "three": "180",
@@ -1354,6 +1476,25 @@
         "sha256": "5692c0e027b8159ded314e29b5c42a171da6af092d7622e908001c0b4a7adb75",
         "pass": true
       },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 47208
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "5692c0e027b8159ded314e29b5c42a171da6af092d7622e908001c0b4a7adb75",
+        "pass": true
+      },
       "model": "models/042-fang.glb",
       "sourceRevision": "unsuffixed official SVG; sha256 above",
       "modelProvenance": "sources/sculpt.py",
@@ -1411,6 +1552,25 @@
           "oblique": 17267,
           "edge": 17938,
           "back": 17835
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "d7722e3f9bae556af5904cae186278ca289c5d58b596f10cfcf82027f4f8a315",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 52811
         },
         "glError": 0,
         "three": "180",
@@ -1482,6 +1642,25 @@
         "sha256": "a9a0b85e5ab8672c1ede0718fee64945fe70be9c8c16ab3a784bb4fc4f6d8b64",
         "pass": true
       },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 512,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 72880
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "a9a0b85e5ab8672c1ede0718fee64945fe70be9c8c16ab3a784bb4fc4f6d8b64",
+        "pass": true
+      },
       "model": "models/044-peas.glb",
       "sourceRevision": "unsuffixed official SVG; sha256 above",
       "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/jungle-petals/peas.glb",
@@ -1539,6 +1718,25 @@
           "oblique": 15307,
           "edge": 9523,
           "back": 20710
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "ef7df69fcac5f06c8fce7bfac7e16722f95b69c692b6478207ef86103b72f822",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 1024,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 53694
         },
         "glError": 0,
         "three": "180",
@@ -1610,11 +1808,30 @@
         "sha256": "fba91cc0213d4732e365af237a6472355455c6a44a82925e871383d49b8eac09",
         "pass": true
       },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 512,
+            "height": 512,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 56622
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "fba91cc0213d4732e365af237a6472355455c6a44a82925e871383d49b8eac09",
+        "pass": true
+      },
       "model": "models/046-clover.glb",
       "sourceRevision": "unsuffixed official SVG; sha256 above",
       "modelProvenance": "https://github.com/Llhleo/2n-spatial-world/blob/cef6b23dd5759e04311300d4bcad94cdc35ed5b7/public/assets/garden-petals/clover.glb",
       "description": "Existing pinned 2n world model; geometry and image payload unchanged; independently re-audited.",
-      "variantNote": "Base/three-lobed. Additional official art _4, _5, _6–_9 not represented by this base model.",
+      "variantNote": "Base/three-lobed. Additional official art _4, _5, _6\u2013_9 not represented by this base model.",
       "pass": true
     },
     {
@@ -1668,6 +1885,25 @@
           "oblique": 29302,
           "edge": 20670,
           "back": 33140
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "1d061a246d78b690701d5cb4f654f422ad00fe2f4402c2448c350b65d9284c92",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 704,
+            "height": 352,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 71588
         },
         "glError": 0,
         "three": "180",
@@ -1732,6 +1968,25 @@
           "oblique": 4032,
           "edge": 1811,
           "back": 3041
+        },
+        "glError": 0,
+        "three": "180",
+        "errors": [],
+        "sha256": "6ebb448a8b79a5e3f03ce464e1fce143a6a883ca97d48d606a13056806d38d75",
+        "pass": true
+      },
+      "macro": {
+        "meshes": 1,
+        "textures": [
+          {
+            "width": 160,
+            "height": 12,
+            "uploaded": true,
+            "flipY": false
+          }
+        ],
+        "drawnPixels": {
+          "macro": 6822
         },
         "glError": 0,
         "three": "180",

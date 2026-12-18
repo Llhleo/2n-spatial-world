@@ -51,7 +51,28 @@ def main():
         seen_ids.add(i)
         seen_paths.add(name)
     assert {str(f.relative_to(ROOT)) for f in (ROOT / 'models').glob('*.glb')} == seen_paths
-    print(f'{len(seen_ids)} published models exactly match their manifest and volume checks.')
+    retained_ids = set()
+    for row in m.get('retained', []):
+        i, name = row['iconId'], row['file']
+        assert i not in seen_ids and i not in retained_ids and row['reason'], row
+        assert re.fullmatch(fr'retained/{i:03d}-[a-z0-9-]+\.glb', name), row
+        assert checked_glb(ROOT / name) == row['sha256'], row
+        retained_ids.add(i)
+    assert {str(f.relative_to(ROOT)) for f in (ROOT / 'retained').glob('*.glb')} == {r['file'] for r in m.get('retained', [])}
+    variants = set()
+    for row in m.get('variants', []):
+        i, name = row['iconId'], row['file']
+        assert i in seen_ids and name not in variants, row
+        assert re.fullmatch(fr'variants/{i:03d}(?:_[0-9]+)?-[a-z0-9-]+\.glb', name), row
+        assert re.fullmatch(fr'https://florr\.io/petals/{i}_[0-9]+\.svg', row['referenceUrl']), row
+        assert re.fullmatch('[0-9a-f]{64}', row['referenceSha256']), row
+        assert {k for k,v in row['gates'].items() if v['passed'] is True and v['evidence']} == {'reference','geometry','render'}, row
+        assert checked_glb(ROOT / name) == row['sha256'], row
+        variants.add(name)
+    assert {str(f.relative_to(ROOT)) for f in (ROOT / 'variants').glob('*.glb')} == variants
+    lo, hi = m['expectedIconIdRange']
+    assert seen_ids | retained_ids == set(range(lo, hi + 1)), 'Expected complete base species coverage'
+    print(f'{len(seen_ids)} verified base models, {len(retained_ids)} documented original exception, {len(variants)} verified rarity variants.')
 
 
 if __name__ == '__main__':

@@ -1,0 +1,1586 @@
+[
+  {
+    "id": 49,
+    "shortLabel": "Basil",
+    "fullName": "Basil",
+    "file": "models/049-basil.glb",
+    "status": "verified",
+    "sha256": "c176a8ea6769a7e01f52924dec1487bbcfa68a6c63e6c4ff71ac82dd569c90fc",
+    "source": "https://florr.io/petals/49.svg",
+    "source_sha256": "d142168b3cf6cb9df4f850c07bf14e8199ddfcf1ffc8b1f30cd862f370dcc1c6",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Three keeled basil blades in three directions with cupped laminae, rolled edges and raised midribs; adapted from Golden Leaf profile language.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99416,
+      "rgbMAE255": 0.383
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6198,
+      "positions": 3768,
+      "seamWeldedVertices": 3101,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.3111092792431084,
+      "finite": true,
+      "depthToFrontSpan": 0.28202635049819946,
+      "sha256": "c176a8ea6769a7e01f52924dec1487bbcfa68a6c63e6c4ff71ac82dd569c90fc"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 42531,
+          "triangles": 6198,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 31294,
+          "triangles": 6198,
+          "error": 0
+        },
+        "side": {
+          "pixels": 16730,
+          "triangles": 6198,
+          "error": 0
+        },
+        "back": {
+          "pixels": 41472,
+          "triangles": 6198,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 50,
+    "shortLabel": "Orange",
+    "fullName": "Orange",
+    "file": "models/050-orange.glb",
+    "status": "verified",
+    "sha256": "4855020b5288bb08f7c09fa68b88017853045e9d220337c184cdb0e6da26861c",
+    "source": "https://florr.io/petals/50.svg",
+    "source_sha256": "be8f5f6a549964ac4095b8461c0aaf9dd13e6bad9ec719fb7e0ecbbb046eedd1",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Three round citrus bodies overlapping at different depths with three curled green leaves nestled against their peel.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99274,
+      "rgbMAE255": 0.916
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6164,
+      "positions": 4148,
+      "seamWeldedVertices": 3084,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.2248314343573619,
+      "finite": true,
+      "depthToFrontSpan": 0.6914792060852051,
+      "sha256": "4855020b5288bb08f7c09fa68b88017853045e9d220337c184cdb0e6da26861c"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 53020,
+          "triangles": 6164,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 49030,
+          "triangles": 6164,
+          "error": 0
+        },
+        "side": {
+          "pixels": 40239,
+          "triangles": 6164,
+          "error": 0
+        },
+        "back": {
+          "pixels": 55105,
+          "triangles": 6164,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 51,
+    "shortLabel": "Egg",
+    "fullName": "Ant Egg",
+    "file": "models/051-ant-egg.glb",
+    "status": "verified",
+    "sha256": "0f7edbf320dcbfb43a3750fc79cee1a41db05347803cf13356968e0873ad219b",
+    "source": "https://florr.io/petals/51.svg",
+    "source_sha256": "34df479fbe37b366c57cf12cc1ac119e704cf8b4450206c5089a73cada797a07",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Four complete rounded egg bodies assembled as a staggered clutch, not a four-lobed stamped plate.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99635,
+      "rgbMAE255": 0.681
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6198,
+      "positions": 3981,
+      "seamWeldedVertices": 3101,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.5996292053615357,
+      "finite": true,
+      "depthToFrontSpan": 0.7838535308837891,
+      "sha256": "0f7edbf320dcbfb43a3750fc79cee1a41db05347803cf13356968e0873ad219b"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 57358,
+          "triangles": 6198,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 51666,
+          "triangles": 6198,
+          "error": 0
+        },
+        "side": {
+          "pixels": 45933,
+          "triangles": 6198,
+          "error": 0
+        },
+        "back": {
+          "pixels": 59644,
+          "triangles": 6198,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 52,
+    "shortLabel": "Poo",
+    "fullName": "Poo",
+    "file": "models/052-poo.glb",
+    "status": "verified",
+    "sha256": "9026305119fec0a8d9699d9306f88afa7e8f7571120caa1c33fd107b787b1eeb",
+    "source": "https://florr.io/petals/52.svg",
+    "source_sha256": "834fba94133c20cbd5a41679dff8b44b87569c78c9d9cd81b644622c5ea955ee",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Three stacked asymmetric coils: heavy bottom cushion, pinched middle and twisted tapered peak.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99345,
+      "rgbMAE255": 0.202
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6182,
+      "positions": 3968,
+      "seamWeldedVertices": 3093,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.3148750342213111,
+      "finite": true,
+      "depthToFrontSpan": 0.6528580188751221,
+      "sha256": "9026305119fec0a8d9699d9306f88afa7e8f7571120caa1c33fd107b787b1eeb"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 49773,
+          "triangles": 6182,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 39289,
+          "triangles": 6182,
+          "error": 0
+        },
+        "side": {
+          "pixels": 33990,
+          "triangles": 6182,
+          "error": 0
+        },
+        "back": {
+          "pixels": 48537,
+          "triangles": 6182,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 53,
+    "shortLabel": "Relic",
+    "fullName": "Relic",
+    "file": "models/053-relic.glb",
+    "status": "verified",
+    "sha256": "3eed6cde93ccb62f0e2ff21201ca9e95084e784bb8da86360df1852c92ed6d1b",
+    "source": "https://florr.io/petals/53.svg",
+    "source_sha256": "c2708f31da57e1d5e5066d01c84f6d53805db0a8005c9855639514508071cddf",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Four-point convex gold lens, opposed tent facets and thick center boss tapering into drawn horns.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99268,
+      "rgbMAE255": 0.409
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6200,
+      "positions": 3736,
+      "seamWeldedVertices": 3102,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.3447700427724228,
+      "finite": true,
+      "depthToFrontSpan": 0.43404102325439453,
+      "sha256": "3eed6cde93ccb62f0e2ff21201ca9e95084e784bb8da86360df1852c92ed6d1b"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 34401,
+          "triangles": 6200,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 21808,
+          "triangles": 6200,
+          "error": 0
+        },
+        "side": {
+          "pixels": 19019,
+          "triangles": 6200,
+          "error": 0
+        },
+        "back": {
+          "pixels": 32453,
+          "triangles": 6200,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 54,
+    "shortLabel": "Lotus",
+    "fullName": "Lotus",
+    "file": "models/054-lotus.glb",
+    "status": "verified",
+    "sha256": "5ff769e6374a4cec727b69b3368f89a418559a43f65df4c12fda4c2c2f8d189c",
+    "source": "https://florr.io/petals/54.svg",
+    "source_sha256": "e9a4dfe44a510f7699114774cdf63bfb27ce4e7e9171ae13f30b0def7d41ae3b",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Eight curled petal tips on an undulating rosette; raised center seed boss and a cupped calyx below.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99184,
+      "rgbMAE255": 0.624
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6194,
+      "positions": 3836,
+      "seamWeldedVertices": 3099,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.3139615201895018,
+      "finite": true,
+      "depthToFrontSpan": 0.39836081862449646,
+      "sha256": "5ff769e6374a4cec727b69b3368f89a418559a43f65df4c12fda4c2c2f8d189c"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 44816,
+          "triangles": 6194,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 31292,
+          "triangles": 6194,
+          "error": 0
+        },
+        "side": {
+          "pixels": 19435,
+          "triangles": 6194,
+          "error": 0
+        },
+        "back": {
+          "pixels": 42397,
+          "triangles": 6194,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 55,
+    "shortLabel": "Bulb",
+    "fullName": "Light Bulb",
+    "file": "models/055-light-bulb.glb",
+    "status": "verified",
+    "sha256": "bf97e4fb2fc6b2c9b36a2116e0e58ad8ed39e6ce084e2b88051f79a91fa7c79c",
+    "source": "https://florr.io/petals/55.svg",
+    "source_sha256": "10954bee30b6a8de88325ee4489f310df90a18ea35802492551a2cad9e708624",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Bulging lamp envelope with narrowing neck, raised filament, threaded metal base.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99427,
+      "rgbMAE255": 0.822
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6194,
+      "positions": 3781,
+      "seamWeldedVertices": 3099,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.1645347778974637,
+      "finite": true,
+      "depthToFrontSpan": 0.6549468040466309,
+      "sha256": "bf97e4fb2fc6b2c9b36a2116e0e58ad8ed39e6ce084e2b88051f79a91fa7c79c"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 43881,
+          "triangles": 6194,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 42862,
+          "triangles": 6194,
+          "error": 0
+        },
+        "side": {
+          "pixels": 41267,
+          "triangles": 6194,
+          "error": 0
+        },
+        "back": {
+          "pixels": 44214,
+          "triangles": 6194,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 56,
+    "shortLabel": "Cotton",
+    "fullName": "Cotton",
+    "file": "models/056-cotton.glb",
+    "status": "verified",
+    "sha256": "c4d56377f2e3567ce82afc49b7489970c6ba1acb21e03e75f8ca564bbfc40094",
+    "source": "https://florr.io/petals/56.svg",
+    "source_sha256": "9c43c67c2077332655fc7863c534dafbe7bc7f604a7396af0d91c3ebf077b3ef",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "A round cotton boll with undulating lobes, shallow fibre clefts and asymmetric rear tufts.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99138,
+      "rgbMAE255": 0.683
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6196,
+      "positions": 3942,
+      "seamWeldedVertices": 3100,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.8732788857135285,
+      "finite": true,
+      "depthToFrontSpan": 0.7634868621826172,
+      "sha256": "c4d56377f2e3567ce82afc49b7489970c6ba1acb21e03e75f8ca564bbfc40094"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 63190,
+          "triangles": 6196,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 54208,
+          "triangles": 6196,
+          "error": 0
+        },
+        "side": {
+          "pixels": 46788,
+          "triangles": 6196,
+          "error": 0
+        },
+        "back": {
+          "pixels": 61494,
+          "triangles": 6196,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 57,
+    "shortLabel": "Carrot",
+    "fullName": "Carrot",
+    "file": "models/057-carrot.glb",
+    "status": "verified",
+    "sha256": "0bfd6da190e897b71a38d8600409223725f8165eb48ec4a1bd91ba7bb9f74f68",
+    "source": "https://florr.io/petals/57.svg",
+    "source_sha256": "209e3be87906ed29b8e95f14967a32e3ae6336aa1274503cc0678c4fcfab4229",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Radially tapering carrot body with fine transverse growth ridges and an independent folded green crown.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98922,
+      "rgbMAE255": 0.664
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6196,
+      "positions": 3825,
+      "seamWeldedVertices": 3100,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.410603060794934,
+      "finite": true,
+      "depthToFrontSpan": 0.42346468567848206,
+      "sha256": "0bfd6da190e897b71a38d8600409223725f8165eb48ec4a1bd91ba7bb9f74f68"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 33126,
+          "triangles": 6196,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 28661,
+          "triangles": 6196,
+          "error": 0
+        },
+        "side": {
+          "pixels": 21169,
+          "triangles": 6196,
+          "error": 0
+        },
+        "back": {
+          "pixels": 32490,
+          "triangles": 6196,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 58,
+    "shortLabel": "Bone",
+    "fullName": "Bone",
+    "file": "models/058-bone.glb",
+    "status": "verified",
+    "sha256": "447a01827b09c75e59de3bdfe66c395d9660fdf7818ab88d8eb9ebfe0e7f2712",
+    "source": "https://florr.io/petals/58.svg",
+    "source_sha256": "8e7426a011b4981b5b6f1c14763bd4072f8c6f09f26301359e420ad90bd883bf",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Curved bone shaft, deeply rounded twin condyles on both ends with a recessed rear marrow groove.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98641,
+      "rgbMAE255": 1.064
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6200,
+      "positions": 3967,
+      "seamWeldedVertices": 3102,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.4471153083077584,
+      "finite": true,
+      "depthToFrontSpan": 0.5226679444313049,
+      "sha256": "447a01827b09c75e59de3bdfe66c395d9660fdf7818ab88d8eb9ebfe0e7f2712"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 30223,
+          "triangles": 6200,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 26741,
+          "triangles": 6200,
+          "error": 0
+        },
+        "side": {
+          "pixels": 24063,
+          "triangles": 6200,
+          "error": 0
+        },
+        "back": {
+          "pixels": 28296,
+          "triangles": 6200,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 59,
+    "shortLabel": "Plank",
+    "fullName": "Plank",
+    "file": "models/059-plank.glb",
+    "status": "verified",
+    "sha256": "e8aebc464ff6f1e79b572e6135f6debf0e2eb8d108d55d846bc1252b5cbb4676",
+    "source": "https://florr.io/petals/59.svg",
+    "source_sha256": "b3c6a4ff969bec01fba710f4080fccb1b51cf2a3fa8de738c11ab02d0724ec2b",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Beveled hewn lumber with an incised face knot, sawn edges and a rippled reverse wood grain.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.9916,
+      "rgbMAE255": 0.59
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6192,
+      "positions": 4007,
+      "seamWeldedVertices": 3098,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.4724751088746593,
+      "finite": true,
+      "depthToFrontSpan": 0.2687881290912628,
+      "sha256": "e8aebc464ff6f1e79b572e6135f6debf0e2eb8d108d55d846bc1252b5cbb4676"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 35739,
+          "triangles": 6192,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 32256,
+          "triangles": 6192,
+          "error": 0
+        },
+        "side": {
+          "pixels": 20346,
+          "triangles": 6192,
+          "error": 0
+        },
+        "back": {
+          "pixels": 35093,
+          "triangles": 6192,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 60,
+    "shortLabel": "Tomato",
+    "fullName": "Tomato",
+    "file": "models/060-tomato.glb",
+    "status": "approved legacy exception; deliberately unchanged",
+    "sha256": "1f06fffa63af0c6eaeea139b69c8e53154906257ebaebe23480cd22bbe09495d",
+    "source": "https://florr.io/petals/60.svg",
+    "source_sha256": "911ac37fa8738b6098fa9f2d36f6cde2ec06f6c33247d31919b30292a1e4b964",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Approved original repaired tomato with intact flesh, calyx and UVs.",
+    "gate1": {
+      "pass": false,
+      "frontIoU": 0.92533,
+      "rgbMAE255": 29.111
+    },
+    "gate2": {
+      "passed": false,
+      "triangles": 32000,
+      "positions": 35355,
+      "seamWeldedVertices": 23368,
+      "components": 568,
+      "openEdges": 16898,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 6.7340291919786525e-06,
+      "finite": true,
+      "depthToFrontSpan": 0.7933301329612732,
+      "sha256": "1f06fffa63af0c6eaeea139b69c8e53154906257ebaebe23480cd22bbe09495d"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 63423,
+          "triangles": 32000,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 57300,
+          "triangles": 32000,
+          "error": 0
+        },
+        "side": {
+          "pixels": 49530,
+          "triangles": 32000,
+          "error": 0
+        },
+        "back": {
+          "pixels": 62740,
+          "triangles": 32000,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 61,
+    "shortLabel": "Mark",
+    "fullName": "Dark Mark",
+    "file": "models/061-dark-mark.glb",
+    "status": "verified",
+    "sha256": "4f31090c8769d48420d72ede6b55f922e348306a09ef6477a3de1575ad23d3b7",
+    "source": "https://florr.io/petals/61.svg",
+    "source_sha256": "33bbe8a2855737886abbc44f7a90a0cb2c81fcd6d1d027a420c1e988660a5995",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Five-point crossed sigil with raised casting lines over a sloping five-point gem and tapered ends.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98564,
+      "rgbMAE255": 0.382
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6198,
+      "positions": 3611,
+      "seamWeldedVertices": 3101,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.18926734744301402,
+      "finite": true,
+      "depthToFrontSpan": 0.15173152089118958,
+      "sha256": "4f31090c8769d48420d72ede6b55f922e348306a09ef6477a3de1575ad23d3b7"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 33024,
+          "triangles": 6198,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 22694,
+          "triangles": 6198,
+          "error": 0
+        },
+        "side": {
+          "pixels": 9576,
+          "triangles": 6198,
+          "error": 0
+        },
+        "back": {
+          "pixels": 31257,
+          "triangles": 6198,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 62,
+    "shortLabel": "Rubber",
+    "fullName": "Rubber",
+    "file": "models/062-rubber.glb",
+    "status": "verified",
+    "sha256": "a9ffeaaf3dfcee4eb3bdba4d418458eb4bf07445ed480e6164a3f9f03bdc7367",
+    "source": "https://florr.io/petals/62.svg",
+    "source_sha256": "4a9fb7810e9b2bb505e11255db32b4f1e5abfcfaca551daf5efd2a2b12928586",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Flexed eraser block; a heavily rounded rubber shoulder with dipped back, separate face and edge rolls.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99244,
+      "rgbMAE255": 0.699
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6200,
+      "positions": 4173,
+      "seamWeldedVertices": 3102,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.9384788415342659,
+      "finite": true,
+      "depthToFrontSpan": 0.37681856751441956,
+      "sha256": "a9ffeaaf3dfcee4eb3bdba4d418458eb4bf07445ed480e6164a3f9f03bdc7367"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 52005,
+          "triangles": 6200,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 41557,
+          "triangles": 6200,
+          "error": 0
+        },
+        "side": {
+          "pixels": 26661,
+          "triangles": 6200,
+          "error": 0
+        },
+        "back": {
+          "pixels": 49393,
+          "triangles": 6200,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 63,
+    "shortLabel": "Stinger",
+    "fullName": "Blood Stinger",
+    "file": "models/063-blood-stinger.glb",
+    "status": "verified",
+    "sha256": "23e3219bb19be0f78e6ad81880c792a9dd1fcb5ec57fbab15d5b1280b0cdac66",
+    "source": "https://florr.io/petals/63.svg",
+    "source_sha256": "9625c2b6d8a445067145d13255b720a73c95a87a23a473b74705d332da2f0bc3",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Asymmetric triangular sting with a lengthwise cutting arris, pointed tip and fluted thick heel.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98473,
+      "rgbMAE255": 0.242
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6196,
+      "positions": 3695,
+      "seamWeldedVertices": 3100,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.6021113538800846,
+      "finite": true,
+      "depthToFrontSpan": 0.5495830774307251,
+      "sha256": "23e3219bb19be0f78e6ad81880c792a9dd1fcb5ec57fbab15d5b1280b0cdac66"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 43039,
+          "triangles": 6196,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 29393,
+          "triangles": 6196,
+          "error": 0
+        },
+        "side": {
+          "pixels": 24914,
+          "triangles": 6196,
+          "error": 0
+        },
+        "back": {
+          "pixels": 40602,
+          "triangles": 6196,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 64,
+    "shortLabel": "Bur",
+    "fullName": "Bur",
+    "file": "models/064-bur.glb",
+    "status": "verified",
+    "sha256": "050b94168e33876c3d3f5d62aa6de33ca85f7259dfa665983423226438249f2f",
+    "source": "https://florr.io/petals/64.svg",
+    "source_sha256": "cb11b508401a5ae63d99d3220dd8ca6cae6f8432e0d76c12e4c0e6c16c2f424f",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Round hooked burr seedpod with a domed central kernel and radially repeated barbs in two depth bands.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98923,
+      "rgbMAE255": 0.178
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6180,
+      "positions": 3907,
+      "seamWeldedVertices": 3092,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.3942508879961524,
+      "finite": true,
+      "depthToFrontSpan": 0.53767329454422,
+      "sha256": "050b94168e33876c3d3f5d62aa6de33ca85f7259dfa665983423226438249f2f"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 62795,
+          "triangles": 6180,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 49146,
+          "triangles": 6180,
+          "error": 0
+        },
+        "side": {
+          "pixels": 37580,
+          "triangles": 6180,
+          "error": 0
+        },
+        "back": {
+          "pixels": 60507,
+          "triangles": 6180,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 65,
+    "shortLabel": "Root",
+    "fullName": "Root",
+    "file": "models/065-root.glb",
+    "status": "verified",
+    "sha256": "f60c489ccf315dcb62f24b3b160dbb7bb3f46639dd06e16b4918a715ec846ef6",
+    "source": "https://florr.io/petals/65.svg",
+    "source_sha256": "7264c7cb00a49d48a9b69f7dc50504b013bc69d0c698b3b2c561b599a224965b",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Crooked root with a thick cut foot, tapering shoot and longitudinal corkscrew bark flutes.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.97965,
+      "rgbMAE255": 0.52
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6198,
+      "positions": 3852,
+      "seamWeldedVertices": 3101,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.2714390370596957,
+      "finite": true,
+      "depthToFrontSpan": 0.375061571598053,
+      "sha256": "f60c489ccf315dcb62f24b3b160dbb7bb3f46639dd06e16b4918a715ec846ef6"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 22931,
+          "triangles": 6198,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 20946,
+          "triangles": 6198,
+          "error": 0
+        },
+        "side": {
+          "pixels": 20073,
+          "triangles": 6198,
+          "error": 0
+        },
+        "back": {
+          "pixels": 22082,
+          "triangles": 6198,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 66,
+    "shortLabel": "Ankh",
+    "fullName": "Ankh",
+    "file": "models/066-ankh.glb",
+    "status": "verified",
+    "sha256": "816175a0dc3172dd621e00d398af1d323e218b97a086f2b34b44d0c23ab01005",
+    "source": "https://florr.io/petals/66.svg",
+    "source_sha256": "7ade56c827fef5632ec812cbb4f7b583d44c3fa173411d079c45a7a95e20a087",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Cast ankh with raised shoulder, flared terminal and elliptical recessed eye under a bronze arch.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99036,
+      "rgbMAE255": 0.454
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6192,
+      "positions": 3729,
+      "seamWeldedVertices": 3098,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.6233852790010176,
+      "finite": true,
+      "depthToFrontSpan": 0.37254616618156433,
+      "sha256": "816175a0dc3172dd621e00d398af1d323e218b97a086f2b34b44d0c23ab01005"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 51064,
+          "triangles": 6192,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 37758,
+          "triangles": 6192,
+          "error": 0
+        },
+        "side": {
+          "pixels": 23327,
+          "triangles": 6192,
+          "error": 0
+        },
+        "back": {
+          "pixels": 48375,
+          "triangles": 6192,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 67,
+    "shortLabel": "Dice",
+    "fullName": "Dice",
+    "file": "models/067-dice.glb",
+    "status": "verified",
+    "sha256": "9667bf6af97e2cab97db056c9c849cceb22b0a1b44553696be99e0d012f101d3",
+    "source": "https://florr.io/petals/67.svg",
+    "source_sha256": "4d51aa19f818d0cc30a518567e0c31a212bdf5a56004e46474987393cd9941b5",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Rounded six-faced die: five inset front pips, two on the back and 1, 3, 4 and 6 inset on other faces.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99464,
+      "rgbMAE255": 1.56
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6200,
+      "positions": 4495,
+      "seamWeldedVertices": 3102,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 2.188168688685342,
+      "finite": true,
+      "depthToFrontSpan": 0.740371584892273,
+      "sha256": "9667bf6af97e2cab97db056c9c849cceb22b0a1b44553696be99e0d012f101d3"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 45863,
+          "triangles": 6200,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 70586,
+          "triangles": 6200,
+          "error": 0
+        },
+        "side": {
+          "pixels": 62649,
+          "triangles": 6200,
+          "error": 0
+        },
+        "back": {
+          "pixels": 63060,
+          "triangles": 6200,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 68,
+    "shortLabel": "Talisman",
+    "fullName": "Talisman of Evasion",
+    "file": "models/068-talisman-of-evasion.glb",
+    "status": "verified",
+    "sha256": "ba9d31c7ab72276811a1bfc2c10be0df348c61d2cd993161b2cd2c52e549c6d0",
+    "source": "https://florr.io/petals/68.svg",
+    "source_sha256": "738d92934f6529150d7abf8b8c195130cbdf78f1b5eb814ab1a9d4d0e3caf545",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Three swept gold blades with lifted leading edges and a green cabochon boss over a rear socket.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98517,
+      "rgbMAE255": 0.984
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6198,
+      "positions": 3596,
+      "seamWeldedVertices": 3101,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.3681881693610612,
+      "finite": true,
+      "depthToFrontSpan": 0.29652509093284607,
+      "sha256": "ba9d31c7ab72276811a1bfc2c10be0df348c61d2cd993161b2cd2c52e549c6d0"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 49149,
+          "triangles": 6198,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 30526,
+          "triangles": 6198,
+          "error": 0
+        },
+        "side": {
+          "pixels": 16454,
+          "triangles": 6198,
+          "error": 0
+        },
+        "back": {
+          "pixels": 45636,
+          "triangles": 6198,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 69,
+    "shortLabel": "Battery",
+    "fullName": "Battery",
+    "file": "models/069-battery.glb",
+    "status": "verified",
+    "sha256": "8c08a84add4d453a75197311ce900bd1edb99d21a249b33f4dcdb564404a0346",
+    "source": "https://florr.io/petals/69.svg",
+    "source_sha256": "ccfb4a4993404f08c271bec4b7b77f082608a5af3ad52fb5cd677d1d752e96ed",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Cylindrical battery casing, copper shoulder and protruding silver contact. Colored bands wrap around its circumference.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98809,
+      "rgbMAE255": 0.559
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6200,
+      "positions": 4287,
+      "seamWeldedVertices": 3102,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.2021841084786418,
+      "finite": true,
+      "depthToFrontSpan": 0.5491018891334534,
+      "sha256": "8c08a84add4d453a75197311ce900bd1edb99d21a249b33f4dcdb564404a0346"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 43194,
+          "triangles": 6200,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 44253,
+          "triangles": 6200,
+          "error": 0
+        },
+        "side": {
+          "pixels": 44017,
+          "triangles": 6200,
+          "error": 0
+        },
+        "back": {
+          "pixels": 46295,
+          "triangles": 6200,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 70,
+    "shortLabel": "Amulet",
+    "fullName": "Amulet",
+    "file": "models/070-amulet.glb",
+    "status": "verified",
+    "sha256": "6f2b33176467c65638ff16f75129b6cc4e4916472e131e01da91d1fffb5f6391",
+    "source": "https://florr.io/petals/70.svg",
+    "source_sha256": "1a10e1018d65fadf5b61fdc2e4beaf1a30930d6943b9a178437d6d08ea8191ad",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "Hexagonal gem in a stepped faceted setting with a raised polygonal table, bevels and pointed pavilion.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99537,
+      "rgbMAE255": 0.81
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 6200,
+      "positions": 3576,
+      "seamWeldedVertices": 3102,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.6928826312880926,
+      "finite": true,
+      "depthToFrontSpan": 0.39758923649787903,
+      "sha256": "6f2b33176467c65638ff16f75129b6cc4e4916472e131e01da91d1fffb5f6391"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 56496,
+          "triangles": 6200,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 35565,
+          "triangles": 6200,
+          "error": 0
+        },
+        "side": {
+          "pixels": 19349,
+          "triangles": 6200,
+          "error": 0
+        },
+        "back": {
+          "pixels": 52759,
+          "triangles": 6200,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 71,
+    "shortLabel": "Compass",
+    "fullName": "Compass",
+    "file": "models/071-compass.glb",
+    "status": "verified",
+    "sha256": "c92d10d74804f2202bd7343a0bfa93ba8cf728cdb12880bb2768a8d8e0a6d219",
+    "source": "https://florr.io/petals/71_6.svg",
+    "source_sha256": "8838ec4bf4b996f1b252a24bc4802665ffaf2d019bbd571765ad3e6863e07f4d",
+    "front": [
+      0,
+      0,
+      -1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "functional Ultra, red/white needle on blue dial; base art has a grey inactive pointer",
+    "shape": "Approved two-sided compass: continuous turned case, raised dial, faceted needles and pivot on both faces.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.98643,
+      "rgbMAE255": 1.608
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 10640,
+      "positions": 7050,
+      "seamWeldedVertices": 5322,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 1.3408000932257387e-05,
+      "finite": true,
+      "depthToFrontSpan": 0.4085349440574646,
+      "sha256": "c92d10d74804f2202bd7343a0bfa93ba8cf728cdb12880bb2768a8d8e0a6d219"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 65868,
+          "triangles": 10640,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 48456,
+          "triangles": 10640,
+          "error": 0
+        },
+        "side": {
+          "pixels": 21121,
+          "triangles": 10640,
+          "error": 0
+        },
+        "back": {
+          "pixels": 64356,
+          "triangles": 10640,
+          "error": 0
+        }
+      }
+    }
+  },
+  {
+    "id": 72,
+    "shortLabel": "Disc",
+    "fullName": "Disc",
+    "file": "models/072-disc.glb",
+    "status": "verified",
+    "sha256": "fe739caf8d7b32ddc2b1577563fa215b41ad32c5d67fc3acee899d84f369ab47",
+    "source": "https://florr.io/petals/72.svg",
+    "source_sha256": "59b51a639943fe3c39292fa6785403172398ae8c0cad9ab16040832b548640d8",
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "selectedVariant": "unsuffixed official artwork; no claim of all rarity renderings",
+    "shape": "A genuinely perforated guard ring with a crowned outer lip, inner rounded edge and turned underside groove.",
+    "gate1": {
+      "pass": true,
+      "frontIoU": 0.99328,
+      "rgbMAE255": 0.035
+    },
+    "gate2": {
+      "passed": true,
+      "triangles": 14592,
+      "positions": 7296,
+      "seamWeldedVertices": 7296,
+      "components": 1,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "positiveVolume": 0.15997322988281812,
+      "finite": true,
+      "depthToFrontSpan": 0.09488153457641602,
+      "sha256": "fe739caf8d7b32ddc2b1577563fa215b41ad32c5d67fc3acee899d84f369ab47"
+    },
+    "gate3": {
+      "passed": true,
+      "WebGL2": true,
+      "cameraCoverage": {
+        "front": {
+          "pixels": 144416,
+          "triangles": 14592,
+          "error": 0
+        },
+        "oblique": {
+          "pixels": 109982,
+          "triangles": 14592,
+          "error": 0
+        },
+        "side": {
+          "pixels": 55606,
+          "triangles": 14592,
+          "error": 0
+        },
+        "back": {
+          "pixels": 138165,
+          "triangles": 14592,
+          "error": 0
+        }
+      }
+    }
+  }
+]

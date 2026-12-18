@@ -1,0 +1,1684 @@
+[
+  {
+    "asset": "073-shovel.glb",
+    "source": "https://florr.io/petals/73.svg",
+    "official_url": "https://florr.io/petals/73.svg",
+    "source_sha256": "96709d270c3586f7cd1a8217a1cece1e3115d8a4828f51268685314b22b3f60f",
+    "official_sha256": "96709d270c3586f7cd1a8217a1cece1e3115d8a4828f51268685314b22b3f60f",
+    "model_sha256": "6dad23f15f037ad7c75d46bb2d6a59d454861e30c38a0c70bb1c381b2a84ea99",
+    "creatorSpec": "Three overlapping solids, wood shaft, steel socket and flared scoop. Scoop face dished with a broad forward lip; rounded convex reverse.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.98112,
+    "frontRGBMeanAbsoluteError_255": 0.487,
+    "frontAlphaMAE255": 1.519,
+    "three": "180",
+    "solids": [
+      {
+        "name": "lacquered ash haft",
+        "vertices": 1642,
+        "triangles": 2800,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.48505,
+          0.593953,
+          0.246996
+        ]
+      },
+      {
+        "name": "forged scoop",
+        "vertices": 2262,
+        "triangles": 3976,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.570068,
+          0.539055,
+          0.266827
+        ]
+      },
+      {
+        "name": "iron grip end",
+        "vertices": 634,
+        "triangles": 1008,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.289165,
+          0.24828,
+          0.25095
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        73,
+        38,
+        327,
+        361
+      ],
+      "quarter": [
+        94,
+        45,
+        299,
+        353
+      ],
+      "side": [
+        155,
+        38,
+        260,
+        361
+      ],
+      "back": [
+        73,
+        38,
+        327,
+        361
+      ],
+      "rear": [
+        86,
+        36,
+        320,
+        364
+      ]
+    },
+    "evidence": "evidence/073/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "074-coin.glb",
+    "source": "https://florr.io/petals/74.svg",
+    "official_url": "https://florr.io/petals/74.svg",
+    "source_sha256": "42d051cdabb0634f0baed77a8fb4e8fbeaf01f58f84b8acdcbfdcf6ae75bb5cd",
+    "official_sha256": "42d051cdabb0634f0baed77a8fb4e8fbeaf01f58f84b8acdcbfdcf6ae75bb5cd",
+    "model_sha256": "586e53667a6e3032763dba449c19e7bb5aff924ee019a7ca48e149aef5ea4f5f",
+    "creatorSpec": "Circular struck planchet, raised outer ring and G motif; concentric blank field on reverse with radial reed relief at the edge.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99159,
+    "frontRGBMeanAbsoluteError_255": 0.863,
+    "frontAlphaMAE255": 0.719,
+    "three": "180",
+    "solids": [
+      {
+        "name": "struck coin with raised G",
+        "vertices": 7386,
+        "triangles": 13816,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          1.0,
+          0.996526,
+          0.248046
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "quarter": [
+        64,
+        37,
+        330,
+        363
+      ],
+      "side": [
+        155,
+        39,
+        236,
+        362
+      ],
+      "back": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "rear": [
+        49,
+        37,
+        355,
+        361
+      ]
+    },
+    "evidence": "evidence/074/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "075-chip.glb",
+    "source": "https://florr.io/petals/75.svg",
+    "official_url": "https://florr.io/petals/75.svg",
+    "source_sha256": "9402f89d21a33b45153b18816aff8cd92a12e6903382bfc24a782e4a1e3d1666",
+    "official_sha256": "9402f89d21a33b45153b18816aff8cd92a12e6903382bfc24a782e4a1e3d1666",
+    "model_sha256": "6a90d3720b882f93820635577758de5fba257cc3351202eaac9b583386fb9200",
+    "creatorSpec": "Ceramic chip with inset dash ring, six colored edge spots continuing around side; shallow counter-ring on reverse.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99197,
+    "frontRGBMeanAbsoluteError_255": 2.374,
+    "frontAlphaMAE255": 0.699,
+    "three": "180",
+    "solids": [
+      {
+        "name": "edge-spotted ceramic chip",
+        "vertices": 7458,
+        "triangles": 13888,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999834,
+          0.996526,
+          0.213
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "quarter": [
+        71,
+        38,
+        328,
+        363
+      ],
+      "side": [
+        164,
+        39,
+        234,
+        362
+      ],
+      "back": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "rear": [
+        50,
+        40,
+        350,
+        360
+      ]
+    },
+    "evidence": "evidence/075/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "076-card.glb",
+    "source": "https://florr.io/petals/76.svg",
+    "official_url": "https://florr.io/petals/76.svg",
+    "source_sha256": "dbdfccd9ededb205a553daa5212d8035a755950333842320ec688253d7b74c13",
+    "official_sha256": "dbdfccd9ededb205a553daa5212d8035a755950333842320ec688253d7b74c13",
+    "model_sha256": "4b2ae5bd7103407a5f4ecf66c06eaa71e451506a656763976d6e20201a84d8bd",
+    "creatorSpec": "Thin bowed cardstock, rounded corners, intact front ace and inverse corner indices; restrained unprinted backing.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99306,
+    "frontRGBMeanAbsoluteError_255": 1.797,
+    "frontAlphaMAE255": 0.727,
+    "three": "180",
+    "solids": [
+      {
+        "name": "printed and gently flexed playing card",
+        "vertices": 6812,
+        "triangles": 12436,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.780194,
+          0.999706,
+          0.103795
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        74,
+        38,
+        326,
+        362
+      ],
+      "quarter": [
+        104,
+        29,
+        278,
+        369
+      ],
+      "side": [
+        182,
+        38,
+        216,
+        362
+      ],
+      "back": [
+        74,
+        38,
+        326,
+        362
+      ],
+      "rear": [
+        97,
+        43,
+        315,
+        351
+      ]
+    },
+    "evidence": "evidence/076/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "077-moon.glb",
+    "source": "https://florr.io/petals/77.svg",
+    "official_url": "https://florr.io/petals/77.svg",
+    "source_sha256": "0f4b99343b16c9a90f81f5834bca2e43b9f7fdd53ad9e7e4984ada80aefd00a2",
+    "official_sha256": "0f4b99343b16c9a90f81f5834bca2e43b9f7fdd53ad9e7e4984ada80aefd00a2",
+    "model_sha256": "c89bedc45bb4fe8f35986b237388576ddbbe1ad426750e4d79fd4013929566c0",
+    "creatorSpec": "Full lunar sphere, visible crater rings and floors physically displaced, independent crater bowls modeled on reverse.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99165,
+    "frontRGBMeanAbsoluteError_255": 0.499,
+    "frontAlphaMAE255": 0.611,
+    "three": "180",
+    "solids": [
+      {
+        "name": "impact-pocked lunar sphere",
+        "vertices": 7406,
+        "triangles": 13800,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999679,
+          0.996642,
+          1.003537
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "quarter": [
+        38,
+        40,
+        360,
+        362
+      ],
+      "side": [
+        34,
+        39,
+        359,
+        362
+      ],
+      "back": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "rear": [
+        39,
+        39,
+        362,
+        362
+      ]
+    },
+    "evidence": "evidence/077/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "078-privet.glb",
+    "source": "https://florr.io/petals/78.svg",
+    "official_url": "https://florr.io/petals/78.svg",
+    "source_sha256": "95097601de6820748a1147116ff59be11d33ae461acad9936e2ba5700832bf7f",
+    "official_sha256": "95097601de6820748a1147116ff59be11d33ae461acad9936e2ba5700832bf7f",
+    "model_sha256": "4e2325770aac0156f8b4a4c1009bf4bb0eb074ff98d2969455b4f115daa6bcb8",
+    "creatorSpec": "Rounded deep-purple fruit, subtle tapered upper pole, small dimple on back.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99704,
+    "frontRGBMeanAbsoluteError_255": 0.111,
+    "frontAlphaMAE255": 1.118,
+    "three": "180",
+    "solids": [
+      {
+        "name": "deep purple privet drupe",
+        "vertices": 7460,
+        "triangles": 13876,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999358,
+          0.999358,
+          0.93472
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        38,
+        362,
+        362
+      ],
+      "quarter": [
+        44,
+        39,
+        357,
+        362
+      ],
+      "side": [
+        49,
+        38,
+        352,
+        362
+      ],
+      "back": [
+        38,
+        38,
+        362,
+        362
+      ],
+      "rear": [
+        40,
+        40,
+        359,
+        362
+      ]
+    },
+    "evidence": "evidence/078/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "079-glass.glb",
+    "source": "https://florr.io/petals/79.svg",
+    "official_url": "https://florr.io/petals/79.svg",
+    "source_sha256": "a8f612100e6c457f38d8383f85066816f77bc30d061d70c8a63005e14ef293bd",
+    "official_sha256": "a8f612100e6c457f38d8383f85066816f77bc30d061d70c8a63005e14ef293bd",
+    "model_sha256": "9e8a5cfa79300b98a7f135b4050cb0adb2fd4bacc6b296e39bb89d0f4a3c6bfb",
+    "creatorSpec": "Pinned 2n game mesh. Real white translucent beveled shard, +Z is already its reviewed canonical front; original UVs unchanged. Normalized by reversible node transform only.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99784,
+    "frontRGBMeanAbsoluteError_255": 1.285,
+    "frontAlphaMAE255": 1.582,
+    "three": "180",
+    "solids": [
+      {
+        "name": "glass",
+        "vertices": 402,
+        "triangles": 800,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.081298,
+          0.1004,
+          0.023425
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        69,
+        38,
+        331,
+        362
+      ],
+      "quarter": [
+        110,
+        41,
+        291,
+        371
+      ],
+      "side": [
+        162,
+        38,
+        238,
+        362
+      ],
+      "back": [
+        69,
+        38,
+        331,
+        362
+      ],
+      "rear": [
+        87,
+        44,
+        313,
+        340
+      ]
+    },
+    "evidence": "evidence/079/gates.json",
+    "credits": "Llhleo/2n-spatial-world @ cef6b23dd5759e04311300d4bcad94cdc35ed5b7 / public/assets/garden-petals/glass.glb",
+    "variant": "Base"
+  },
+  {
+    "asset": "080-corruption.glb",
+    "source": "https://florr.io/petals/80.svg",
+    "official_url": "https://florr.io/petals/80.svg",
+    "source_sha256": "d864d24fdf3b73820fd43a777c8d8fcfcf59cda992850a21a7df2df267ab0268",
+    "official_sha256": "d864d24fdf3b73820fd43a777c8d8fcfcf59cda992850a21a7df2df267ab0268",
+    "model_sha256": "365f18a6c2b4e3a1ef3f559db4ac2d56c1a6e496938f37f140c62fe35fba3225",
+    "creatorSpec": "Domed translucent skull; both orbital sockets and nose opening go through the mesh, teeth taper forward, reverse recedes; black source alpha 0.20 replaces opaque gray.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.97784,
+    "frontRGBMeanAbsoluteError_255": 0.0,
+    "frontAlphaMAE255": 0.448,
+    "three": "180",
+    "solids": [
+      {
+        "name": "pierced smoky skull",
+        "vertices": 6480,
+        "triangles": 11268,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.924834,
+          0.996916,
+          0.440903
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        50,
+        38,
+        350,
+        361
+      ],
+      "quarter": [
+        64,
+        39,
+        316,
+        359
+      ],
+      "side": [
+        115,
+        38,
+        258,
+        361
+      ],
+      "back": [
+        50,
+        38,
+        350,
+        361
+      ],
+      "rear": [
+        65,
+        37,
+        348,
+        354
+      ]
+    },
+    "evidence": "evidence/080/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "081-orb.glb",
+    "source": "https://florr.io/petals/81.svg",
+    "official_url": "https://florr.io/petals/81.svg",
+    "source_sha256": "7ad2c2296320338c11b72f250e3909b51eaea7dec81171f46e3e01ef68b61939",
+    "official_sha256": "7ad2c2296320338c11b72f250e3909b51eaea7dec81171f46e3e01ef68b61939",
+    "model_sha256": "aa5adf12c613d8a02f81f690f343109a5b1ce0e6c0aa679634e2a990d7cc58a6",
+    "creatorSpec": "Almost spherical orb with continuous equator and softer reverse shading; official teal rim and cyan center are preserved.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99717,
+    "frontRGBMeanAbsoluteError_255": 0.254,
+    "frontAlphaMAE255": 0.838,
+    "three": "180",
+    "solids": [
+      {
+        "name": "polished arcane sphere",
+        "vertices": 7494,
+        "triangles": 13940,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999541,
+          0.999965,
+          0.999949
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        38,
+        362,
+        362
+      ],
+      "quarter": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "side": [
+        38,
+        38,
+        362,
+        362
+      ],
+      "back": [
+        38,
+        38,
+        362,
+        362
+      ],
+      "rear": [
+        37,
+        39,
+        362,
+        362
+      ]
+    },
+    "evidence": "evidence/081/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "082-blueberries.glb",
+    "source": "https://florr.io/petals/82.svg",
+    "official_url": "https://florr.io/petals/82.svg",
+    "source_sha256": "a1948a147c51738cd771e1b0f2184c985e5e29ca12157f4bee74678cca9d310f",
+    "official_sha256": "a1948a147c51738cd771e1b0f2184c985e5e29ca12157f4bee74678cca9d310f",
+    "model_sha256": "7af99a961b8108d0c50f554d3fd482bd35ff031646f8830d01a33607f5478b88",
+    "creatorSpec": "Four separately selectable elliptical berries in official overlap order. Slight axial offsets, each with an independent dimpled back; no added leaves.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99455,
+    "frontRGBMeanAbsoluteError_255": 0.393,
+    "frontAlphaMAE255": 0.682,
+    "three": "180",
+    "solids": [
+      {
+        "name": "east blueberry",
+        "vertices": 2178,
+        "triangles": 3820,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.499717,
+          0.499848,
+          0.484896
+        ]
+      },
+      {
+        "name": "south blueberry",
+        "vertices": 2204,
+        "triangles": 3876,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.499717,
+          0.499717,
+          0.480808
+        ]
+      },
+      {
+        "name": "west blueberry",
+        "vertices": 2178,
+        "triangles": 3812,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.499717,
+          0.499848,
+          0.488766
+        ]
+      },
+      {
+        "name": "north blueberry",
+        "vertices": 2200,
+        "triangles": 3864,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.499848,
+          0.497048,
+          0.493781
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        39,
+        362,
+        361
+      ],
+      "quarter": [
+        59,
+        44,
+        353,
+        359
+      ],
+      "side": [
+        83,
+        39,
+        304,
+        361
+      ],
+      "back": [
+        38,
+        39,
+        362,
+        361
+      ],
+      "rear": [
+        37,
+        33,
+        354,
+        357
+      ]
+    },
+    "evidence": "evidence/082/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "083-magic-cotton.glb",
+    "source": "https://florr.io/petals/83.svg",
+    "official_url": "https://florr.io/petals/83.svg",
+    "source_sha256": "8eee8b694a45f00dd5348311b49e6d42d5acce549270f00e180e65151b1be574",
+    "official_sha256": "8eee8b694a45f00dd5348311b49e6d42d5acce549270f00e180e65151b1be574",
+    "model_sha256": "132d52c509e3326b4b1a2d3b52b2d5656c6fd84e24687f3ea6b5d2531f44fa32",
+    "creatorSpec": "Lobed turquoise cotton with rounded coalescent tufts under the official scalloped contour and soft form variation on both faces.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99454,
+    "frontRGBMeanAbsoluteError_255": 0.304,
+    "frontAlphaMAE255": 0.652,
+    "three": "180",
+    "solids": [
+      {
+        "name": "undulating cotton boll",
+        "vertices": 7486,
+        "triangles": 13828,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.988684,
+          0.999857,
+          0.539682
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        40,
+        38,
+        360,
+        362
+      ],
+      "quarter": [
+        65,
+        38,
+        328,
+        357
+      ],
+      "side": [
+        109,
+        38,
+        284,
+        362
+      ],
+      "back": [
+        40,
+        38,
+        360,
+        362
+      ],
+      "rear": [
+        55,
+        46,
+        348,
+        364
+      ]
+    },
+    "evidence": "evidence/083/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "084-magic-stinger.glb",
+    "source": "https://florr.io/petals/84.svg",
+    "official_url": "https://florr.io/petals/84.svg",
+    "source_sha256": "b892cb6ae65334b922092cfa76beda33fcd1453066f84db324604c4b5df7a305",
+    "official_sha256": "b892cb6ae65334b922092cfa76beda33fcd1453066f84db324604c4b5df7a305",
+    "model_sha256": "cc9994bc51d666d8dbd2e7f30df75ba60e8804b24c0594803ca51e0dc84b0593",
+    "creatorSpec": "Solid triangular cyan sting with a tapering trilateral crown and softened corners, not a hollow triangular ring.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99659,
+    "frontRGBMeanAbsoluteError_255": 0.286,
+    "frontAlphaMAE255": 1.603,
+    "three": "180",
+    "solids": [
+      {
+        "name": "trihedral stinger",
+        "vertices": 5484,
+        "triangles": 9968,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.89399,
+          0.997456,
+          0.390527
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        55,
+        38,
+        345,
+        361
+      ],
+      "quarter": [
+        97,
+        25,
+        306,
+        344
+      ],
+      "side": [
+        131,
+        38,
+        258,
+        361
+      ],
+      "back": [
+        56,
+        38,
+        345,
+        361
+      ],
+      "rear": [
+        73,
+        64,
+        326,
+        373
+      ]
+    },
+    "evidence": "evidence/084/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "085-magic-leaf.glb",
+    "source": "https://florr.io/petals/85.svg",
+    "official_url": "https://florr.io/petals/85.svg",
+    "source_sha256": "1b6017df576d0a02a6fcfd5c0a7dd216aa75080971c15abce688a9ba6953ce15",
+    "official_sha256": "1b6017df576d0a02a6fcfd5c0a7dd216aa75080971c15abce688a9ba6953ce15",
+    "model_sha256": "c88bc72bf88768d7701c418c92bd50b09912ccc5cbc0292290df9fe06e66177f",
+    "creatorSpec": "The entire pinned Golden Leaf geometry and UV map are retained. The independent official Magic Leaf artwork uses identical paths with different color values; the two base tints are remapped across the full original UV atlas. Raised midrib, actual stem, folds, back and bevel all come from the same sculpt.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99479,
+    "frontRGBMeanAbsoluteError_255": 0.391,
+    "frontAlphaMAE255": 0.652,
+    "three": "180",
+    "solids": [
+      {
+        "name": "goldenleaf",
+        "vertices": 4478,
+        "triangles": 8952,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.082863,
+          0.113901,
+          0.036257
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        82,
+        38,
+        318,
+        362
+      ],
+      "quarter": [
+        124,
+        52,
+        277,
+        345
+      ],
+      "side": [
+        148,
+        38,
+        252,
+        362
+      ],
+      "back": [
+        82,
+        38,
+        318,
+        362
+      ],
+      "rear": [
+        102,
+        32,
+        295,
+        373
+      ]
+    },
+    "evidence": "evidence/085/gates.json",
+    "credits": "Llhleo/2n-spatial-world @ cef6b23dd5759e04311300d4bcad94cdc35ed5b7 / public/assets/garden-petals/goldenleaf.glb",
+    "variant": "Base"
+  },
+  {
+    "asset": "086-magic-cactus.glb",
+    "source": "https://florr.io/petals/86.svg",
+    "official_url": "https://florr.io/petals/86.svg",
+    "source_sha256": "b6e00b9fcd2b29e68a9ba62123c34871089ad2a4e8fab47b91cbfabb7b90bef7",
+    "official_sha256": "b6e00b9fcd2b29e68a9ba62123c34871089ad2a4e8fab47b91cbfabb7b90bef7",
+    "model_sha256": "c6b852f55b97798d018d557f133e5244a30ab8cbc4f537b71dcc7162ddf92528",
+    "creatorSpec": "Eight-ribbed cactus; lobed radial thickness, raised central disk, underside inclines toward shallow central attachment.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99503,
+    "frontRGBMeanAbsoluteError_255": 0.322,
+    "frontAlphaMAE255": 0.737,
+    "three": "180",
+    "solids": [
+      {
+        "name": "eight-ribbed cactus with central crown",
+        "vertices": 6346,
+        "triangles": 11712,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999402,
+          0.996812,
+          0.461106
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        39,
+        39,
+        361,
+        361
+      ],
+      "quarter": [
+        73,
+        41,
+        326,
+        359
+      ],
+      "side": [
+        118,
+        39,
+        267,
+        361
+      ],
+      "back": [
+        39,
+        39,
+        361,
+        361
+      ],
+      "rear": [
+        54,
+        44,
+        346,
+        355
+      ]
+    },
+    "evidence": "evidence/086/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "087-magic-eye.glb",
+    "source": "https://florr.io/petals/87.svg",
+    "official_url": "https://florr.io/petals/87.svg",
+    "source_sha256": "6f06d26c1f89b53cad454cfef8e68863aa44a3cc964eb519a3d5d5b5041f9d1d",
+    "official_sha256": "6f06d26c1f89b53cad454cfef8e68863aa44a3cc964eb519a3d5d5b5041f9d1d",
+    "model_sha256": "aa50dacd11f210bda93671d03d2ffdf84dc5f3bd6e8df31d3fd82fd5b958eebc",
+    "creatorSpec": "Faceted, pointed cyan casing; projected black/white elliptical eye forms a continuous bulging lens. Back is simple ridged teal jewel.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.98886,
+    "frontRGBMeanAbsoluteError_255": 2.532,
+    "frontAlphaMAE255": 1.048,
+    "three": "180",
+    "solids": [
+      {
+        "name": "faceted ocular mount and lens",
+        "vertices": 5290,
+        "triangles": 9732,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.725199,
+          0.99559,
+          0.479989
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        83,
+        38,
+        317,
+        360
+      ],
+      "quarter": [
+        112,
+        34,
+        283,
+        358
+      ],
+      "side": [
+        108,
+        38,
+        263,
+        360
+      ],
+      "back": [
+        83,
+        38,
+        317,
+        360
+      ],
+      "rear": [
+        98,
+        38,
+        302,
+        353
+      ]
+    },
+    "evidence": "evidence/087/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "088-magic-missile.glb",
+    "source": "https://florr.io/petals/88.svg",
+    "official_url": "https://florr.io/petals/88.svg",
+    "source_sha256": "1babe676081a7be372e1c68f8cca97601cc6bded14e3b3a1732924dda0ebf71b",
+    "official_sha256": "1babe676081a7be372e1c68f8cca97601cc6bded14e3b3a1732924dda0ebf71b",
+    "model_sha256": "122fe1319e95ecdb33781948019fa46c0356eb3183b805c7eb11a1b53c529f23",
+    "creatorSpec": "Rounded triangular cyan dart with sloping keel and progressively narrowing tip; no invented lines on the icon.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.98027,
+    "frontRGBMeanAbsoluteError_255": 0.193,
+    "frontAlphaMAE255": 1.333,
+    "three": "180",
+    "solids": [
+      {
+        "name": "tapered magic dart",
+        "vertices": 4254,
+        "triangles": 7696,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.822932,
+          0.999638,
+          0.326844
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        67,
+        38,
+        333,
+        362
+      ],
+      "quarter": [
+        107,
+        43,
+        298,
+        374
+      ],
+      "side": [
+        143,
+        38,
+        249,
+        362
+      ],
+      "back": [
+        67,
+        38,
+        333,
+        362
+      ],
+      "rear": [
+        83,
+        42,
+        315,
+        337
+      ]
+    },
+    "evidence": "evidence/088/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "089-magic-stick.glb",
+    "source": "https://florr.io/petals/89.svg",
+    "official_url": "https://florr.io/petals/89.svg",
+    "source_sha256": "940154723ff7f215e47d80aaf83a30fd3b15aee88b2cd0ed3003dec8c03eca7d",
+    "official_sha256": "940154723ff7f215e47d80aaf83a30fd3b15aee88b2cd0ed3003dec8c03eca7d",
+    "model_sha256": "4ba0e65d457bc0495065e8fb7aba5d2293ccd87fd351d61bf6c507783d78764f",
+    "creatorSpec": "Rounded cyan twig with three joined ends. Branches follow the silhouette\u2019s medial widths and bend slightly in depth.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99228,
+    "frontRGBMeanAbsoluteError_255": 0.539,
+    "frontAlphaMAE255": 1.397,
+    "three": "180",
+    "solids": [
+      {
+        "name": "forked arcane twig",
+        "vertices": 4718,
+        "triangles": 8388,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999779,
+          0.973947,
+          0.285764
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        43,
+        362,
+        357
+      ],
+      "quarter": [
+        69,
+        54,
+        326,
+        343
+      ],
+      "side": [
+        151,
+        43,
+        244,
+        357
+      ],
+      "back": [
+        38,
+        43,
+        362,
+        357
+      ],
+      "rear": [
+        51,
+        35,
+        353,
+        364
+      ]
+    },
+    "evidence": "evidence/089/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "090-coral.glb",
+    "source": "https://florr.io/petals/90.svg",
+    "official_url": "https://florr.io/petals/90.svg",
+    "source_sha256": "1edaae17ba9dd8beaf424a9fd15f68ac3166674bf5ea8bb5a91fe4249abf7e23",
+    "official_sha256": "1edaae17ba9dd8beaf424a9fd15f68ac3166674bf5ea8bb5a91fe4249abf7e23",
+    "model_sha256": "5d7f0d7c93699b2668f58590637ef2b17f36e9f18eea73f55f40f53ff4cc528f",
+    "creatorSpec": "Rounded purple coral fork. Each branch swells and arcs differently front to back; no flat cut ends.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99374,
+    "frontRGBMeanAbsoluteError_255": 0.377,
+    "frontAlphaMAE255": 0.845,
+    "three": "180",
+    "solids": [
+      {
+        "name": "three-branched coral",
+        "vertices": 4992,
+        "triangles": 8912,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999991,
+          0.914546,
+          0.316117
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        52,
+        362,
+        348
+      ],
+      "quarter": [
+        66,
+        58,
+        317,
+        333
+      ],
+      "side": [
+        145,
+        52,
+        247,
+        348
+      ],
+      "back": [
+        38,
+        52,
+        362,
+        348
+      ],
+      "rear": [
+        59,
+        51,
+        353,
+        357
+      ]
+    },
+    "evidence": "evidence/090/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "091-magic-bubble.glb",
+    "source": "https://florr.io/petals/91.svg",
+    "official_url": "https://florr.io/petals/91.svg",
+    "source_sha256": "44847c721651c383cfb6057a2e65d93a84369d8689b837661a4338840e0d7d5a",
+    "official_sha256": "44847c721651c383cfb6057a2e65d93a84369d8689b837661a4338840e0d7d5a",
+    "model_sha256": "b4a32a2dfa1b53c88418c445eaf105499efa0d453bbecccdfe09ee3d3972f6b0",
+    "creatorSpec": "Closed spherical membrane with source straight alpha varying by rim, field and glint. Reverse translucent cyan with no duplicate painted glint.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99658,
+    "frontRGBMeanAbsoluteError_255": 0.478,
+    "frontAlphaMAE255": 0.948,
+    "three": "180",
+    "solids": [
+      {
+        "name": "translucent bubble membrane",
+        "vertices": 7428,
+        "triangles": 13852,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.999973,
+          0.998134,
+          0.997929
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "quarter": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "side": [
+        38,
+        39,
+        361,
+        362
+      ],
+      "back": [
+        38,
+        39,
+        362,
+        362
+      ],
+      "rear": [
+        38,
+        39,
+        362,
+        362
+      ]
+    },
+    "evidence": "evidence/091/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "092-nazar.glb",
+    "source": "https://florr.io/petals/92.svg",
+    "official_url": "https://florr.io/petals/92.svg",
+    "source_sha256": "5d4a3548232db07a05d941a5875fbf9594868a9c3c1161e9abcb9017b7c5f553",
+    "official_sha256": "5d4a3548232db07a05d941a5875fbf9594868a9c3c1161e9abcb9017b7c5f553",
+    "model_sha256": "1b36b21f18fda5cddd09baccd36fc7c98f88ca72eb824ef55964643bb8e0fd03",
+    "creatorSpec": "Convex blue glass eye-bead, nested white, sky and charcoal enamel areas subtly stepped; plain cobalt back.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.99444,
+    "frontRGBMeanAbsoluteError_255": 1.032,
+    "frontAlphaMAE255": 0.6,
+    "three": "180",
+    "solids": [
+      {
+        "name": "layered glass nazar bead",
+        "vertices": 7348,
+        "triangles": 13612,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.99983,
+          0.963792,
+          0.56294
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        38,
+        44,
+        362,
+        356
+      ],
+      "quarter": [
+        72,
+        44,
+        325,
+        356
+      ],
+      "side": [
+        100,
+        44,
+        283,
+        356
+      ],
+      "back": [
+        38,
+        44,
+        362,
+        356
+      ],
+      "rear": [
+        55,
+        48,
+        346,
+        352
+      ]
+    },
+    "evidence": "evidence/092/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "093-mimic.glb",
+    "source": "https://florr.io/petals/93.svg",
+    "official_url": "https://florr.io/petals/93.svg",
+    "source_sha256": "b3d87694f065e7b66b417308836765d0a88355f30abe5a7b2b986323468f70c1",
+    "official_sha256": "b3d87694f065e7b66b417308836765d0a88355f30abe5a7b2b986323468f70c1",
+    "model_sha256": "0aa5fad2ebaa4104a23792cd64362c9b184b19eecd19ce8cb96ed406ffcb8f63",
+    "creatorSpec": "Two separated smoky closed volumes; the question hook and dot each has a softly inflated cross-section. Black front alpha 0.20.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.98587,
+    "frontRGBMeanAbsoluteError_255": 0.0,
+    "frontAlphaMAE255": 0.469,
+    "three": "180",
+    "solids": [
+      {
+        "name": "question hook and separate dot 1",
+        "vertices": 2488,
+        "triangles": 4200,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.564945,
+          0.674708,
+          0.125463
+        ]
+      },
+      {
+        "name": "question hook and separate dot 2",
+        "vertices": 726,
+        "triangles": 1192,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.258187,
+          0.255548,
+          0.12692
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        109,
+        38,
+        292,
+        362
+      ],
+      "quarter": [
+        134,
+        39,
+        266,
+        358
+      ],
+      "side": [
+        178,
+        38,
+        220,
+        362
+      ],
+      "back": [
+        108,
+        38,
+        291,
+        362
+      ],
+      "rear": [
+        119,
+        45,
+        281,
+        356
+      ]
+    },
+    "evidence": "evidence/093/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "094-fragment.glb",
+    "source": "https://florr.io/petals/94.svg",
+    "official_url": "https://florr.io/petals/94.svg",
+    "source_sha256": "ed44b5886ef83f78a3e6ccf9ea2277513fe7a3733d1d81b17e4adaff32d57275",
+    "official_sha256": "ed44b5886ef83f78a3e6ccf9ea2277513fe7a3733d1d81b17e4adaff32d57275",
+    "model_sha256": "e7b9de461fd6a8f3ed8679dc6cd667b19b6a19cb908527f85cb6319e7e87962f",
+    "creatorSpec": "Asymmetric triangular metal fragment, beveled vertices and angled fracture facets on the reverse.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.9939,
+    "frontRGBMeanAbsoluteError_255": 0.242,
+    "frontAlphaMAE255": 1.241,
+    "three": "180",
+    "solids": [
+      {
+        "name": "fractured triangular metal",
+        "vertices": 5220,
+        "triangles": 9508,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.885015,
+          0.999424,
+          0.317981
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        57,
+        38,
+        343,
+        362
+      ],
+      "quarter": [
+        101,
+        55,
+        302,
+        374
+      ],
+      "side": [
+        144,
+        38,
+        247,
+        362
+      ],
+      "back": [
+        57,
+        38,
+        343,
+        361
+      ],
+      "rear": [
+        75,
+        28,
+        323,
+        335
+      ]
+    },
+    "evidence": "evidence/094/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "095-mecha-missile.glb",
+    "source": "https://florr.io/petals/95.svg",
+    "official_url": "https://florr.io/petals/95.svg",
+    "source_sha256": "15f235d55db35679e646fdc148e781284f2b7934c79bdd9353fe5e1b91d5ffb6",
+    "official_sha256": "15f235d55db35679e646fdc148e781284f2b7934c79bdd9353fe5e1b91d5ffb6",
+    "model_sha256": "b3df696babf86766adaff5ff752212c143f1604c0578144f0129e8f352fea0ca",
+    "creatorSpec": "Two editable parts, sculptural orange/yellow flare and solid gray wedge with a red light. No functional components.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.98448,
+    "frontRGBMeanAbsoluteError_255": 0.867,
+    "frontAlphaMAE255": 1.235,
+    "three": "180",
+    "solids": [
+      {
+        "name": "rear-flare sculpture",
+        "vertices": 1132,
+        "triangles": 1868,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.418675,
+          0.513665,
+          0.20836
+        ]
+      },
+      {
+        "name": "silvery triangular body and button",
+        "vertices": 2958,
+        "triangles": 5204,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.640051,
+          0.733028,
+          0.304315
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        93,
+        40,
+        307,
+        362
+      ],
+      "quarter": [
+        125,
+        26,
+        279,
+        372
+      ],
+      "side": [
+        146,
+        40,
+        245,
+        362
+      ],
+      "back": [
+        93,
+        40,
+        307,
+        362
+      ],
+      "rear": [
+        107,
+        66,
+        292,
+        339
+      ]
+    },
+    "evidence": "evidence/095/gates.json",
+    "credits": null,
+    "variant": "Base"
+  },
+  {
+    "asset": "096-wax.glb",
+    "source": "https://florr.io/petals/96.svg",
+    "official_url": "https://florr.io/petals/96.svg",
+    "source_sha256": "b3ae2fd86ca029933f758a0ebe538d3e4869a8cfdab4470b4d29db927139fc13",
+    "official_sha256": "b3ae2fd86ca029933f758a0ebe538d3e4869a8cfdab4470b4d29db927139fc13",
+    "model_sha256": "4eac189f15d5658abd5ad37a3df5a75e81938b5edef451f723cd68b1873a5a9a",
+    "creatorSpec": "Rounded golden hexagonal wax puck, chamfered shoulders and low uneven mold crown; slightly dipped reverse.",
+    "front": "+Z",
+    "up": "+Y",
+    "referenceObjectMaskIoU": 0.98433,
+    "frontRGBMeanAbsoluteError_255": 0.463,
+    "frontAlphaMAE255": 0.928,
+    "three": "180",
+    "solids": [
+      {
+        "name": "softly beveled hexagonal wax",
+        "vertices": 6402,
+        "triangles": 11888,
+        "weldedBoundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "orientationDefects": 0,
+        "degenerateFaces": 0,
+        "extents": [
+          0.99901,
+          0.901593,
+          0.379097
+        ]
+      }
+    ],
+    "renderViewBbox": {
+      "lit": [
+        39,
+        54,
+        362,
+        346
+      ],
+      "quarter": [
+        57,
+        51,
+        339,
+        350
+      ],
+      "side": [
+        134,
+        54,
+        257,
+        346
+      ],
+      "back": [
+        38,
+        54,
+        361,
+        346
+      ],
+      "rear": [
+        44,
+        43,
+        358,
+        357
+      ]
+    },
+    "evidence": "evidence/096/gates.json",
+    "credits": null,
+    "variant": "Base"
+  }
+]
