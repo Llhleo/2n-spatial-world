@@ -1,0 +1,44 @@
+[
+  {
+    "mobile": false,
+    "batches": [
+      {
+        "count": 30,
+        "side": 2,
+        "sourceSide": 2
+      },
+      {
+        "count": 29,
+        "side": 2,
+        "sourceSide": 2
+      },
+      {
+        "count": 29,
+        "side": 2,
+        "sourceSide": 2
+      }
+    ],
+    "total": 88
+  },
+  {
+    "mobile": true,
+    "batches": [
+      {
+        "count": 22,
+        "side": 2,
+        "sourceSide": 2
+      },
+      {
+        "count": 21,
+        "side": 2,
+        "sourceSide": 2
+      },
+      {
+        "count": 21,
+        "side": 2,
+        "sourceSide": 2
+      }
+    ],
+    "total": 64
+  }
+]

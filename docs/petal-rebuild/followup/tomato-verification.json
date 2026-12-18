@@ -1,0 +1,162 @@
+{
+  "companion-display": {
+    "original": {
+      "sha256": "77bad8077110d490e8d470b02679576fc859e988c2e6ec8f77211e3fe5c7c237",
+      "bufferViewSha256": {
+        "indices": "42da8420c15ceb12defd1440e61befc54836717f1af57d591f3d9d40d5623280",
+        "POSITION": "2adeb30cffa793ada68773de539591eebbee9bd7002f02e90db1693db4f6dbac",
+        "NORMAL": "de7ab85bbdc7ff823b50cf34df4a6baeb0a9981ef55c32735d76912ff61f9059",
+        "TEXCOORD_0": "46c761cd3d677191ce980f07799291ec795be382ac97bf69ad7af22bc151d945",
+        "baseColorImage": "46b71ea4e3836a6f3113bdc8c318f5a205c71c6daac849c35d20f4f4a93827dc"
+      },
+      "vertices": 32594,
+      "triangles": 32000,
+      "width": 1024
+    },
+    "recommended": {
+      "sha256": "1f06fffa63af0c6eaeea139b69c8e53154906257ebaebe23480cd22bbe09495d",
+      "bufferViewSha256": {
+        "indices": "dc8592894b8ad7efc46148f9e35047c1331a27aa089a05639237d4c2d292ef0a",
+        "POSITION": "0e91f2372a43f882a9cd0085f7adeb81d4a5d4bf26de23f1a7f3665bac29e3c6",
+        "NORMAL": "8ae2d109d606f12b1802fea60d0b8d29c1b5712a4c522546cc7e834da46849a2",
+        "TEXCOORD_0": "3ea3500e19cb581066a2fc3838c7ad0c92da078d533ff8ecde0e2ded6ec93b58",
+        "baseColorImage": "b312f3c32cf2f21e6223fe5aaa4750f39cc0052f5770218b18a377dba221c86a"
+      },
+      "vertices": 35355,
+      "triangles": 32000,
+      "width": 1024
+    },
+    "geometryProof": {
+      "collapsedUVFacesOnly": 1804,
+      "unchangedIndexTriplesNonCollapsed": 30196,
+      "entirePerCornerPositionSha256OriginalAndFinal": "78513342c1bdad93b0a96416f26ecd5239c10896db1257483e11c3d042e9fa16",
+      "entirePerCornerNormalSha256OriginalAndFinal": "da4240b4d4410db5636c19878ecf569ed652f6153596ee9723e1464565662552",
+      "nonCollapsedPerCornerUvSha256OriginalAndFinal": "bd2114ade89b76895cf01e7380de5436e9ff4a1fa16278b01da2ad0d477f5bc9",
+      "extraSeamVertices": 2761,
+      "originalPositionRowsPrefixExact": true,
+      "originalNormalRowsPrefixExact": true
+    },
+    "materialDifference": "doubleSided=true, other material fields unchanged",
+    "actualChangedAtlasPixels": 363096,
+    "atlasPixels": 1048576,
+    "positionNormalAndNoncollapsedUVSemanticsMatch": true,
+    "sixViews": {
+      "front": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 497,
+        "localChromaticOutliersBefore": 2887,
+        "localChromaticOutliersAfter": 533
+      },
+      "yaw": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 404,
+        "localChromaticOutliersBefore": 2801,
+        "localChromaticOutliersAfter": 340
+      },
+      "rear": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 455,
+        "localChromaticOutliersBefore": 1736,
+        "localChromaticOutliersAfter": 160
+      },
+      "above": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 305,
+        "localChromaticOutliersBefore": 3541,
+        "localChromaticOutliersAfter": 655
+      },
+      "back": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 545,
+        "localChromaticOutliersBefore": 1040,
+        "localChromaticOutliersAfter": 61
+      },
+      "below": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 473,
+        "localChromaticOutliersBefore": 1114,
+        "localChromaticOutliersAfter": 53
+      }
+    }
+  },
+  "jungle-petals": {
+    "original": {
+      "sha256": "f6f5ce2ee3b14a70739d96532df323293ae8c7eb5615de8b1df2f7c33fee89c0",
+      "bufferViewSha256": {
+        "indices": "bb43de65b8e3ae16b8b6bb83d90dda7a355bbc5ff934d699b81ab7798dd8ee8c",
+        "POSITION": "5b40efebbc93e7305c21eb8197aed91afd1b083b8ab83f008ac80eb9a51ab892",
+        "NORMAL": "c1e3675fd75e178daf4c8f786e3ccc037718f448e314982d2c5f72492b182503",
+        "TEXCOORD_0": "0d9615bdaaff31ccd19f698171c05a1c2ae4991a9b08f116a4e7a21e0bcccad7",
+        "baseColorImage": "db57551b55910ffc601d62040e5234df0fc1bee7ab89df40f9a7c2e6137525a9"
+      },
+      "vertices": 6470,
+      "triangles": 7880,
+      "width": 768
+    },
+    "recommended": {
+      "sha256": "68f091e345d712061b435e4a5458973a6af461e0b582b0ee3b223f0edd2450a4",
+      "bufferViewSha256": {
+        "indices": "7a84ebc47adb0087dd0875e24c0c0933fd4e9cac7965858cc4face3e949133d1",
+        "POSITION": "7741590ab54b0c64db3936aea261075cbc67e163ec589cf9e8dd053695e50577",
+        "NORMAL": "6568dc7e70218a57d8e06a04afa9fabea177c01a7f27c859532381b5d94755d4",
+        "TEXCOORD_0": "21bcc04c176ed47ac25aa3d1e591f72919c64e5f5d4f318370f60f0049d04685",
+        "baseColorImage": "915b3ab6bd81cd5c90c2098b15b7f138005a0680e6d68398f57026ed5666be9b"
+      },
+      "vertices": 6475,
+      "triangles": 7880,
+      "width": 768
+    },
+    "geometryProof": {
+      "collapsedUVFacesOnly": 18,
+      "unchangedIndexTriplesNonCollapsed": 7862,
+      "entirePerCornerPositionSha256OriginalAndFinal": "79ec61ba4cf1b5f552700b6e43b32ac37b67eacf3ecc9d0f5209a1e6d673e334",
+      "entirePerCornerNormalSha256OriginalAndFinal": "c7d515c53d9a63d0590ce3bc88562801634c5ab504bc8525a52d9736d4a834cc",
+      "nonCollapsedPerCornerUvSha256OriginalAndFinal": "043f67c2f8cff755bca8d7874557558b39345d0a2c5c52c4722ecbd620172e56",
+      "extraSeamVertices": 5,
+      "originalPositionRowsPrefixExact": true,
+      "originalNormalRowsPrefixExact": true
+    },
+    "materialDifference": "doubleSided=true, other material fields unchanged",
+    "actualChangedAtlasPixels": 125904,
+    "atlasPixels": 589824,
+    "positionNormalAndNoncollapsedUVSemanticsMatch": true,
+    "sixViews": {
+      "front": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 2421,
+        "localChromaticOutliersBefore": 4559,
+        "localChromaticOutliersAfter": 928
+      },
+      "yaw": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 2267,
+        "localChromaticOutliersBefore": 3625,
+        "localChromaticOutliersAfter": 600
+      },
+      "rear": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 2442,
+        "localChromaticOutliersBefore": 3190,
+        "localChromaticOutliersAfter": 273
+      },
+      "above": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 1610,
+        "localChromaticOutliersBefore": 4568,
+        "localChromaticOutliersAfter": 1051
+      },
+      "back": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 2668,
+        "localChromaticOutliersBefore": 2411,
+        "localChromaticOutliersAfter": 81
+      },
+      "below": {
+        "alphaExactlyIdentical": false,
+        "alphaChangedPixelCount": 1986,
+        "localChromaticOutliersBefore": 2820,
+        "localChromaticOutliersAfter": 272
+      }
+    }
+  }
+}

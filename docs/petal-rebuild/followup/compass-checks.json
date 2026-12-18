@@ -1,0 +1,54 @@
+{
+  "jungle-petals": {
+    "sha256": "52e2fc84cd797b752445269aefa477b3b0d6ae5f35f224f5635437ee9e0aa92a",
+    "bytes": 110124,
+    "vertices": 2618,
+    "faces": 3920,
+    "texture": [
+      512,
+      512
+    ],
+    "connectedComponents": 1,
+    "chi": 2,
+    "signedVolume": 1.337826417623947e-05,
+    "min": [
+      -0.025000663474202156,
+      -0.024989265948534012,
+      -0.010169260203838348
+    ],
+    "max": [
+      0.02500000037252903,
+      0.025011397898197174,
+      0.010257892310619354
+    ],
+    "oppositeFramesIdentical": true,
+    "withinBodyPairs": 0,
+    "betweenBodyPairs": 0
+  },
+  "companion-display": {
+    "sha256": "c92d10d74804f2202bd7343a0bfa93ba8cf728cdb12880bb2768a8d8e0a6d219",
+    "bytes": 295320,
+    "vertices": 7050,
+    "faces": 10640,
+    "texture": [
+      1024,
+      1024
+    ],
+    "connectedComponents": 1,
+    "chi": 2,
+    "signedVolume": 1.3408000932257387e-05,
+    "min": [
+      -0.025002770125865936,
+      -0.02501729503273964,
+      -0.010169260203838348
+    ],
+    "max": [
+      0.02500210702419281,
+      0.024987583979964256,
+      0.010259480215609074
+    ],
+    "oppositeFramesIdentical": true,
+    "withinBodyPairs": 0,
+    "betweenBodyPairs": 0
+  }
+}

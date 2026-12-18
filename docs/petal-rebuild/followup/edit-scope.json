@@ -1,0 +1,22 @@
+{
+  "companion-display": {
+    "movedUniquePositions": 15,
+    "maxDisplacementPctSpan": 0.20091215238834922,
+    "changedUVcorners": 91,
+    "embeddedPNGsha256": "f5a3cbd9e936f4c5398a72682e958bb62e8367e27986a2be71797032b35c8cf3",
+    "pngExactSameBytes": true,
+    "positionsWithSameBounds": true,
+    "meshCount": 1,
+    "primitiveCount": 1
+  },
+  "desert-petals": {
+    "movedUniquePositions": 9,
+    "maxDisplacementPctSpan": 0.009252886063275949,
+    "changedUVcorners": 48,
+    "embeddedPNGsha256": "c1a788cfc33d81f582471e1f623aec94f60f4c9b226db00dad3dd0213eaa0f03",
+    "pngExactSameBytes": true,
+    "positionsWithSameBounds": true,
+    "meshCount": 1,
+    "primitiveCount": 1
+  }
+}

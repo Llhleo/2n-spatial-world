@@ -24,3 +24,5 @@ contract. To view a local integrated build, install locked dependencies and
 run `npm run build`. To edit the geometry or materials by hand, import the
 GLB in Blender. Do not use the old model transport hashes or old optimized
 GLB copies when rendering the rebuilt assets.
+
+Latest: [targeted Tomato / Compass / Sand repairs](followup/README.md).

@@ -1,0 +1,281 @@
+{
+  "companion-display-before": {
+    "sha256": "d960fb7566a15949c75386e2e9b71fa4c5ea0e031f6280325cb9989c48cb856d",
+    "triangles": 15598,
+    "renderVertices": 8656,
+    "geometryVertices": 7807,
+    "fourClosedGrains": 4,
+    "nonmanifoldOrBoundary": 0,
+    "windingErrors": 0,
+    "zeroArea": 0,
+    "volumeEach": [
+      2.644059221305811e-05,
+      2.6490441607434674e-05,
+      2.644518489896686e-05,
+      2.644792054766471e-05
+    ],
+    "eulerEach": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "perGrainSameCrossings": [
+      [
+        14229,
+        14309
+      ],
+      [
+        14228,
+        14231
+      ],
+      [
+        14228,
+        14309
+      ],
+      [
+        7966,
+        7972
+      ],
+      [
+        7972,
+        8035
+      ]
+    ],
+    "properLengthsFractionSpan": [
+      0.004643843374669513,
+      0.0034915215949663067,
+      0.019170892670205553,
+      0.003736834028331294,
+      0.0003003913196787195
+    ],
+    "sameGrainCoplanarOverlaps": 0,
+    "allCrossGrainPairs": 558,
+    "contactGrainPairs": {
+      "1:2": 171,
+      "1:4": 191,
+      "2:3": 79,
+      "3:4": 117
+    },
+    "centerSeeThrough": true,
+    "centerOpeningPixelsAt1024": 8095,
+    "normalFacesWithCornerInward": 5,
+    "maxNormalLengthError": 5.960464477539063e-08,
+    "uvDegenerate": 0,
+    "uvRange": [
+      [
+        0.017185060307383537,
+        0.008603453636169434
+      ],
+      [
+        0.9596942067146301,
+        0.9927847981452942
+      ]
+    ],
+    "atlasWH": [
+      1536,
+      3072
+    ],
+    "bounds": [
+      [
+        -0.05983233079314232,
+        -0.06002237647771835,
+        -0.013894008472561836
+      ],
+      [
+        0.05989325791597366,
+        0.06002471223473549,
+        0.013894008472561836
+      ]
+    ]
+  },
+  "companion-display-after": {
+    "sha256": "02bdba126418f472d8fd56a9510ed13dd60c90ca1f0ce0e3f776537b247474e0",
+    "triangles": 15598,
+    "renderVertices": 12585,
+    "geometryVertices": 7807,
+    "fourClosedGrains": 4,
+    "nonmanifoldOrBoundary": 0,
+    "windingErrors": 0,
+    "zeroArea": 0,
+    "volumeEach": [
+      2.644059221305811e-05,
+      2.6490710854207934e-05,
+      2.6445196385964902e-05,
+      2.6447916407594634e-05
+    ],
+    "eulerEach": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "perGrainSameCrossings": [],
+    "properLengthsFractionSpan": [],
+    "sameGrainCoplanarOverlaps": 0,
+    "allCrossGrainPairs": 558,
+    "contactGrainPairs": {
+      "1:2": 171,
+      "1:4": 191,
+      "2:3": 79,
+      "3:4": 117
+    },
+    "centerSeeThrough": true,
+    "centerOpeningPixelsAt1024": 8095,
+    "normalFacesWithCornerInward": 0,
+    "maxNormalLengthError": 5.960464477539063e-08,
+    "uvDegenerate": 0,
+    "uvRange": [
+      [
+        0.017185060307383537,
+        0.008603453636169434
+      ],
+      [
+        0.9596942067146301,
+        0.9927847981452942
+      ]
+    ],
+    "atlasWH": [
+      1536,
+      3072
+    ],
+    "bounds": [
+      [
+        -0.05983233079314232,
+        -0.06002237647771835,
+        -0.013894008472561836
+      ],
+      [
+        0.05989325791597366,
+        0.06002471223473549,
+        0.013894008472561836
+      ]
+    ]
+  },
+  "desert-petals-before": {
+    "sha256": "ec5703ea6b32621f4b6b5346a588e8e4fbd7970f52558391ea997979bfb037ff",
+    "triangles": 7200,
+    "renderVertices": 4146,
+    "geometryVertices": 3608,
+    "fourClosedGrains": 4,
+    "nonmanifoldOrBoundary": 0,
+    "windingErrors": 0,
+    "zeroArea": 0,
+    "volumeEach": [
+      2.676537873909701e-05,
+      2.6777786628320158e-05,
+      2.6567991289405184e-05,
+      2.676323622616857e-05
+    ],
+    "eulerEach": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "perGrainSameCrossings": [],
+    "properLengthsFractionSpan": [],
+    "sameGrainCoplanarOverlaps": 0,
+    "allCrossGrainPairs": 410,
+    "contactGrainPairs": {
+      "1:2": 131,
+      "1:4": 147,
+      "3:4": 85,
+      "2:3": 47
+    },
+    "centerSeeThrough": true,
+    "centerOpeningPixelsAt1024": 8070,
+    "normalFacesWithCornerInward": 3,
+    "maxNormalLengthError": 5.960464477539063e-08,
+    "uvDegenerate": 0,
+    "uvRange": [
+      [
+        0.01619962602853775,
+        0.007977500557899475
+      ],
+      [
+        0.958389937877655,
+        0.9919687509536743
+      ]
+    ],
+    "atlasWH": [
+      1024,
+      2048
+    ],
+    "bounds": [
+      [
+        -0.06004604697227478,
+        -0.06003692001104355,
+        -0.013930547051131725
+      ],
+      [
+        0.06013688072562218,
+        0.06016207113862038,
+        0.013930547051131725
+      ]
+    ]
+  },
+  "desert-petals-after": {
+    "sha256": "e5e377abac6d64752ac33dc8153064e33064ccbf813d145cde35b89bf775f10f",
+    "triangles": 7200,
+    "renderVertices": 6439,
+    "geometryVertices": 3608,
+    "fourClosedGrains": 4,
+    "nonmanifoldOrBoundary": 0,
+    "windingErrors": 0,
+    "zeroArea": 0,
+    "volumeEach": [
+      2.6765497908742396e-05,
+      2.6777786975259446e-05,
+      2.6567991289405184e-05,
+      2.6763422012281146e-05
+    ],
+    "eulerEach": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "perGrainSameCrossings": [],
+    "properLengthsFractionSpan": [],
+    "sameGrainCoplanarOverlaps": 0,
+    "allCrossGrainPairs": 410,
+    "contactGrainPairs": {
+      "1:2": 131,
+      "1:4": 147,
+      "3:4": 85,
+      "2:3": 47
+    },
+    "centerSeeThrough": true,
+    "centerOpeningPixelsAt1024": 8070,
+    "normalFacesWithCornerInward": 0,
+    "maxNormalLengthError": 5.960464477539063e-08,
+    "uvDegenerate": 0,
+    "uvRange": [
+      [
+        0.01619962602853775,
+        0.007977500557899475
+      ],
+      [
+        0.958389937877655,
+        0.9919687509536743
+      ]
+    ],
+    "atlasWH": [
+      1024,
+      2048
+    ],
+    "bounds": [
+      [
+        -0.06004604697227478,
+        -0.06003692001104355,
+        -0.013930547051131725
+      ],
+      [
+        0.06013688072562218,
+        0.06016207113862038,
+        0.013930547051131725
+      ]
+    ]
+  }
+}
